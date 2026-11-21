@@ -9,27 +9,30 @@
     goldHi: [255, 232, 150],     // hot core
     goldLo: [176, 126, 36],      // deep gold
     firstMs: 3400,               // minimum time on the first page of a visit
-    nextMs: 1100,                 // minimum time on later pages
+    nextMs: 780,                  // minimum time on later pages (was 1100; the first load of a visit is unchanged)
     maxMs: 10000,                // never block longer than this
     breathSec: 6.2,              // one breath in+out
     spin: 1.0,                  // rad/s: rotation speed of the pyramid only (was 0.3); timings below are unchanged
     particles: 620,
-    speed: 0.74                  // global animation speed (1 = original)
+    speed: 0.74,                 // global animation speed on the first load of a visit (1 = original)
+    nextSpeed: 0.92              // animation speed on every later page load: a little quicker than the first
   };
 
   var reduce = false, first = true;
   try { reduce = matchMedia('(prefers-reduced-motion:reduce)').matches } catch (e) {}
   try { first = !sessionStorage.getItem('et.fl') } catch (e) {}
   if (/[?&]loader=1/.test(location.search)) first = true;
-  var NAMES = { '/': 'Home', '/index': 'Home', '/account': 'Account', '/operators': 'Operators', '/team': 'Team Builder' };
+  var NAMES = { '/': 'Home', '/index': 'Home', '/account': 'Account', '/news': 'News', '/operators': 'Operators', '/team': 'Team Builder' };
   function pageName(path) { path = String(path || '/').replace(/\.html$/, '').replace(/(.)\/$/, '$1'); return NAMES[path] || (/^\/operators\/[^/]+$/.test(path) ? 'Operators' : 'Archives') }
   var PN = pageName(location.pathname);
   var MIN = reduce ? 500 : (first ? CFG.firstMs : CFG.nextMs);
+  /* the first load of a visit ("Welcome Endministrator") keeps its slower pace; later page loads run a little faster */
+  var SPD = first ? CFG.speed : CFG.nextSpeed, FADE = first ? '.75s' : '.5s', EASE = first ? 1700 : 1250, CATCH = first ? 3.2 : 4.8, HOLD = first ? 1.1 : 0.3;
 
   /* ---------- DOM ---------- */
   var css = document.createElement('style');
   css.textContent =
-    '#ldr{position:fixed;inset:0;z-index:99999;overflow:hidden;background:radial-gradient(ellipse at 50% 46%,#2b2c30 0%,#1b1c1f 42%,#0c0c0e 100%);transition:opacity .75s ease,visibility .75s;touch-action:none}' +
+    '#ldr{position:fixed;inset:0;z-index:99999;overflow:hidden;background:radial-gradient(ellipse at 50% 46%,#2b2c30 0%,#1b1c1f 42%,#0c0c0e 100%);transition:opacity ' + FADE + ' ease,visibility ' + FADE + ';touch-action:none}' +
     '#ldr.out{opacity:0;visibility:hidden;pointer-events:none}' +
     '#ldr canvas{position:absolute;inset:0;width:100%;height:100%;display:block}' +
     '#ldr .fl-ui{position:absolute;left:0;right:0;bottom:clamp(28px,7vh,64px);display:flex;flex-direction:column;align-items:center;gap:12px;font:500 12px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.2em;text-transform:uppercase;color:#b39a55}' +
@@ -155,21 +158,21 @@
   function frame(now) {
     if (done && finishing > 1.2) return;
     var rdt = Math.min(0.05, (now - last) / 1000); last = now;
-    var dt = rdt * CFG.speed;
-    var t = reduce ? 1.6 : (now - T0) / 1000 * CFG.speed;
+    var dt = rdt * SPD;
+    var t = reduce ? 1.6 : (now - T0) / 1000 * SPD;
     var el = now - t0;
 
     /* progress: eases to 92% while loading, to 100% once the page has loaded and the minimum time passed */
     loaded = winLoaded && holds === 0 && !!window.__flReady;
     if (el > CFG.maxMs) loaded = true;
-    var want = loaded ? 1 : 0.92 * (1 - Math.exp(-el / 1700));
+    var want = loaded ? 1 : 0.92 * (1 - Math.exp(-el / EASE));
     want = Math.min(want, el / MIN);
-    shown += (want - shown) * Math.min(1, rdt * 3.2);
+    shown += (want - shown) * Math.min(1, rdt * CATCH);
     var pr = Math.min(1, shown);
     bar.style.transform = 'scaleX(' + pr + ')';
     pct.textContent = Math.round(pr * 100) + '%';
     if (pr > 0.985 && !finishing) { finishing = 0.001; if (first) lab.textContent = 'WELCOME ENDMINISTRATOR'; }
-    if (finishing) { finishing += rdt; if (finishing > (first ? 1.1 : 0.5) && !done) finish(); }
+    if (finishing) { finishing += rdt; if (finishing > HOLD && !done) finish(); }
 
     /* breathing + voice */
     var br = Math.sin(t * 6.2832 / CFG.breathSec - 1.2);            // -1..1
@@ -378,7 +381,7 @@
     out = document.createElement('div');
     out.id = 'ldr-out';
     out.setAttribute('aria-hidden', 'true');
-    out.style.cssText = 'position:fixed;inset:0;z-index:99998;opacity:0;transition:opacity .22s ease;pointer-events:all;background:radial-gradient(ellipse at 50% 46%,#2b2c30 0%,#1b1c1f 42%,#0c0c0e 100%);display:flex;align-items:flex-end;justify-content:center;padding-bottom:clamp(28px,7vh,64px);font:700 13px/1 \"Chakra Petch\",system-ui,sans-serif;letter-spacing:.34em;color:#ffd21f';
+    out.style.cssText = 'position:fixed;inset:0;z-index:99998;opacity:0;transition:opacity .15s ease;pointer-events:all;background:radial-gradient(ellipse at 50% 46%,#2b2c30 0%,#1b1c1f 42%,#0c0c0e 100%);display:flex;align-items:flex-end;justify-content:center;padding-bottom:clamp(28px,7vh,64px);font:700 13px/1 \"Chakra Petch\",system-ui,sans-serif;letter-spacing:.34em;color:#ffd21f';
     out.textContent = 'SYNCING TO ' + nm.toUpperCase();
     document.documentElement.appendChild(out);
     void out.offsetWidth; out.style.opacity = '1';

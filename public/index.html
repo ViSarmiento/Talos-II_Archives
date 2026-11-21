@@ -8,6 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/news.css">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
@@ -22,11 +23,17 @@ ARCHIVES</h1>
     <form id="q" class="uidbar"><input id="uid" placeholder="Enter your Endfield UID" aria-label="Endfield UID" autocomplete="off" autofocus><button>Search</button></form>
     <p class="uhint">Searches by UID. <a href="#" id="dm">Try demo data</a></p>
   </main>
+  <section class="nw" id="nw" hidden aria-label="Latest Endfield news"></section>
   <section id="tmh" class="tmhost home" hidden aria-live="polite"></section>
   <script src="/js/data.js"></script>
   <script src="/js/core.js"></script>
   <script src="/js/app.js"></script>
+  <script src="/js/news.js"></script>
   <script src="/js/terminal.js"></script>
+  <script>
+    // News carousel (data: /data/news.json). Hidden if the file cannot be loaded.
+    newsLoad().then(items => newsCarousel($('#nw'), items));
+  </script>
   <script>
     // Landing search: the result opens in the terminal on this page (view only). It no longer routes to /account.
     const u = $('#uid'), bar = $('#q'), host = $('#tmh');

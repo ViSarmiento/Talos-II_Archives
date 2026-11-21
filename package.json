@@ -6,9 +6,11 @@
     "node": ">=20"
   },
   "scripts": {
-    "dev": "vercel dev",
+    "local": "vercel dev",
     "test": "node scripts/selftest.js && node scripts/apitest.js && node scripts/synctest.mjs",
     "art": "node scripts/fetch-art.mjs",
-    "sync": "node scripts/sync-operators.mjs"
+    "sync": "node scripts/sync-operators.mjs",
+    "news": "node scripts/sync-news.js",
+    "news:probe": "node scripts/probe-news.js"
   }
 }

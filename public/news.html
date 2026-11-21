@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <script src="/js/loader.js"></script>
+  <title>News – Talos-II Archives</title>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono&display=swap" rel="stylesheet"><link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/news.css">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+</head>
+<body data-page="news"><main>
+  <h2 data-decrypt>News</h2>
+  <p class="dim" style="margin:0 0 6px">Official news from the Arknights: Endfield site with its own art, plus codes, community updates and press coverage. Everything is readable right here.</p>
+  <div class="fbar" id="fl"></div>
+  <div class="nf-top"><span id="cnt"></span><span id="upd"></span></div>
+  <div id="list"><p class="dim">Loading the archive…</p></div>
+  <p class="nf-foot" id="note"></p>
+</main>
+<script src="/js/data.js"></script><script src="/js/core.js"></script><script src="/js/app.js"></script><script src="/js/news.js"></script>
+<script>
+  let items = [], tag = '';
+  const list = $('#list');
+  const STAMP = { NOTICE: 'Verified', EVENT: 'Scheduled', NEWS: 'Cleared', UPDATE: 'Verified', OPERATOR: 'Personnel', PLATFORM: 'Cleared', COMBAT: 'Hazard', CODES: 'Redeem', TEASER: 'Unconfirmed' };
+  // one dispatch file per news item: official art on the left, all text on the right. The full article is on the page; long ones fold to a preview and open in place.
+  const fileHtml = (it, i) => { const n = String(i + 1).padStart(2, '0'), art = !!it.img, long = newsReal(it).join('').length > 1400; return `<article class="nf${art ? '' : ' noart'}${long ? ' long' : ''}" id="${esc(it.id)}" data-tag="${esc(it.tag)}" style="--k:${newsColor(it.tag)}">
+    <div class="nf-fr"><div class="nf-in">
+      ${art ? `<div class="nf-side"><figure class="nf-pic">${newsArt(it)}<i class="nf-scan" aria-hidden="true"></i></figure></div>` : ''}
+      <div class="nf-main">
+        <div class="nf-hd"><i class="nf-haz" aria-hidden="true"></i><span class="nf-k">DISPATCH <em>// TALOS-II</em></span><span class="nf-tg">${esc(it.tag)}</span><span class="nf-code" aria-hidden="true"></span><span class="nf-dt">${esc(newsDate(it.date))}</span></div>
+        <div class="nf-body">
+          <span class="nf-no" aria-hidden="true">${n}</span>
+          <h3>${esc(it.title)}</h3>
+          <div class="nf-tx">${newsBody(it)}</div>
+          ${long ? '<button type="button" class="nf-more" aria-expanded="false"><span>READ FULL DISPATCH</span><i aria-hidden="true">▾</i></button>' : ''}
+          ${it.source ? `<p class="nf-src">SOURCE // <a href="${esc(it.source.url)}" target="_blank" rel="noopener noreferrer">${esc(it.source.name)}</a></p>` : ''}
+        </div>
+        <div class="nf-ft"><span class="nf-acc">ACCESS: ENDMINISTRATOR</span><i class="nf-bar" aria-hidden="true"></i><span class="nf-st"><i aria-hidden="true"></i>${esc(STAMP[it.tag] || 'Filed')}</span></div>
+      </div>
+    </div></div></article>` };
+  const group = (title, sub, arr, from) => arr.length ? `<section class="nf-grp"><div class="nf-sec" role="heading" aria-level="2">${title} <em>// ${sub}</em></div><div class="nf-list">${arr.map((it, i) => fileHtml(it, from + i)).join('')}</div></section>` : '';
+  function draw() {
+    const tags = [...new Set(items.map(i => i.tag))];
+    $('#fl').innerHTML = `<div class="chips"><button class="chip ${tag ? '' : 'on'}" data-g="">All</button>${tags.map(t => `<button class="chip ${tag === t ? 'on' : ''}" data-g="${esc(t)}" style="--c:${newsColor(t)}">${esc(t)}</button>`).join('')}</div>`;
+    let n = 0;
+    list.querySelectorAll('.nf-grp').forEach(g => { let c = 0; g.querySelectorAll('.nf').forEach(a => { const show = !tag || a.dataset.tag === tag; a.hidden = !show; if (show) { c++; n++ } }); g.hidden = !c });
+    $('#cnt').textContent = `${n} DOSSIER${n === 1 ? '' : 'S'}`;
+  }
+  $('#fl').addEventListener('click', e => { const b = e.target.closest('[data-g]'); if (!b) return; tag = b.dataset.g; draw() });
+  const setOpen = (el, on) => { el.classList.toggle('open', on); const b = el.querySelector('.nf-more'); if (b) { b.setAttribute('aria-expanded', on); b.firstElementChild.textContent = on ? 'COLLAPSE DISPATCH' : 'READ FULL DISPATCH' } };
+  list.addEventListener('click', e => { const b = e.target.closest('.nf-more'); if (!b) return; const el = b.closest('.nf'), on = !el.classList.contains('open'); setOpen(el, on); if (!on) el.scrollIntoView({ block: 'nearest' }) });
+  function openHash() {
+    const id = decodeURIComponent(location.hash.slice(1)), el = id && document.getElementById(id);
+    if (!el || !el.classList.contains('nf')) return;
+    if (tag && el.dataset.tag !== tag) { tag = ''; draw() }
+    if (el.classList.contains('long')) setOpen(el, true);             // arriving from the carousel: show the whole article
+    el.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' });
+    el.classList.remove('hit'); void el.offsetWidth; el.classList.add('hit');
+  }
+  const ready = Promise.all([newsLoad(), newsOther()]).then(([official, other]) => {
+    const newest = (a, b) => b.date.localeCompare(a.date);              // stable: same-day entries keep the order of the feed
+    const off = official.slice().sort(newest), oth = other.slice().sort(newest);
+    items = off.concat(oth);
+    if (!items.length) { list.innerHTML = '<p class="dim">The news archive could not be loaded. Try again in a moment.</p>'; return }
+    list.innerHTML = group('Official dispatches', 'from the Endfield site', off, 0) + group('Other news', 'codes, community updates &amp; coverage', oth, off.length);
+    draw(); openHash();
+    const d = window.NEWS_META || {}; $('#upd').textContent = d.updated ? 'ARCHIVE UPDATED ' + newsDate(d.updated) : ''; $('#note').textContent = d.note || '';
+  });
+  window.FL && window.FL.wait(ready);
+  addEventListener('hashchange', openHash);
+</script>
+</body>
+</html>

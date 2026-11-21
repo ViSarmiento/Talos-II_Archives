@@ -1,0 +1,174 @@
+{
+ "updated": "2026-11-21",
+ "note": "Compiled from public reports and publisher announcements. Not official: check the in-game announcements for exact dates and times. Add an entry here with an \"img\" (an official art URL) to give it art; entries without one show as text-only dossiers.",
+ "items": [
+  {
+   "id": "sanctuary-of-ink",
+   "tag": "UPDATE",
+   "date": "2026-10-15",
+   "glyph": "1.6",
+   "title": "Sanctuary of Ink",
+   "body": [
+    "Version 1.6, Sanctuary of Ink, went live on October 15 for every platform the game is on, on the same day as the Steam release. Its main-story chapter takes the Endministrator inside a landscape painting.",
+    "# Inside Si's painting",
+    "Si, a Feranmut Proxy, takes the injured Endministrator in at Yuanyuan Manor Inn so they can recover. Her home lies inside a landscape painting she made herself. Strange events in the mountains around the inn soon draw the two of them into a new chapter, one tied to something that happened about ten years earlier. Along the way a search for healing brings the Endministrator's own past into focus.",
+    "Si's brush is also how you travel. Draw a stroke across a gap between two cliffs and a bridge rises in the air. Mountain Contour's narrative designer, AJ, says the brush does more than open paths: each stroke gradually changes the daily lives of the creatures inside the painting and brings life back to a scroll that has been silent for a long time. Those creatures are formed from objects in the painting, and not all of them welcome visitors. A further trial waits at the end of the journey.",
+    "# What else is in the version",
+    "Two new operators, Si and Argent Flow, arrive through successive recruitment events. Contingency Contract returns as the Indigo Experimental Operation, and a countryside inn minigame, Yuanyuan's Blazing Stoves, sits between story missions.",
+    "The soundtrack takes its cue from the Eastern fantasy setting and mixes color bass, afrobeat and UK garage. Contributors include Zhai Jinyan, who composed Black Myth: Wukong, Ludvig Forssell of Death Stranding, the Chinese electronic band 8:48 and the returning musician Crywolf.",
+    "# Quality-of-life changes",
+    "Equipment loadouts can now be saved. Mouse targeting is more precise. You can set which combo skill takes priority when several trigger at the same moment. Field equipment can be placed straight from facilities or construction materials stored in the depot, so you no longer have to carry them in your backpack.",
+    "The version was announced by GRYPHLINE and Mountain Contour on October 6 together with a preview program and trailers."
+   ],
+   "source": {
+    "name": "Gematsu",
+    "url": "https://www.gematsu.com/2026/10/arknights-endfield-version-update-sanctuary-of-ink-launches-october-15-alongside-steam-release"
+   },
+   "img": "https://web-static.hg-cdn.com/upload/image/20261012/e951ca037ab9b181d08e2bfed7cc9833.jpg"
+  },
+  {
+   "id": "si-and-argent-flow",
+   "tag": "OPERATOR",
+   "date": "2026-10-15",
+   "glyph": "+2",
+   "title": "Si and Argent Flow join the roster",
+   "body": [
+    "Version 1.6 adds two playable operators, and they are released one after the other through successive recruitment events during the version.",
+    "# Si, Cryo Supporter",
+    "Si is the proprietor of Yuanyuan Manor Inn and brings her artistry to the battlefield. She can draw an Inksoul out of an enemy. Damage and effects dealt to the Inksoul are carried back to the original enemy. Even when that enemy moves out of reach you can keep damaging it through its Inksoul, or use a skill on the Inksoul to interrupt an enemy's charging attack. Her abilities also strengthen Cryo and Heat teammates.",
+    "# Argent Flow, mounted Imperial Guard",
+    "Argent Flow is an old acquaintance of the Endministrator. He mixes sword and spear techniques with mounted charges on his warhorse, Nuli. In his ultimate he charges forward on Nuli, then leaps into the air for a heavy finishing strike. A later narrative event takes players through a series of paintings that show the past behind his calm and courteous manner.",
+    "# Rerun",
+    "Tangtang returns on the rerun banner. She has an episode trailer for the version, A Promise Makes a Home, and pairs well with Si."
+   ],
+   "source": {
+    "name": "Icy Veins",
+    "url": "https://www.icy-veins.com/arknights-endfield/news/get-some-well-deserved-rest-with-si-in-version-1-6-out-now/"
+   }
+  },
+  {
+   "id": "steam-release",
+   "tag": "PLATFORM",
+   "date": "2026-10-15",
+   "glyph": "PC",
+   "title": "Steam release, with cross-progression",
+   "body": [
+    "Arknights: Endfield launched on Steam on October 15, the same day as version 1.6, Sanctuary of Ink. GRYPHLINE announced the date on October 6.",
+    "The Steam version supports cross-platform progression. Players who already have an account can carry on their adventure on Talos-II from the new client instead of starting over.",
+    "Before this the game was available on PlayStation 5, on PC through the official launcher and the Epic Games Store, and on iOS and Android. Steam is an additional PC storefront rather than a separate game.",
+    "A fan art contest with Naver Webtoon was scheduled around the launch, running from October 13 to November 8."
+   ],
+   "source": {
+    "name": "Automaton West",
+    "url": "https://automaton-media.com/en/news/arknights-endfield-comes-to-steam-on-october-15-cross-platform-saves-supported/"
+   },
+   "img": "https://web-static.hg-cdn.com/upload/image/20261014/be8cb7db7c9e1f307acf5c0caae546e7.jpg"
+  },
+  {
+   "id": "indigo-experimental-operation",
+   "tag": "COMBAT",
+   "date": "2026-10-15",
+   "glyph": "CC",
+   "title": "Contingency Contract: Indigo Experimental Operation",
+   "body": [
+    "Contingency Contract returns with version 1.6 as the Indigo Experimental Operation. Before a run you choose modifiers, and each one pairs a strong advantage with a tactical restriction.",
+    "One example makes combo-skill damage dramatically higher, but after every two casts it blocks further combo skills for a while. That makes the timing of your combos the main thing to plan around.",
+    "For the first time, some of the modifiers also give enemies additional attack patterns, which creates new threats you need to prepare for. After feedback from players, challenge settings are also easier to pick and to reuse between runs."
+   ],
+   "source": {
+    "name": "Gematsu",
+    "url": "https://www.gematsu.com/2026/10/arknights-endfield-version-update-sanctuary-of-ink-launches-october-15-alongside-steam-release"
+   }
+  },
+  {
+   "id": "blazing-stoves-inn",
+   "tag": "EVENT",
+   "date": "2026-10-15",
+   "glyph": "INN",
+   "title": "Yuanyuan's Blazing Stoves: run a countryside inn",
+   "body": [
+    "Yuanyuan's Blazing Stoves is the countryside inn minigame added in version 1.6. It is meant as a change of pace between story missions.",
+    "You grow crops and raise animals, then turn the produce into dishes for visiting guests. The money you earn goes into expanding both the farm and the inn. Different operating themes unlock extra recipes, so there is more to put on the menu as you go.",
+    "The Auto-Farmer helps with sowing and harvesting. As the story progresses its reach extends to Wuling's farming area."
+   ],
+   "source": {
+    "name": "Gematsu",
+    "url": "https://www.gematsu.com/2026/10/arknights-endfield-version-update-sanctuary-of-ink-launches-october-15-alongside-steam-release"
+   }
+  },
+  {
+   "id": "codes-november-2026",
+   "tag": "CODES",
+   "date": "2026-11-16",
+   "glyph": "CODE",
+   "title": "Redeem codes for November 2026",
+   "body": [
+    "GIGA's November 2026 roundup lists two redeem codes as active: AKEGACHAGAMING, which is marked as new, and ENDFIELDSTEAM. Both give assorted rewards.",
+    "Codes can expire without notice, so redeem them soon. If one stops working, check the in-game announcements for current ones."
+   ],
+   "source": {
+    "name": "GIGA",
+    "url": "https://www.giga.de/games/arknights-endfield-codes-einloesen-november-2026--01KFJHDMJNC6R77JCXBC4WJE6B"
+   }
+  },
+  {
+   "id": "first-anniversary",
+   "tag": "EVENT",
+   "date": "2026-10-06",
+   "glyph": "1ST",
+   "title": "1st Anniversary Festival: January 9 to 10, 2027",
+   "body": [
+    "The game's 1st Anniversary Festival is set for January 9 to 10, 2027. The dates were shared during the version 1.6 preview broadcast on October 6.",
+    "The festival comes with a fan creation contest."
+   ],
+   "source": {
+    "name": "Inven Global",
+    "url": "https://www.invenglobal.com/articles/26865/rhodes-island-teased-in-arknights-endfield-version-16-special-program"
+   }
+  },
+  {
+   "id": "next-version-teasers",
+   "tag": "TEASER",
+   "date": "2026-10-06",
+   "glyph": "??",
+   "title": "What comes after 1.6: teasers",
+   "body": [
+    "The version 1.6 livestream also teased what is coming next. Kay/Coebe is shown heading into the World o'Shrooms in the following version, and other silhouettes shown in the teaser, one of them resembling Warfarin, are still unidentified.",
+    "Rhodes Island and the Cretaceous Frontiers destination were also revealed as coming. No release date has been confirmed, and some reports guess that it belongs to a 2.0 version. Treat all of this as unconfirmed until the publisher says more."
+   ],
+   "source": {
+    "name": "Dot Esports",
+    "url": "https://dotesports.com/arknights-endfield/news/arknights-endfield-rhodes-island-reveal"
+   }
+  },
+  {
+   "id": "dreamscape-of-wind-and-snow",
+   "tag": "UPDATE",
+   "date": "2026-09-02",
+   "glyph": "1.5",
+   "title": "Dreamscape of Wind and Snow",
+   "body": [
+    "Version 1.5, Dreamscape of Wind and Snow, launched on September 2. It sent players into the supernatural Snowy Forest to deal with Suiming's repeating time loop, and it added Purrchena as a recruitable operator."
+   ],
+   "source": {
+    "name": "Gematsu",
+    "url": "https://www.gematsu.com/2026/08/arknights-endfield-version-update-dreamscape-of-wind-and-snow-launches-september-2"
+   }
+  },
+  {
+   "id": "homecoming",
+   "tag": "UPDATE",
+   "date": "2026-07-16",
+   "glyph": "1.4",
+   "title": "Homecoming",
+   "body": [
+    "Version 1.4, Homecoming, launched on July 16 and marked the game's half-year milestone. It brought the largest main-story map expansion so far, new operators and special celebration rewards.",
+    "On PlayStation 5 Pro it also added upgraded PSSR support."
+   ],
+   "source": {
+    "name": "Gematsu",
+    "url": "https://www.gematsu.com/2026/07/arknights-endfield-version-update-homecoming-launches-july-16"
+   }
+  }
+ ]
+}
