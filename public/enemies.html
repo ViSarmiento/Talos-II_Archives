@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <script src="/js/loader.js"></script>
+  <title>Enemies – Talos-II Archives</title>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono&display=swap" rel="stylesheet"><link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/enemies.css">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+</head>
+<body data-page="enemies"><main>
+  <h2 data-decrypt>Enemies</h2>
+  <p class="dim" style="margin:0 0 6px">Every hostile on record, by faction and threat tier. Open one for its stats, resistances, stagger data and where to find it.</p>
+  <div class="tools"><div class="uidbar" style="flex:1;min-width:200px"><input id="s" placeholder="Search enemies" aria-label="Search enemies"></div></div>
+  <div class="fbar" id="fl"></div>
+  <p class="dim" id="cnt"></p>
+  <div id="list"><p class="dim">Loading the hostile index…</p></div>
+  <p class="en-foot" id="src"></p>
+</main>
+<dialog class="en-dlg" id="dlg" aria-labelledby="dlg-t"></dialog>
+<script src="/js/data.js"></script><script src="/js/core.js"></script><script src="/js/app.js"></script>
+<script>
+  // data: /data/enemies.json (from endfield.wiki.gg, CC BY-SA). Sprites are hot-linked from the wiki without a referrer.
+  const TIER_COL = { Common: '#8d909a', Advanced: '#6fc3e8', Elite: '#ffd21f', Alpha: '#ff8a2e', Boss: '#ff6a3d' };
+  const RES_COL = { Physical: 'var(--phy)', Heat: 'var(--heat)', Electric: 'var(--ele)', Cryo: 'var(--cryo)', Nature: 'var(--nat)', 'Æther': '#e8d9a8' };
+  const sprite = e => `${WIKI_IMG}/${encodeURIComponent(e.sprite)}`;
+  const enInitials = n => n.replace(/[^A-Za-zÆα-ω ]/g, '').split(/\s+/).filter(Boolean).slice(0, 2).map(w => w[0]).join('');
+  const num = v => Number(v).toLocaleString('en-US');
+  let DATA = null, all = [];
+  const f = { fac: '', tier: '' };
+
+  const pic = (e, eager) => `<div class="en-pic"><span class="en-ini" aria-hidden="true">${esc(enInitials(e.name))}</span><img src="${esc(sprite(e))}" alt="" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" referrerpolicy="no-referrer" draggable="false" onload="this.parentNode.classList.add('ok')" onerror="this.remove()"></div>`;
+  const card = (e, i) => `<button type="button" class="en-c" data-e="${esc(e.slug)}" style="--en-t:${TIER_COL[e.tier]}" aria-label="${esc(e.name)}, ${esc(e.tier)}, ${esc(e.faction)}">
+      ${pic(e, i < 18)}<span class="en-tr">${esc(e.tier)}</span>${e.stats ? '<span class="en-dt" title="Full stats on file">DATA</span>' : ''}
+      <span class="en-nm">${esc(e.name)}</span></button>`;
+
+  function draw() {
+    const q = key($('#s').value);
+    const list = all.filter(e => (!f.fac || e.faction === f.fac) && (!f.tier || e.tier === f.tier) && key(e.name).includes(q));
+    const chip = (attr, val, label, on, c) => `<button class="chip ${on ? 'on' : ''}" data-${attr}="${esc(val)}"${c ? ` style="--c:${c}"` : ''}>${esc(label)}</button>`;
+    $('#fl').innerHTML = `<div class="chips">${Object.keys(DATA.factions).map(x => chip('ff', x, x, f.fac === x)).join('')}</div><span class="sep"></span>
+      <div class="chips">${DATA.tiers.map(t => chip('ft', t, t, f.tier === t, TIER_COL[t])).join('')}</div>`;
+    let i = 0;
+    const groups = Object.keys(DATA.factions).map(fac => {
+      const g = list.filter(e => e.faction === fac); if (!g.length) return '';
+      return `<section class="en-grp"><div class="en-sec" role="heading" aria-level="3"><i class="en-haz" aria-hidden="true"></i>${esc(fac.toUpperCase())} <em>// ${esc(DATA.factions[fac])}</em><span>${g.length}</span></div><div class="en-grid">${g.map(e => card(e, i++)).join('')}</div></section>`;
+    }).join('');
+    $('#list').innerHTML = groups || '<p class="dim">No enemies match those filters.</p>';
+    $('#cnt').textContent = `${list.length} of ${all.length} enemies shown.`;
+  }
+
+  // ---- detail dossier ----
+  const dlg = $('#dlg');
+  function resBars(res) {
+    return `<div class="en-res">${Object.entries(res).map(([k, v]) => { const tag = v < 1 ? 'RESIST' : v > 1 ? 'WEAK' : ''; return `<div class="en-rr${v < 1 ? ' lo' : v > 1 ? ' hi' : ''}" style="--c:${RES_COL[k] || 'var(--phy)'}"><span>${esc(k)}</span><i style="--v:${Math.min(v, 1.5) / 1.5}"></i><b>${v}x</b><em>${tag}</em></div>` }).join('')}</div>`;
+  }
+  function statTable(s) {
+    return `<div class="en-tw"><table class="en-st"><thead><tr><th>LV</th>${s.levels.map(l => `<th>${l}</th>`).join('')}</tr></thead><tbody>${['HP', 'ATK', 'DEF'].map(k => `<tr><th>${k}</th>${s[k].map(v => `<td>${num(v)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  }
+  const kv = (k, v) => `<div><dt>${k}</dt><dd>${v}</dd></div>`;
+  function open(slug, push = true) {
+    const idx = all.findIndex(e => e.slug === slug), e = all[idx]; if (!e) return;
+    const s = e.stagger;
+    dlg.style.setProperty("--en-t", TIER_COL[e.tier]);
+    dlg.innerHTML = `<div class="en-fr"><div class="en-in">
+      <div class="en-hd"><i class="en-haz" aria-hidden="true"></i><span class="en-k">HOSTILE DOSSIER <em>// ${esc(e.faction.toUpperCase())}</em></span><span class="en-code" aria-hidden="true"></span><span class="en-tg">${esc(e.tier)}</span><button type="button" class="en-x" data-x aria-label="Close">✕</button></div>
+      <div class="en-body">
+        <div class="en-side">${pic(e, true)}${e.id ? `<p class="en-id">${esc(e.id)}</p>` : ''}</div>
+        <div class="en-main">
+          <h3 id="dlg-t">${esc(e.name)}</h3>
+          ${e.desc ? `<p class="en-q">“${esc(e.desc)}”</p>` : `<p class="en-q dim">${esc(DATA.factions[e.faction])}</p>`}
+          ${e.stats ? `
+            <div class="en-lbl">ATTRIBUTES</div>${statTable(e.stats)}
+            <div class="en-lbl">STAGGER &amp; COMBAT</div>
+            <dl class="en-kv">${kv('Stagger HP', s.hp)}${kv('Stagger recovery', s.recovery + 's')}${kv('Finisher ATK', s.finisherAtk + 'x')}${kv('Finisher SP', s.finisherSp)}${kv('Attack range', e.range + 'm')}${kv('Weight', e.weight)}</dl>
+            <div class="en-lbl">RESISTANCES <em>damage taken multiplier</em></div>${resBars(e.res)}
+            <div class="en-lbl">FIELD DATA</div>
+            <dl class="en-kv two">${kv('Location', e.where.length ? esc(e.where.join(', ')) : 'Not recorded')}${kv('Drops', e.drops.length ? esc(e.drops.join(', ')) : 'None recorded')}</dl>
+            ${e.notes.length ? `<div class="en-lbl">COMBAT NOTES</div><ul class="en-nt">${e.notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul>` : ''}`
+          : `<p class="en-na">Full stats for this enemy are not in the archive yet. Its page on the Endfield Talos Wiki has the attributes, resistances and locations.</p>`}
+          <p class="en-src">SOURCE // <a href="${esc(e.wiki)}" target="_blank" rel="noopener noreferrer">Endfield Talos Wiki</a></p>
+        </div>
+      </div>
+      <div class="en-ft"><button type="button" data-n="-1">‹ PREV</button><span>${String(idx + 1).padStart(2, '0')} / ${all.length}</span><button type="button" data-n="1">NEXT ›</button></div>
+    </div></div>`;
+    if (!dlg.open) dlg.showModal();
+    if (push && location.hash !== '#' + slug) history.replaceState(null, '', '#' + slug);
+  }
+  const close = () => { dlg.close() };
+  dlg.addEventListener('close', () => { if (location.hash) history.replaceState(null, '', location.pathname + location.search) });
+  dlg.addEventListener('click', e => {
+    if (e.target === dlg || e.target.closest('[data-x]')) return close();
+    const n = e.target.closest('[data-n]'); if (!n) return;
+    const i = all.findIndex(x => '#' + x.slug === location.hash); open(all[(i + +n.dataset.n + all.length) % all.length].slug);
+  });
+  dlg.addEventListener('keydown', e => { if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') dlg.querySelector(`[data-n="${e.key === 'ArrowLeft' ? -1 : 1}"]`)?.click() });
+
+  document.addEventListener('click', e => {
+    const c = e.target.closest('.en-c'); if (c) return open(c.dataset.e);
+    const ff = e.target.closest('[data-ff]'), ft = e.target.closest('[data-ft]');
+    if (ff) f.fac = f.fac === ff.dataset.ff ? '' : ff.dataset.ff;
+    else if (ft) f.tier = f.tier === ft.dataset.ft ? '' : ft.dataset.ft;
+    else return;
+    draw();
+  });
+  $('#s').oninput = draw;
+
+  const ready = fetch('/data/enemies.json').then(r => { if (!r.ok) throw 0; return r.json() }).then(d => {
+    DATA = d; all = d.enemies;
+    draw();
+    $('#src').innerHTML = `Data from the <a href="https://endfield.wiki.gg/wiki/Enemies" target="_blank" rel="noopener noreferrer">Endfield Talos Wiki</a> (CC BY-SA), archived ${esc(String(d.updated).replace(/-/g, '.'))}. ${all.filter(e => e.stats).length} enemies have full stats on file; the rest link to their wiki page.`;
+    const h = decodeURIComponent(location.hash.slice(1)); if (h) open(h, false);
+    // wait for the first row of sprites, like the operator pages wait for their art
+    return Promise.all([...document.querySelectorAll('.en-pic img')].slice(0, 12).map(i => i.complete ? 0 : new Promise(r => { i.addEventListener('load', r, { once: true }); i.addEventListener('error', r, { once: true }) })));
+  }).catch(() => { $('#list').innerHTML = '<p class="dim">The enemy index could not be loaded. Try again in a moment.</p>' });
+  window.FL && window.FL.wait(ready);
+  addEventListener('hashchange', () => { const h = decodeURIComponent(location.hash.slice(1)); if (h && all.length) open(h, false) });
+</script>
+</body>
+</html>

@@ -30,8 +30,8 @@ function newsArt(it) {
 const NEWS_NOTEXT = /^The full text is on the official/i;   // placeholder the API/snapshot uses when an article's text could not be read
 const newsReal = it => (it.body || []).filter(t => t && !NEWS_NOTEXT.test(t));
 const newsBody = it => { const b = newsReal(it); return b.length ? b.map(t => /^# /.test(t) ? `<h4>${esc(t.slice(2))}</h4>` : `<p>${esc(t)}</p>`).join('') : `<p class="nf-na">The text of this notice could not be loaded here. Open it on the official Arknights: Endfield site${it.source && it.source.url ? ` <a href="${esc(it.source.url)}" target="_blank" rel="noopener noreferrer">(read the full notice →)</a>` : ''}.</p>` };
-const newsLead = it => { const p = newsReal(it).filter(t => !/^# /.test(t)); return p.find(t => t.length > 40 && !/^Dear /i.test(t)) || p[0] || 'Open the dossier for details.' };
 
+// cards show only the art and tag; the title sits in the side panel (no summary line)
 function newsCarousel(root, all) {
   const items = all.filter(i => i.feature).slice(0, 6), n = items.length;
   if (!n) return;
@@ -45,7 +45,7 @@ function newsCarousel(root, all) {
       <div class="nw-tx" data-r="tx"></div>
       <div class="nw-st" role="group" aria-roledescription="carousel" aria-label="Latest news. Use the arrow keys to browse.">${items.map((it, i) => `
         <a class="nw-c" href="/news#${esc(it.id)}" data-i="${i}" style="--k:${newsColor(it.tag)}" aria-label="${esc(it.title)}">
-          ${newsArt(it)}<span class="nw-sh"></span><span class="nw-cg">${esc(it.tag)}</span><b class="nw-ct">${esc(it.title)}</b>
+          ${newsArt(it)}<span class="nw-sh"></span><span class="nw-cg">${esc(it.tag)}</span>
         </a>`).join('')}</div>
     </div>
     <div class="nw-ft"><span class="nw-acc">ACCESS: ENDMINISTRATOR</span>
@@ -69,7 +69,7 @@ function newsCarousel(root, all) {
     const it = items[cur], pane = document.createElement('div');
     pane.className = 'nw-sw in'; pane.style.setProperty('--k', newsColor(it.tag));
     pane.innerHTML = `<div class="nw-meta"><span class="nw-tag">${esc(it.tag)}</span><span>${esc(newsDate(it.date))}</span></div>
-      <h3>${esc(it.title)}</h3><p>${esc(newsLead(it))}</p><a class="nw-go" href="/news#${esc(it.id)}"><span>OPEN DOSSIER</span><i aria-hidden="true">→</i></a>`;
+      <h3>${esc(it.title)}</h3><a class="nw-go" href="/news#${esc(it.id)}"><span>OPEN DOSSIER</span><i aria-hidden="true">→</i></a>`;
     tx.querySelectorAll('.nw-sw:not(.out)').forEach(o => { o.classList.remove('in'); o.classList.add('out'); o.inert = true; setTimeout(() => o.remove(), reduce ? 0 : 520) });
     tx.appendChild(pane);
     restart();

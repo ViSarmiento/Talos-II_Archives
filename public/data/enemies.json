@@ -1,0 +1,1030 @@
+{
+ "updated": "2026-12-10",
+ "source": "https://endfield.wiki.gg/wiki/Enemies (CC BY-SA)",
+ "tiers": ["Common", "Advanced", "Elite", "Alpha", "Boss"],
+ "factions": {
+  "Landbreakers": "Raider clans that roam the wildlands of Talos-II.",
+  "Aggeloi": "Animated matter entities that form around Originium and Æther.",
+  "Cangzei Pirates": "Outlaws operating out of Qingbo Stockade in Wuling.",
+  "Wildlife": "Creatures indigenous to Talos-II.",
+  "Blightshades": "Residual Æther left behind by the VLR.",
+  "Foundite": "Creations of the Foundation.",
+  "Witchcraft Creation": "Constructs born of Sarkaz Originium Arts.",
+  "Unclassified": "Hostiles with no recorded faction."
+ },
+ "count": 86,
+ "enemies": [
+  {
+   "slug": "bonekrusher-ripptusk",
+   "name": "Bonekrusher Ripptusk",
+   "tier": "Common",
+   "faction": "Landbreakers",
+   "sprite": "Bonekrusher_Ripptusk_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Bonekrusher_Ripptusk"
+  },
+  {
+   "slug": "elite-ripptusk",
+   "name": "Elite Ripptusk",
+   "tier": "Common",
+   "faction": "Landbreakers",
+   "sprite": "Elite_Ripptusk_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Elite_Ripptusk"
+  },
+  {
+   "slug": "hazefyre-tuskbeast",
+   "name": "Hazefyre Tuskbeast",
+   "tier": "Common",
+   "faction": "Landbreakers",
+   "sprite": "Hazefyre_Tuskbeast_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Hazefyre_Tuskbeast"
+  },
+  {
+   "slug": "hazefyre-claw",
+   "name": "Hazefyre Claw",
+   "tier": "Common",
+   "faction": "Landbreakers",
+   "sprite": "Hazefyre_Claw_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Hazefyre_Claw"
+  },
+  {
+   "slug": "bonekrusher-raider",
+   "name": "Bonekrusher Raider",
+   "tier": "Common",
+   "faction": "Landbreakers",
+   "sprite": "Bonekrusher_Raider_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Bonekrusher_Raider"
+  },
+  {
+   "slug": "elite-raider",
+   "name": "Elite Raider",
+   "tier": "Common",
+   "faction": "Landbreakers",
+   "sprite": "Elite_Raider_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Elite_Raider"
+  },
+  {
+   "slug": "bonekrusher-ambusher",
+   "name": "Bonekrusher Ambusher",
+   "tier": "Common",
+   "faction": "Landbreakers",
+   "sprite": "Bonekrusher_Ambusher_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Bonekrusher_Ambusher"
+  },
+  {
+   "slug": "elite-ambusher",
+   "name": "Elite Ambusher",
+   "tier": "Common",
+   "faction": "Landbreakers",
+   "sprite": "Elite_Ambusher_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Elite_Ambusher"
+  },
+  {
+   "slug": "bonekrusher-infiltrator",
+   "name": "Bonekrusher Infiltrator",
+   "tier": "Common",
+   "faction": "Landbreakers",
+   "sprite": "Bonekrusher_Infiltrator_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Bonekrusher_Infiltrator"
+  },
+  {
+   "slug": "bonekrusher-vanguard",
+   "name": "Bonekrusher Vanguard",
+   "tier": "Common",
+   "faction": "Landbreakers",
+   "sprite": "Bonekrusher_Vanguard_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Bonekrusher_Vanguard"
+  },
+  {
+   "slug": "bonekrusher-pyromancer",
+   "name": "Bonekrusher Pyromancer",
+   "tier": "Advanced",
+   "faction": "Landbreakers",
+   "sprite": "Bonekrusher_Pyromancer_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Bonekrusher_Pyromancer"
+  },
+  {
+   "slug": "bonekrusher-arsonist",
+   "name": "Bonekrusher Arsonist",
+   "tier": "Advanced",
+   "faction": "Landbreakers",
+   "sprite": "Bonekrusher_Arsonist_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Bonekrusher_Arsonist"
+  },
+  {
+   "slug": "bonekrusher-ballista",
+   "name": "Bonekrusher Ballista",
+   "tier": "Elite",
+   "faction": "Landbreakers",
+   "sprite": "Bonekrusher_Ballista_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Bonekrusher_Ballista"
+  },
+  {
+   "slug": "bonekrusher-executioner",
+   "name": "Bonekrusher Executioner",
+   "tier": "Elite",
+   "faction": "Landbreakers",
+   "sprite": "Bonekrusher_Executioner_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Bonekrusher_Executioner"
+  },
+  {
+   "slug": "elite-executioner",
+   "name": "Elite Executioner",
+   "tier": "Elite",
+   "faction": "Landbreakers",
+   "sprite": "Elite_Executioner_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Elite_Executioner"
+  },
+  {
+   "slug": "bonekrusher-siegeknuckles",
+   "name": "Bonekrusher Siegeknuckles",
+   "tier": "Elite",
+   "faction": "Landbreakers",
+   "sprite": "Bonekrusher_Siegeknuckles_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Bonekrusher_Siegeknuckles",
+   "id": "eny_0075_lbroshan",
+   "desc": "A Landbreaker combatant equipped with heavy explosive gauntlets.",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [1246, 8942, 56582, 222753, 535821, 825447],
+    "ATK": [26, 124, 386, 958, 1442, 1652],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 320,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 50
+   },
+   "range": 6,
+   "weight": 1,
+   "res": {
+    "Physical": 0.8,
+    "Heat": 1,
+    "Electric": 0.8,
+    "Cryo": 0.8,
+    "Nature": 0.8,
+    "Æther": 1
+   },
+   "where": ["Originium Science Park"],
+   "drops": ["Siegeknuckles Gauntlets"],
+   "notes": ["Guards in a blocking stance that throws off reactive armor scales.", "Chains explosive punch combos, a rushing charge, and a pull into a ground slam."]
+  },
+  {
+   "slug": "rhodagn-the-bonekrushing-fist",
+   "name": "Rhodagn the Bonekrushing Fist",
+   "tier": "Boss",
+   "faction": "Landbreakers",
+   "sprite": "Rhodagn_the_Bonekrushing_Fist_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Rhodagn_the_Bonekrushing_Fist",
+   "id": "eny_0051_rodin",
+   "desc": "The right fist of Nefarith and the most feared Bonekrusher soldier of the clan.",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [3461, 24839, 157171, 618759, 1488392, 2292909],
+    "ATK": [66, 310, 965, 2395, 3604, 4130],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 280,
+    "recovery": 10,
+    "finisherAtk": 1.75,
+    "finisherSp": 100
+   },
+   "range": 12,
+   "weight": 2,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Valley Pass"],
+   "drops": [],
+   "notes": ["Drags operators toward him with ventilation pipes.", "Below about two-thirds HP he moves on to fire attacks and ground-slam combos."]
+  },
+  {
+   "slug": "nefarith-bonekrusher",
+   "name": "Nefarith, \"Bonekrusher\"",
+   "tier": "Boss",
+   "faction": "Landbreakers",
+   "sprite": "Nefarith,_\"Bonekrusher\"_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Nefarith,_%22Bonekrusher%22",
+   "id": "eny_0078_nefarp1",
+   "desc": "Thanks to Nefarith, the \"Bonekrushers\" became a byword for terror in the Civilization Band.",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [2354, 16890, 106876, 420756, 1012106, 1559178],
+    "ATK": [46, 217, 675, 1677, 2523, 2891],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 480,
+    "recovery": 11,
+    "finisherAtk": 1.75,
+    "finisherSp": 100
+   },
+   "range": 12,
+   "weight": 2,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Wuling City"],
+   "drops": [],
+   "notes": ["Her Æther energy waves can only be dodged with a Xiranite jump.", "A charged leap can be interrupted by a Xiranite jump into a dive attack."]
+  },
+  {
+   "slug": "nefarith-conqueror",
+   "name": "Nefarith, \"Conqueror\"",
+   "tier": "Boss",
+   "faction": "Landbreakers",
+   "sprite": "Nefarith,_\"Conqueror\"_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Nefarith,_%22Conqueror%22",
+   "id": "eny_0079_nefarp2",
+   "desc": "The Conqueror's inner perception of herself. She does not hide her desire to lay waste to Civilization.",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [2631, 18878, 119450, 470257, 1131178, 1742611],
+    "ATK": [39, 186, 579, 1437, 2163, 2478],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 480,
+    "recovery": 16,
+    "finisherAtk": 1.75,
+    "finisherSp": 100
+   },
+   "range": 12,
+   "weight": 2,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Wuling City"],
+   "drops": [],
+   "notes": ["An Æther barrier shields her; interrupt her charge-up to drop it for a short time.", "Interrupt the spacetime tear before it roots your operators.", "Operators caught in an Ankhor are freed by attacking it."]
+  },
+  {
+   "slug": "ram",
+   "name": "Ram",
+   "tier": "Common",
+   "faction": "Aggeloi",
+   "sprite": "Ram_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Ram"
+  },
+  {
+   "slug": "ram-alpha",
+   "name": "Ram α",
+   "tier": "Common",
+   "faction": "Aggeloi",
+   "sprite": "Ram_α_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Ram_%CE%B1"
+  },
+  {
+   "slug": "sting",
+   "name": "Sting",
+   "tier": "Common",
+   "faction": "Aggeloi",
+   "sprite": "Sting_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Sting"
+  },
+  {
+   "slug": "sting-alpha",
+   "name": "Sting α",
+   "tier": "Common",
+   "faction": "Aggeloi",
+   "sprite": "Sting_α_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Sting_%CE%B1"
+  },
+  {
+   "slug": "falsewings",
+   "name": "Falsewings",
+   "tier": "Common",
+   "faction": "Aggeloi",
+   "sprite": "Falsewings_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Falsewings"
+  },
+  {
+   "slug": "falsewings-alpha",
+   "name": "Falsewings α",
+   "tier": "Common",
+   "faction": "Aggeloi",
+   "sprite": "Falsewings_Alpha_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Falsewings_%CE%B1"
+  },
+  {
+   "slug": "mudflow",
+   "name": "Mudflow",
+   "tier": "Common",
+   "faction": "Aggeloi",
+   "sprite": "Mudflow_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Mudflow"
+  },
+  {
+   "slug": "mudflow-delta",
+   "name": "Mudflow δ",
+   "tier": "Common",
+   "faction": "Aggeloi",
+   "sprite": "Mudflow_Delta_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Mudflow_%CE%B4"
+  },
+  {
+   "slug": "hedron",
+   "name": "Hedron",
+   "tier": "Common",
+   "faction": "Aggeloi",
+   "sprite": "Hedron_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Hedron"
+  },
+  {
+   "slug": "hedron-delta",
+   "name": "Hedron δ",
+   "tier": "Common",
+   "faction": "Aggeloi",
+   "sprite": "Hedron_Delta_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Hedron_%CE%B4"
+  },
+  {
+   "slug": "prism",
+   "name": "Prism",
+   "tier": "Common",
+   "faction": "Aggeloi",
+   "sprite": "Prism_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Prism"
+  },
+  {
+   "slug": "heavy-ram",
+   "name": "Heavy Ram",
+   "tier": "Advanced",
+   "faction": "Aggeloi",
+   "sprite": "Heavy_Ram_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Heavy_Ram"
+  },
+  {
+   "slug": "heavy-ram-alpha",
+   "name": "Heavy Ram α",
+   "tier": "Advanced",
+   "faction": "Aggeloi",
+   "sprite": "Heavy_Ram_α_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Heavy_Ram_%CE%B1"
+  },
+  {
+   "slug": "heavy-sting",
+   "name": "Heavy Sting",
+   "tier": "Advanced",
+   "faction": "Aggeloi",
+   "sprite": "Heavy_Sting_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Heavy_Sting"
+  },
+  {
+   "slug": "heavy-sting-alpha",
+   "name": "Heavy Sting α",
+   "tier": "Advanced",
+   "faction": "Aggeloi",
+   "sprite": "Heavy_Sting_α_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Heavy_Sting_%CE%B1"
+  },
+  {
+   "slug": "effigy",
+   "name": "Effigy",
+   "tier": "Elite",
+   "faction": "Aggeloi",
+   "sprite": "Effigy_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Effigy"
+  },
+  {
+   "slug": "sentinel",
+   "name": "Sentinel",
+   "tier": "Elite",
+   "faction": "Aggeloi",
+   "sprite": "Sentinel_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Sentinel"
+  },
+  {
+   "slug": "tidewalker",
+   "name": "Tidewalker",
+   "tier": "Elite",
+   "faction": "Aggeloi",
+   "sprite": "Tidewalker_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Tidewalker"
+  },
+  {
+   "slug": "tidewalker-delta",
+   "name": "Tidewalker δ",
+   "tier": "Elite",
+   "faction": "Aggeloi",
+   "sprite": "Tidewalker_Delta_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Tidewalker_%CE%B4"
+  },
+  {
+   "slug": "walking-chrysopolis",
+   "name": "Walking Chrysopolis",
+   "tier": "Alpha",
+   "faction": "Aggeloi",
+   "sprite": "Walking_Chrysopolis_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Walking_Chrysopolis",
+   "id": "eny_0077_agshield",
+   "desc": "The \"Thureoron\" (archive ID: ACL156) is a pattern furnished with a shield-like structure that protects its halo.",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [1385, 9936, 62869, 247504, 595357, 917164],
+    "ATK": [59, 279, 868, 2156, 3244, 3717],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 320,
+    "recovery": 9,
+    "finisherAtk": 1.5,
+    "finisherSp": 50
+   },
+   "range": 2.8,
+   "weight": 1.5,
+   "res": {
+    "Physical": 0.8,
+    "Heat": 0.8,
+    "Electric": 1,
+    "Cryo": 0.8,
+    "Nature": 0.8,
+    "Æther": 1
+   },
+   "where": [],
+   "drops": ["Natural Chrysopolis Ingot"],
+   "notes": ["In its Normal state it pulls nearby operators in.", "In Bastion state the front shield reflects attacks; hit the exposed back instead."]
+  },
+  {
+   "slug": "tidalklast",
+   "name": "Tidalklast",
+   "tier": "Alpha",
+   "faction": "Aggeloi",
+   "sprite": "Tidalklast_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Tidalklast",
+   "id": "eny_0090_wgabyss",
+   "desc": "The \"Anavatklydan\" (archive ID: AGM32L) is a non-model variant of AGM321.",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [1385, 9936, 62869, 247504, 595357, 917164],
+    "ATK": [66, 310, 965, 2395, 3604, 4130],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 640,
+    "recovery": 13,
+    "finisherAtk": 1.5,
+    "finisherSp": 50
+   },
+   "range": 2.8,
+   "weight": 1.5,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 0.8,
+    "Cryo": 0.8,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Energy Alluvium: Marker Stone"],
+   "drops": ["Instant Vintage"],
+   "notes": ["Alternates between tentacle strikes up close and a ranged state.", "In the ranged state it encases itself in ice and fires Cryo lasers, barrages and ground shockwaves."]
+  },
+  {
+   "slug": "triaggelos",
+   "name": "Triaggelos",
+   "tier": "Boss",
+   "faction": "Aggeloi",
+   "sprite": "Triaggelos_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Triaggelos",
+   "id": "eny_0045_agtrinit",
+   "desc": "NO PREVIOUS RECORDS. This has been classified as an Aggelos due to the nature of its formation.",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [1385, 9936, 62869, 247504, 595357, 917164],
+    "ATK": [66, 310, 965, 2395, 3604, 4130],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 280,
+    "recovery": 11,
+    "finisherAtk": 1.75,
+    "finisherSp": 100
+   },
+   "range": 12,
+   "weight": 2,
+   "res": {
+    "Physical": 0.8,
+    "Heat": 0.8,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 0.8,
+    "Æther": 1
+   },
+   "where": ["Origin Lodespring"],
+   "drops": [],
+   "notes": ["Three phases: Assault Form fights up close.", "Search Form calls in Aggeloi and sends out shockwaves.", "Trickery Form turns stealthy and attacks with projectiles and lasers."]
+  },
+  {
+   "slug": "marble-aggelomoirai-palecore",
+   "name": "Marble Aggelomoirai (palecore)",
+   "tier": "Boss",
+   "faction": "Aggeloi",
+   "sprite": "Marble_Aggelomoirai_palecore_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Marble_Aggelomoirai"
+  },
+  {
+   "slug": "marble-appendage",
+   "name": "Marble Appendage",
+   "tier": "Boss",
+   "faction": "Aggeloi",
+   "sprite": "Marble_Appendage_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Marble_Appendage"
+  },
+  {
+   "slug": "marble-aggelomoirai-palesent",
+   "name": "Marble Aggelomoirai (palesent)",
+   "tier": "Boss",
+   "faction": "Aggeloi",
+   "sprite": "Marble_Aggelomoirai_palesent_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Marble_Aggelomoirai"
+  },
+  {
+   "slug": "road-plunderer",
+   "name": "Road Plunderer",
+   "tier": "Common",
+   "faction": "Cangzei Pirates",
+   "sprite": "Road_Plunderer_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Road_Plunderer"
+  },
+  {
+   "slug": "highway-reaver",
+   "name": "Highway Reaver",
+   "tier": "Common",
+   "faction": "Cangzei Pirates",
+   "sprite": "Highway_Reaver_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Highway_Reaver"
+  },
+  {
+   "slug": "grove-archer",
+   "name": "Grove Archer",
+   "tier": "Common",
+   "faction": "Cangzei Pirates",
+   "sprite": "Grove_Archer_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Grove_Archer"
+  },
+  {
+   "slug": "sweeping-wind",
+   "name": "Sweeping Wind",
+   "tier": "Common",
+   "faction": "Cangzei Pirates",
+   "sprite": "Sweeping_Wind_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Sweeping_Wind"
+  },
+  {
+   "slug": "cloud-stalker",
+   "name": "Cloud Stalker",
+   "tier": "Advanced",
+   "faction": "Cangzei Pirates",
+   "sprite": "Cloud_Stalker_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Cloud_Stalker"
+  },
+  {
+   "slug": "nimbus-razor",
+   "name": "Nimbus Razor",
+   "tier": "Advanced",
+   "faction": "Cangzei Pirates",
+   "sprite": "Nimbus_Razor_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Nimbus_Razor"
+  },
+  {
+   "slug": "hill-smasher",
+   "name": "Hill Smasher",
+   "tier": "Elite",
+   "faction": "Cangzei Pirates",
+   "sprite": "Hill_Smasher_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Hill_Smasher"
+  },
+  {
+   "slug": "cloud-obliterator",
+   "name": "Cloud Obliterator",
+   "tier": "Elite",
+   "faction": "Cangzei Pirates",
+   "sprite": "Cloud_Obliterator_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Cloud_Obliterator"
+  },
+  {
+   "slug": "breaking-gust",
+   "name": "Breaking Gust",
+   "tier": "Elite",
+   "faction": "Cangzei Pirates",
+   "sprite": "Breaking_Gust_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Breaking_Gust"
+  },
+  {
+   "slug": "ruan-yi",
+   "name": "Ruan Yi",
+   "tier": "Boss",
+   "faction": "Cangzei Pirates",
+   "sprite": "Ruan_Yi_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Ruan_Yi",
+   "id": "eny_0081_ruanyi",
+   "desc": "Ruan Yi had kept his anger in check for years.",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [3323, 23845, 150884, 594009, 1428856, 2201192],
+    "ATK": [66, 310, 965, 2395, 3604, 4130],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 300,
+    "recovery": 15,
+    "finisherAtk": 1.75,
+    "finisherSp": 100
+   },
+   "range": 12,
+   "weight": 2,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 0.8,
+    "Cryo": 1,
+    "Nature": 0.8,
+    "Æther": 1
+   },
+   "where": ["Qingbo Stockade"],
+   "drops": [],
+   "notes": ["Blocks attacks until Xiranite breaks his guard.", "At low HP he enrages and raises explosive roots.", "Activating the Xiranite Energy he leaves behind suppresses him."]
+  },
+  {
+   "slug": "aethillu",
+   "name": "Æthillu",
+   "tier": "Common",
+   "faction": "Wildlife",
+   "sprite": "Æthillu_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/%C3%86thillu"
+  },
+  {
+   "slug": "acid-originium-slug",
+   "name": "Acid Originium Slug",
+   "tier": "Common",
+   "faction": "Wildlife",
+   "sprite": "Acid_Originium_Slug_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Acid_Originium_Slug"
+  },
+  {
+   "slug": "acid-originium-slug-alpha",
+   "name": "Acid Originium Slug α",
+   "tier": "Common",
+   "faction": "Wildlife",
+   "sprite": "Acid_Originium_Slug_Alpha_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Acid_Originium_Slug_%CE%B1"
+  },
+  {
+   "slug": "firemist-originium-slug",
+   "name": "Firemist Originium Slug",
+   "tier": "Common",
+   "faction": "Wildlife",
+   "sprite": "Firemist_Originium_Slug_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Firemist_Originium_Slug"
+  },
+  {
+   "slug": "blazemist-originium-slug",
+   "name": "Blazemist Originium Slug",
+   "tier": "Common",
+   "faction": "Wildlife",
+   "sprite": "Blazemist_Originium_Slug_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Blazemist_Originium_Slug"
+  },
+  {
+   "slug": "indigenous-pincerbeast",
+   "name": "Indigenous Pincerbeast",
+   "tier": "Common",
+   "faction": "Wildlife",
+   "sprite": "Indigenous_Pincerbeast_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Indigenous_Pincerbeast"
+  },
+  {
+   "slug": "brutal-pincerbeast",
+   "name": "Brutal Pincerbeast",
+   "tier": "Common",
+   "faction": "Wildlife",
+   "sprite": "Brutal_Pincerbeast_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Brutal_Pincerbeast"
+  },
+  {
+   "slug": "waterlamp",
+   "name": "Waterlamp",
+   "tier": "Common",
+   "faction": "Wildlife",
+   "sprite": "Waterlamp_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Waterlamp"
+  },
+  {
+   "slug": "rockhowler",
+   "name": "Rockhowler",
+   "tier": "Common",
+   "faction": "Wildlife",
+   "sprite": "Rockhowler_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Rockhowler"
+  },
+  {
+   "slug": "quillbeast",
+   "name": "Quillbeast",
+   "tier": "Advanced",
+   "faction": "Wildlife",
+   "sprite": "Quillbeast_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Quillbeast"
+  },
+  {
+   "slug": "imbued-quillbeast",
+   "name": "Imbued Quillbeast",
+   "tier": "Advanced",
+   "faction": "Wildlife",
+   "sprite": "Imbued_Quillbeast_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Imbued_Quillbeast"
+  },
+  {
+   "slug": "tunneling-nidwyrm",
+   "name": "Tunneling Nidwyrm",
+   "tier": "Advanced",
+   "faction": "Wildlife",
+   "sprite": "Tunneling_Nidwyrm_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Tunneling_Nidwyrm"
+  },
+  {
+   "slug": "axe-armorbeast",
+   "name": "Axe Armorbeast",
+   "tier": "Elite",
+   "faction": "Wildlife",
+   "sprite": "Axe_Armorbeast_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Axe_Armorbeast"
+  },
+  {
+   "slug": "hazefyre-axe-armorbeast",
+   "name": "Hazefyre Axe Armorbeast",
+   "tier": "Elite",
+   "faction": "Wildlife",
+   "sprite": "Hazefyre_Axe_Armorbeast_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Hazefyre_Axe_Armorbeast"
+  },
+  {
+   "slug": "spotted-rakerbeast",
+   "name": "Spotted Rakerbeast",
+   "tier": "Elite",
+   "faction": "Wildlife",
+   "sprite": "Spotted_Rakerbeast_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Spotted_Rakerbeast"
+  },
+  {
+   "slug": "glaring-rakerbeast",
+   "name": "Glaring Rakerbeast",
+   "tier": "Elite",
+   "faction": "Wildlife",
+   "sprite": "Glaring_Rakerbeast_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Glaring_Rakerbeast"
+  },
+  {
+   "slug": "armored-manglerbeast",
+   "name": "Armored Manglerbeast",
+   "tier": "Elite",
+   "faction": "Wildlife",
+   "sprite": "Armored_Manglerbeast_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Armored_Manglerbeast"
+  },
+  {
+   "slug": "skydrummer",
+   "name": "Skydrummer",
+   "tier": "Alpha",
+   "faction": "Wildlife",
+   "sprite": "Skydrummer_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Skydrummer",
+   "id": "eny_0082_hsbear",
+   "desc": "A howlerbeast that grew up in the wilderness. This beast is indigenous to Talos-II.",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [1661, 11923, 75442, 297005, 714428, 1100596],
+    "ATK": [66, 310, 965, 2395, 3604, 4130],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 320,
+    "recovery": 9,
+    "finisherAtk": 1.5,
+    "finisherSp": 50
+   },
+   "range": 7,
+   "weight": 2,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Energy Alluvium: Test Area"],
+   "drops": ["Howlerbeast Braid"],
+   "notes": ["At low HP it enrages: more charged attacks, more damage, and damage reduction until you interrupt it."]
+  },
+  {
+   "slug": "craghowler",
+   "name": "Craghowler",
+   "tier": "Alpha",
+   "faction": "Wildlife",
+   "sprite": "Craghowler_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Craghowler",
+   "id": "eny_0114_jzmking",
+   "desc": "Craghowlers are the dominant members of rockhowler communities.",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [2008, 14407, 91159, 358880, 863267, 1329887],
+    "ATK": [53, 248, 772, 1916, 2884, 3304],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 320,
+    "recovery": 9,
+    "finisherAtk": 1.5,
+    "finisherSp": 50
+   },
+   "range": 2.8,
+   "weight": 1.5,
+   "res": {
+    "Physical": 0.8,
+    "Heat": 0.8,
+    "Electric": 0.8,
+    "Cryo": 0.8,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Sword Vault Dale"],
+   "drops": [],
+   "notes": ["When enraged it smashes ruins to drop rocks on the field.", "Uses pillars to extend its reach and fakes a retreat before throwing huge rocks."]
+  },
+  {
+   "slug": "tuskbeast-blightshade",
+   "name": "Tuskbeast Blightshade",
+   "tier": "Common",
+   "faction": "Blightshades",
+   "sprite": "Tuskbeast_Blightshade_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Tuskbeast_Blightshade"
+  },
+  {
+   "slug": "ystf-vanguard-blightshade",
+   "name": "YSTF Vanguard Blightshade",
+   "tier": "Common",
+   "faction": "Blightshades",
+   "sprite": "YSTF_Vanguard_Blightshade_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/YSTF_Vanguard_Blightshade"
+  },
+  {
+   "slug": "ystf-elite-blightshade",
+   "name": "YSTF Elite Blightshade",
+   "tier": "Common",
+   "faction": "Blightshades",
+   "sprite": "YSTF_Elite_Blightshade_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/YSTF_Elite_Blightshade"
+  },
+  {
+   "slug": "quillbeast-blightshade",
+   "name": "Quillbeast Blightshade",
+   "tier": "Advanced",
+   "faction": "Blightshades",
+   "sprite": "Quillbeast_Blightshade_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Quillbeast_Blightshade"
+  },
+  {
+   "slug": "rakerbeast-blightshade",
+   "name": "Rakerbeast Blightshade",
+   "tier": "Elite",
+   "faction": "Blightshades",
+   "sprite": "Rakerbeast_Blightshade_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Rakerbeast_Blightshade"
+  },
+  {
+   "slug": "ystf-glaiver-blightshade",
+   "name": "YSTF Glaiver Blightshade",
+   "tier": "Elite",
+   "faction": "Blightshades",
+   "sprite": "YSTF_Glaiver_Blightshade_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/YSTF_Glaiver_Blightshade"
+  },
+  {
+   "slug": "ystf-captain-blightshade",
+   "name": "YSTF Captain Blightshade",
+   "tier": "Elite",
+   "faction": "Blightshades",
+   "sprite": "YSTF_Captain_Blightshade_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/YSTF_Captain_Blightshade"
+  },
+  {
+   "slug": "blitzcrash-blightshade",
+   "name": "Blitzcrash Blightshade",
+   "tier": "Alpha",
+   "faction": "Blightshades",
+   "sprite": "Blitzcrash_Blightshade_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Blitzcrash_Blightshade"
+  },
+  {
+   "slug": "alleikhreos-chiliarch",
+   "name": "Alleikhreos, Chiliarch",
+   "tier": "Boss",
+   "faction": "Foundite",
+   "sprite": "Alleikhreos,_Chiliarch_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Alleikhreos,_Chiliarch",
+   "id": "eny_0125_fdcentur",
+   "desc": "A creation of the Foundation and a veteran of countless battles.",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [3738, 26826, 169745, 668260, 1607463, 2476341],
+    "ATK": [66, 310, 965, 2395, 3604, 4130],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 320,
+    "recovery": 11,
+    "finisherAtk": 1.75,
+    "finisherSp": 100
+   },
+   "range": 12,
+   "weight": 2,
+   "res": {
+    "Physical": 0.8,
+    "Heat": 0.8,
+    "Electric": 0.8,
+    "Cryo": 0.8,
+    "Nature": 0.8,
+    "Æther": 1
+   },
+   "where": ["North Wuling Exclusion Zone"],
+   "drops": [],
+   "notes": ["Filling his Stagger meter to a node makes him drop a Foundite Weapon you can pick up and turn on him.", "When he is losing, he summons copies of himself from a rift."]
+  },
+  {
+   "slug": "woodcraft-slug",
+   "name": "Woodcraft Slug",
+   "tier": "Common",
+   "faction": "Witchcraft Creation",
+   "sprite": "Woodcraft_Slug_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Woodcraft_Slug"
+  },
+  {
+   "slug": "woodcraft-wanderer",
+   "name": "Woodcraft Wanderer",
+   "tier": "Elite",
+   "faction": "Witchcraft Creation",
+   "sprite": "Woodcraft_Wanderer_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Woodcraft_Wanderer"
+  },
+  {
+   "slug": "gloomwald-s-rage",
+   "name": "Gloomwald's Rage",
+   "tier": "Alpha",
+   "faction": "Witchcraft Creation",
+   "sprite": "Gloomwald's_Rage_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Gloomwald's_Rage"
+  },
+  {
+   "slug": "ereignis",
+   "name": "Ereignis",
+   "tier": "Boss",
+   "faction": "Unclassified",
+   "sprite": "Ereignis_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Ereignis",
+   "id": "eny_0080_reaper",
+   "desc": "What is the meaning of progress? What constitutes meaning? What is the nature of life?",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [886, 6359, 40236, 158402, 381028, 586985],
+    "ATK": [33, 155, 482, 1198, 1802, 2065],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 280,
+    "recovery": 20,
+    "finisherAtk": 1.75,
+    "finisherSp": 100
+   },
+   "range": 12,
+   "weight": 2,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": [],
+   "drops": [],
+   "notes": []
+  }
+ ]
+}

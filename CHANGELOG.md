@@ -1,6 +1,12 @@
 # Changelog
 Newest first. A new minor version is only used for a big change; small fixes are folded into the version they belong to.
 
+## 1.6.1 enemies database, cleaner news carousel
+- **New Enemies page** (`/enemies`, sidebar under DATABASE). All 86 hostiles from the Endfield Talos Wiki, grouped by faction (Landbreakers, Aggeloi, Cangzei Pirates, Wildlife, Blightshades, Foundite, Witchcraft Creation, Unclassified), with search and faction / tier filters (Common, Advanced, Elite, Alpha, Boss). Clicking a card opens a **hostile dossier**: description, HP / ATK / DEF at levels 1 to 90, stagger and combat data, resistance bars, location, drops and combat notes, with Prev / Next (arrow keys too) and a link to the wiki. `/enemies#<slug>` opens a dossier directly.
+- Data lives in `public/data/enemies.json`. 12 enemies (every boss with a wiki page, plus the Alpha and key Elite fights) have full stats; the rest show their faction and tier and link to their wiki page until their stats are added. To add one, copy the fields of a filled entry (`stats`, `stagger`, `range`, `weight`, `res`, `where`, `drops`, `notes`).
+- Sprites are hot-linked from `endfield.wiki.gg/images/<Name>_sprite.png` without a referrer; initials show if one fails to load.
+- **Landing carousel:** cards show only their art and tag (no title over the art), and the side panel shows the tag, date, title and OPEN DOSSIER link without the summary paragraph.
+
 ## 1.6 news text fix
 - **News notices now show their full official text.** Before, most cards on `/news` showed only "The full text is on the official Arknights: Endfield site." The official site is a Next.js app: the notice cards have no links, and the ids, titles, dates and article text sit in its `self.__next_f.push(...)` data blocks at the bottom of the page. `api/news.js` now reads those blocks (`bulletins()` for the list with each notice's `cid`, `flightTexts()` for the article body, including `15:T<hex>,` text chunks), so every notice gets its real article link (`/en-us/news/<cid>`) and its text. The old markup and script-blob readers remain as fallbacks.
 - **`npm run news`** (`scripts/sync-news.js`) downloads the official notices with full text and writes `public/data/news.json`, so the page no longer depends on the `/api/news` function or on `vercel dev` running. It prints how many notices got text and, for any that did not, saves the raw page to `scripts/.cache/news-<id>.html`. Run it again whenever there is new official news.
