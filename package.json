@@ -7,9 +7,14 @@
   },
   "scripts": {
     "local": "vercel dev",
-    "test": "node scripts/selftest.js && node scripts/apitest.js && node scripts/synctest.mjs",
+    "test": "node scripts/selftest.js && node scripts/apitest.js && node scripts/synctest.mjs && node scripts/enemytest.mjs && node scripts/catalogtest.mjs",
     "art": "node scripts/fetch-art.mjs",
     "sync": "node scripts/sync-operators.mjs",
+    "enemies": "node scripts/sync-enemies.mjs",
+    "weapons": "node scripts/sync-catalog.mjs weapons",
+    "gear": "node scripts/sync-catalog.mjs gear",
+    "items": "node scripts/sync-catalog.mjs items",
+    "catalog": "node scripts/sync-catalog.mjs all",
     "news": "node scripts/sync-news.js",
     "news:probe": "node scripts/probe-news.js"
   }

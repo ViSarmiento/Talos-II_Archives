@@ -22,7 +22,7 @@
   try { reduce = matchMedia('(prefers-reduced-motion:reduce)').matches } catch (e) {}
   try { first = !sessionStorage.getItem('et.fl') } catch (e) {}
   if (/[?&]loader=1/.test(location.search)) first = true;
-  var NAMES = { '/': 'Home', '/index': 'Home', '/account': 'Account', '/news': 'News', '/operators': 'Operators', '/enemies': 'Enemies', '/team': 'Team Builder' };
+  var NAMES = { '/': 'Home', '/index': 'Home', '/account': 'Account', '/news': 'News', '/operators': 'Operators', '/enemies': 'Enemies', '/weapons': 'Weapons', '/gear': 'Gears', '/items': 'Items', '/team': 'Team Builder' };
   function pageName(path) { path = String(path || '/').replace(/\.html$/, '').replace(/(.)\/$/, '$1'); return NAMES[path] || (/^\/operators\/[^/]+$/.test(path) ? 'Operators' : 'Archives') }
   var PN = pageName(location.pathname);
   var MIN = reduce ? 500 : (first ? CFG.firstMs : CFG.nextMs);

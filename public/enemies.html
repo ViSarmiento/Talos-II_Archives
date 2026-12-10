@@ -27,16 +27,21 @@
   // data: /data/enemies.json (from endfield.wiki.gg, CC BY-SA). Sprites are hot-linked from the wiki without a referrer.
   const TIER_COL = { Common: '#8d909a', Advanced: '#6fc3e8', Elite: '#ffd21f', Alpha: '#ff8a2e', Boss: '#ff6a3d' };
   const RES_COL = { Physical: 'var(--phy)', Heat: 'var(--heat)', Electric: 'var(--ele)', Cryo: 'var(--cryo)', Nature: 'var(--nat)', 'Æther': '#e8d9a8' };
-  const sprite = e => `${WIKI_IMG}/${encodeURIComponent(e.sprite)}`;
+  // sprite: the copy `npm run enemies` downloaded to /img/wiki, else the wiki's own file (requested without a referrer)
+  const wikiSprite = e => e.sprite ? `${WIKI_IMG}/${encodeURIComponent(e.sprite)}` : '';
+  const sprite = e => e.img || wikiSprite(e);
+  const spriteErr = `if(this.dataset.w&&this.src!==this.dataset.w){this.src=this.dataset.w;this.removeAttribute('data-w')}else this.remove()`;
   const enInitials = n => n.replace(/[^A-Za-zÆα-ω ]/g, '').split(/\s+/).filter(Boolean).slice(0, 2).map(w => w[0]).join('');
   const num = v => Number(v).toLocaleString('en-US');
+  // names are shown in capitals, and a capital α (Α) or δ (Δ) looks like a Latin letter, so Greek letters keep their small form
+  const nameHtml = n => esc(n).replace(/[\u03B1-\u03C9]/g, '<span class="gk">$&</span>');
   let DATA = null, all = [];
   const f = { fac: '', tier: '' };
 
-  const pic = (e, eager) => `<div class="en-pic"><span class="en-ini" aria-hidden="true">${esc(enInitials(e.name))}</span><img src="${esc(sprite(e))}" alt="" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" referrerpolicy="no-referrer" draggable="false" onload="this.parentNode.classList.add('ok')" onerror="this.remove()"></div>`;
+  const pic = (e, eager) => `<div class="en-pic"><span class="en-ini" aria-hidden="true">${esc(enInitials(e.name))}</span>${sprite(e) ? `<img src="${esc(sprite(e))}"${e.img && wikiSprite(e) ? ` data-w="${esc(wikiSprite(e))}"` : ''} alt="" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" referrerpolicy="no-referrer" draggable="false" onload="this.parentNode.classList.add('ok')" onerror="${spriteErr}">` : ''}</div>`;
   const card = (e, i) => `<button type="button" class="en-c" data-e="${esc(e.slug)}" style="--en-t:${TIER_COL[e.tier]}" aria-label="${esc(e.name)}, ${esc(e.tier)}, ${esc(e.faction)}">
       ${pic(e, i < 18)}<span class="en-tr">${esc(e.tier)}</span>${e.stats ? '<span class="en-dt" title="Full stats on file">DATA</span>' : ''}
-      <span class="en-nm">${esc(e.name)}</span></button>`;
+      <span class="en-nm">${nameHtml(e.name)}</span></button>`;
 
   function draw() {
     const q = key($('#s').value);
@@ -55,11 +60,43 @@
 
   // ---- detail dossier ----
   const dlg = $('#dlg');
+  // resistance graph: one diverging bar per element around 1x (no change). Left of centre = takes less damage, right = takes more.
+  // The bar spans -50% .. +50%; anything beyond is capped and still labelled with its real value. 0x reads IMMUNE.
+  const ELS = ['Physical', 'Heat', 'Electric', 'Cryo', 'Nature', 'Æther'];
   function resBars(res) {
-    return `<div class="en-res">${Object.entries(res).map(([k, v]) => { const tag = v < 1 ? 'RESIST' : v > 1 ? 'WEAK' : ''; return `<div class="en-rr${v < 1 ? ' lo' : v > 1 ? ' hi' : ''}" style="--c:${RES_COL[k] || 'var(--phy)'}"><span>${esc(k)}</span><i style="--v:${Math.min(v, 1.5) / 1.5}"></i><b>${v}x</b><em>${tag}</em></div>` }).join('')}</div>`;
+    const rows = ELS.filter(k => res[k] != null).map(k => [k, +res[k]]).concat(Object.entries(res).filter(([k]) => !ELS.includes(k)).map(([k, v]) => [k, +v]));
+    return `<div class="en-res" role="list">${rows.map(([k, v]) => {
+      const d = v - 1, pct = Math.round(d * 100), w = Math.min(Math.abs(d), .5) / .5 * 50;
+      const cls = v === 0 ? 'im' : d < 0 ? 'lo' : d > 0 ? 'hi' : 'eq';
+      const tag = v === 0 ? 'IMMUNE' : d < 0 ? `${pct}%` : d > 0 ? `+${pct}%` : '±0%';
+      return `<div class="en-rr ${cls}" role="listitem" style="--c:${RES_COL[k] || 'var(--phy)'};--w:${w}%" aria-label="${esc(k)}: ${v}x damage taken${d ? ` (${tag})` : ''}"><span>${esc(k)}</span><i aria-hidden="true"><b></b></i><strong>${v}x</strong><em>${tag}</em></div>`;
+    }).join('')}</div><div class="en-rk" aria-hidden="true"><span>RESISTS</span><span>1x</span><span>WEAK</span></div>`;
   }
-  function statTable(s) {
-    return `<div class="en-tw"><table class="en-st"><thead><tr><th>LV</th>${s.levels.map(l => `<th>${l}</th>`).join('')}</tr></thead><tbody>${['HP', 'ATK', 'DEF'].map(k => `<tr><th>${k}</th>${s[k].map(v => `<td>${num(v)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  // level table + slider, the same controls as the operator skill levels: drag the slider or click a level in the header
+  function statTable(s, li) {
+    const c = i => ` data-c="${i}"${i === li ? ' class="cur"' : ''}`;
+    return `<div class="tm-gw"><table class="tm-gt en-gt"><thead><tr><th class="lh" scope="col">LV</th>${s.levels.map((l, i) => `<th scope="col"${c(i)}><button type="button" class="tm-lj" data-li="${i}" aria-label="Level ${l}"${i === li ? ' aria-current="true"' : ''}>${l}</button></th>`).join('')}</tr></thead>`
+      + `<tbody>${['HP', 'ATK', 'DEF'].filter(k => s[k] && s[k].length).map(k => `<tr><th scope="row">${k}</th>${s.levels.map((_, i) => `<td${c(i)}>${s[k][i] != null ? num(s[k][i]) : '–'}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  }
+  function lvlCtl(s, li) {
+    const n = s.levels.length, p = n > 1 ? li / (n - 1) * 100 : 100;
+    return `<div class="tm-lvl en-lvl" style="--p:${p}%"><span class="cap">ENEMY LEVEL</span><output>LV ${s.levels[li]}</output>
+      <input type="range" class="tm-rng" min="0" max="${n - 1}" step="1" value="${li}" data-lr aria-label="Enemy level" aria-valuetext="Level ${s.levels[li]}"><span class="mn">LV ${s.levels[0]}</span><span class="mx">LV ${s.levels[n - 1]}</span></div>
+      <div class="en-now">${['HP', 'ATK', 'DEF'].filter(k => s[k] && s[k].length).map(k => `<div><span>${k}</span><b data-k="${k}">${s[k][li] != null ? num(s[k][li]) : '–'}</b></div>`).join('')}</div>`;
+  }
+  let lvIdx = null;   // chosen level column, kept while flipping between enemies
+  // like the operator skill sliders: update the existing controls in place (never rebuild the slider, so a drag is not cut off)
+  function setLevel(i, fromSlider) {
+    const e = all.find(x => '#' + x.slug === location.hash); if (!e || !e.stats) return;
+    const s = e.stats, n = s.levels.length; lvIdx = Math.max(0, Math.min(n - 1, Math.round(+i)));
+    const box = dlg.querySelector('[data-lv]'); if (!box) return;
+    const w = box.querySelector('.tm-lvl'), r = box.querySelector('[data-lr]');
+    w.style.setProperty('--p', (n > 1 ? lvIdx / (n - 1) * 100 : 100) + '%');
+    w.querySelector('output').textContent = 'LV ' + s.levels[lvIdx];
+    if (!fromSlider) r.value = lvIdx;
+    r.setAttribute('aria-valuetext', 'Level ' + s.levels[lvIdx]);
+    box.querySelectorAll('.en-now b').forEach(b => { const k = b.dataset.k; b.textContent = s[k] && s[k][lvIdx] != null ? num(s[k][lvIdx]) : '–' });
+    box.querySelectorAll('.en-gt [data-c]').forEach(c => { const on = +c.dataset.c === lvIdx; c.classList.toggle('cur', on); const bt = c.querySelector('.tm-lj'); if (bt) on ? bt.setAttribute('aria-current', 'true') : bt.removeAttribute('aria-current') });
   }
   const kv = (k, v) => `<div><dt>${k}</dt><dd>${v}</dd></div>`;
   function open(slug, push = true) {
@@ -71,16 +108,17 @@
       <div class="en-body">
         <div class="en-side">${pic(e, true)}${e.id ? `<p class="en-id">${esc(e.id)}</p>` : ''}</div>
         <div class="en-main">
-          <h3 id="dlg-t">${esc(e.name)}</h3>
-          ${e.desc ? `<p class="en-q">“${esc(e.desc)}”</p>` : `<p class="en-q dim">${esc(DATA.factions[e.faction])}</p>`}
+          <h3 id="dlg-t">${nameHtml(e.name)}</h3>
+          ${e.desc ? `<p class="en-q">“${esc(e.desc)}”</p>` : `<p class="en-q dim">${esc(DATA.factions[e.faction] || '')}</p>`}
+          ${e.position || (e.attackPattern && !/^none$/i.test(e.attackPattern)) ? `<p class="en-tags">${e.position ? `<span>${esc(e.position.toUpperCase())}</span>` : ''}${e.attackPattern && !/^none$/i.test(e.attackPattern) ? `<span>${esc(e.attackPattern.toUpperCase())}</span>` : ''}</p>` : ''}
           ${e.stats ? `
-            <div class="en-lbl">ATTRIBUTES</div>${statTable(e.stats)}
+            <div class="en-lbl">ATTRIBUTES</div><div data-lv>${(() => { const li = lvIdx == null ? e.stats.levels.length - 1 : Math.min(lvIdx, e.stats.levels.length - 1); return lvlCtl(e.stats, li) + statTable(e.stats, li) })()}</div>
             <div class="en-lbl">STAGGER &amp; COMBAT</div>
-            <dl class="en-kv">${kv('Stagger HP', s.hp)}${kv('Stagger recovery', s.recovery + 's')}${kv('Finisher ATK', s.finisherAtk + 'x')}${kv('Finisher SP', s.finisherSp)}${kv('Attack range', e.range + 'm')}${kv('Weight', e.weight)}</dl>
-            <div class="en-lbl">RESISTANCES <em>damage taken multiplier</em></div>${resBars(e.res)}
+            <dl class="en-kv">${kv('Stagger HP', s ? s.hp ?? '–' : '–')}${kv('Stagger recovery', s && s.recovery != null ? s.recovery + 's' : '–')}${kv('Finisher ATK Mult', s && s.finisherAtk != null ? s.finisherAtk + 'x' : '–')}${kv('Finisher SP', s ? s.finisherSp ?? '–' : '–')}${kv('Attack range', e.range != null ? e.range + 'm' : '–')}${kv('Weight', e.weight ?? '–')}</dl>
+            ${e.res ? `<div class="en-lbl">RESISTANCES <em>damage taken, 1x = normal</em></div>${resBars(e.res)}` : ''}
             <div class="en-lbl">FIELD DATA</div>
-            <dl class="en-kv two">${kv('Location', e.where.length ? esc(e.where.join(', ')) : 'Not recorded')}${kv('Drops', e.drops.length ? esc(e.drops.join(', ')) : 'None recorded')}</dl>
-            ${e.notes.length ? `<div class="en-lbl">COMBAT NOTES</div><ul class="en-nt">${e.notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul>` : ''}`
+            <dl class="en-kv two">${kv('Location', (e.where || []).length ? esc(e.where.join(', ')) : 'Not recorded')}${kv('Drops', (e.drops || []).length ? esc(e.drops.join(', ')) : 'None recorded')}</dl>
+            ${(e.notes || []).length ? `<div class="en-lbl">ABILITIES</div><ul class="en-nt">${e.notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul>` : ''}`
           : `<p class="en-na">Full stats for this enemy are not in the archive yet. Its page on the Endfield Talos Wiki has the attributes, resistances and locations.</p>`}
           <p class="en-src">SOURCE // <a href="${esc(e.wiki)}" target="_blank" rel="noopener noreferrer">Endfield Talos Wiki</a></p>
         </div>
@@ -97,7 +135,10 @@
     const n = e.target.closest('[data-n]'); if (!n) return;
     const i = all.findIndex(x => '#' + x.slug === location.hash); open(all[(i + +n.dataset.n + all.length) % all.length].slug);
   });
-  dlg.addEventListener('keydown', e => { if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') dlg.querySelector(`[data-n="${e.key === 'ArrowLeft' ? -1 : 1}"]`)?.click() });
+  dlg.addEventListener('input', e => { if (e.target.matches('[data-lr]')) setLevel(e.target.value, true) });
+  dlg.addEventListener('click', e => { const b = e.target.closest('[data-li]'); if (b) setLevel(b.dataset.li) });
+  // arrow keys flip enemies, except on the level slider, where they move the level
+  dlg.addEventListener('keydown', e => { if (e.target.matches('input')) return; if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') dlg.querySelector(`[data-n="${e.key === 'ArrowLeft' ? -1 : 1}"]`)?.click() });
 
   document.addEventListener('click', e => {
     const c = e.target.closest('.en-c'); if (c) return open(c.dataset.e);
@@ -112,7 +153,7 @@
   const ready = fetch('/data/enemies.json').then(r => { if (!r.ok) throw 0; return r.json() }).then(d => {
     DATA = d; all = d.enemies;
     draw();
-    $('#src').innerHTML = `Data from the <a href="https://endfield.wiki.gg/wiki/Enemies" target="_blank" rel="noopener noreferrer">Endfield Talos Wiki</a> (CC BY-SA), archived ${esc(String(d.updated).replace(/-/g, '.'))}. ${all.filter(e => e.stats).length} enemies have full stats on file; the rest link to their wiki page.`;
+    $('#src').innerHTML = `Data from the <a href="https://endfield.wiki.gg/wiki/Enemies" target="_blank" rel="noopener noreferrer">Endfield Talos Wiki</a> (CC BY-SA), synced ${esc(String(d.updated).replace(/-/g, '.'))}. ${all.filter(e => e.stats).length} of ${all.length} enemies have full stats on file; the rest link to their wiki page.`;
     const h = decodeURIComponent(location.hash.slice(1)); if (h) open(h, false);
     // wait for the first row of sprites, like the operator pages wait for their art
     return Promise.all([...document.querySelectorAll('.en-pic img')].slice(0, 12).map(i => i.complete ? 0 : new Promise(r => { i.addEventListener('load', r, { once: true }); i.addEventListener('error', r, { once: true }) })));

@@ -1,0 +1,32 @@
+/* ================= Weapons / Gear / Items (/weapons, /gear, /items): extras on top of enemies.css ================= */
+.ct-rs { position: absolute; top: 8px; left: 8px; display: flex; gap: 1px; padding: 2px 4px; background: rgba(10, 11, 15, .72); line-height: 0; }
+.ct-rs .ico.rs, .ct-tg .ico.rs, .chip .st .ico.rs { width: 11px; height: 11px; }
+.en-tg.ct-tg { display: inline-flex; gap: 1px; align-items: center; padding: 2px 6px; color: var(--en-t); background: rgba(10, 11, 15, .6); border: 1px solid var(--en-t); }
+.chip .st { margin-left: 2px; color: var(--c); }
+.ct-pic img { inset: 12%; width: 76%; height: 76%; }
+.en-grid.ct-small { grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 10px; }
+.ct-small .en-nm { font-size: 12.5px; min-height: 2.9em; }
+.ct-small .en-ini { font-size: 26px; }
+.ct-sub { display: flex; align-items: center; gap: 8px; margin: 16px 0 8px; font: 500 12px "IBM Plex Mono", monospace; letter-spacing: .1em; color: var(--sig); text-transform: uppercase; }
+.ct-sub span { color: var(--dim); }
+.ct-sub::after { content: ""; flex: 1; height: 1px; background: #22252c; }
+.ct-fl { margin: -8px 0 14px; font-size: 13.5px; font-style: italic; color: var(--dim); }
+.ct-kv { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 6px; margin-bottom: 4px; background: none; border: 0; }
+.ct-kv div { border: 1px solid #22252c; }
+.ct-kv dd { font-size: 14px; line-height: 1.3; }
+.ct-blk { margin-bottom: 6px; }
+.ct-blk .tm-lvl { margin-top: 0; }
+.en-now.ct-now { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 6px; background: none; border: 0; }
+.ct-now div { border: 1px solid #22252c; }
+.ct-now div.wide { grid-column: 1 / -1; }
+.ct-now b { font-size: 17px; }
+.ct-now div.wide b { font: 500 14px/1.45 "IBM Plex Sans", sans-serif; letter-spacing: 0; }
+.ct-gt { font: 13px "IBM Plex Mono", monospace; }
+.ct-gt th, .ct-gt td { white-space: normal; min-width: 54px; }
+.ct-gt td:last-child, .ct-gt th:last-child { max-width: 420px; }
+.ct-gt.flat td { text-align: left; }
+.ct-gt tr[data-r] > .cur { background: rgba(255, 210, 31, .08); color: #fff; }
+.ct-tx p { margin: 0 0 8px; font-size: 14px; color: #d6d2c6; }
+.ct-ul { columns: 2 220px; column-gap: 24px; }
+.ct-ul li { break-inside: avoid; }
+code { font: 12.5px "IBM Plex Mono", monospace; color: var(--sig); }

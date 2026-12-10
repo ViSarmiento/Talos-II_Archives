@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <script src="/js/loader.js"></script>
+  <title>Items – Talos-II Archives</title>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono&display=swap" rel="stylesheet"><link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/enemies.css">
+  <link rel="stylesheet" href="/css/catalog.css">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+</head>
+<body data-page="items"><main>
+  <h2 data-decrypt>Items</h2>
+  <p class="dim" style="margin:0 0 6px">Every item by category: materials, AIC products, usable items and more, with what each is for and where to get it.</p>
+  <div class="tools"><div class="uidbar" style="flex:1;min-width:200px"><input id="s" placeholder="Search items" aria-label="Search items"></div></div>
+  <div class="fbar" id="fl"></div>
+  <p class="dim" id="cnt"></p>
+  <div id="list"><p class="dim">Loading the archive…</p></div>
+  <p class="en-foot" id="src"></p>
+</main>
+<dialog class="en-dlg" id="dlg" aria-labelledby="dlg-t"></dialog>
+<script src="/js/data.js"></script><script src="/js/core.js"></script><script src="/js/app.js"></script><script src="/js/catalog.js"></script>
+<script>catalogPage({ kind: 'items', file: '/data/items.json', noun: 'items' });</script>
+</body>
+</html>

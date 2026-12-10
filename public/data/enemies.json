@@ -3,292 +3,56 @@
  "source": "https://endfield.wiki.gg/wiki/Enemies (CC BY-SA)",
  "tiers": ["Common", "Advanced", "Elite", "Alpha", "Boss"],
  "factions": {
-  "Landbreakers": "Raider clans that roam the wildlands of Talos-II.",
   "Aggeloi": "Animated matter entities that form around Originium and Æther.",
+  "Landbreakers": "Raider clans that roam the wildlands of Talos-II.",
   "Cangzei Pirates": "Outlaws operating out of Qingbo Stockade in Wuling.",
   "Wildlife": "Creatures indigenous to Talos-II.",
   "Blightshades": "Residual Æther left behind by the VLR.",
   "Foundite": "Creations of the Foundation.",
   "Witchcraft Creation": "Constructs born of Sarkaz Originium Arts.",
-  "Unclassified": "Hostiles with no recorded faction."
+  "Apparition": "",
+  "Hongshan Academy of Sciences (HAS)": "",
+  "Overview[edit]": "Main article: Aggeloi",
+  "Others": ""
  },
- "count": 86,
+ "count": 97,
  "enemies": [
-  {
-   "slug": "bonekrusher-ripptusk",
-   "name": "Bonekrusher Ripptusk",
-   "tier": "Common",
-   "faction": "Landbreakers",
-   "sprite": "Bonekrusher_Ripptusk_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Bonekrusher_Ripptusk"
-  },
-  {
-   "slug": "elite-ripptusk",
-   "name": "Elite Ripptusk",
-   "tier": "Common",
-   "faction": "Landbreakers",
-   "sprite": "Elite_Ripptusk_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Elite_Ripptusk"
-  },
-  {
-   "slug": "hazefyre-tuskbeast",
-   "name": "Hazefyre Tuskbeast",
-   "tier": "Common",
-   "faction": "Landbreakers",
-   "sprite": "Hazefyre_Tuskbeast_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Hazefyre_Tuskbeast"
-  },
-  {
-   "slug": "hazefyre-claw",
-   "name": "Hazefyre Claw",
-   "tier": "Common",
-   "faction": "Landbreakers",
-   "sprite": "Hazefyre_Claw_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Hazefyre_Claw"
-  },
-  {
-   "slug": "bonekrusher-raider",
-   "name": "Bonekrusher Raider",
-   "tier": "Common",
-   "faction": "Landbreakers",
-   "sprite": "Bonekrusher_Raider_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Bonekrusher_Raider"
-  },
-  {
-   "slug": "elite-raider",
-   "name": "Elite Raider",
-   "tier": "Common",
-   "faction": "Landbreakers",
-   "sprite": "Elite_Raider_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Elite_Raider"
-  },
-  {
-   "slug": "bonekrusher-ambusher",
-   "name": "Bonekrusher Ambusher",
-   "tier": "Common",
-   "faction": "Landbreakers",
-   "sprite": "Bonekrusher_Ambusher_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Bonekrusher_Ambusher"
-  },
-  {
-   "slug": "elite-ambusher",
-   "name": "Elite Ambusher",
-   "tier": "Common",
-   "faction": "Landbreakers",
-   "sprite": "Elite_Ambusher_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Elite_Ambusher"
-  },
-  {
-   "slug": "bonekrusher-infiltrator",
-   "name": "Bonekrusher Infiltrator",
-   "tier": "Common",
-   "faction": "Landbreakers",
-   "sprite": "Bonekrusher_Infiltrator_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Bonekrusher_Infiltrator"
-  },
-  {
-   "slug": "bonekrusher-vanguard",
-   "name": "Bonekrusher Vanguard",
-   "tier": "Common",
-   "faction": "Landbreakers",
-   "sprite": "Bonekrusher_Vanguard_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Bonekrusher_Vanguard"
-  },
-  {
-   "slug": "bonekrusher-pyromancer",
-   "name": "Bonekrusher Pyromancer",
-   "tier": "Advanced",
-   "faction": "Landbreakers",
-   "sprite": "Bonekrusher_Pyromancer_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Bonekrusher_Pyromancer"
-  },
-  {
-   "slug": "bonekrusher-arsonist",
-   "name": "Bonekrusher Arsonist",
-   "tier": "Advanced",
-   "faction": "Landbreakers",
-   "sprite": "Bonekrusher_Arsonist_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Bonekrusher_Arsonist"
-  },
-  {
-   "slug": "bonekrusher-ballista",
-   "name": "Bonekrusher Ballista",
-   "tier": "Elite",
-   "faction": "Landbreakers",
-   "sprite": "Bonekrusher_Ballista_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Bonekrusher_Ballista"
-  },
-  {
-   "slug": "bonekrusher-executioner",
-   "name": "Bonekrusher Executioner",
-   "tier": "Elite",
-   "faction": "Landbreakers",
-   "sprite": "Bonekrusher_Executioner_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Bonekrusher_Executioner"
-  },
-  {
-   "slug": "elite-executioner",
-   "name": "Elite Executioner",
-   "tier": "Elite",
-   "faction": "Landbreakers",
-   "sprite": "Elite_Executioner_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Elite_Executioner"
-  },
-  {
-   "slug": "bonekrusher-siegeknuckles",
-   "name": "Bonekrusher Siegeknuckles",
-   "tier": "Elite",
-   "faction": "Landbreakers",
-   "sprite": "Bonekrusher_Siegeknuckles_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Bonekrusher_Siegeknuckles",
-   "id": "eny_0075_lbroshan",
-   "desc": "A Landbreaker combatant equipped with heavy explosive gauntlets.",
-   "stats": {
-    "levels": [1, 20, 40, 60, 80, 90],
-    "HP": [1246, 8942, 56582, 222753, 535821, 825447],
-    "ATK": [26, 124, 386, 958, 1442, 1652],
-    "DEF": [100, 100, 100, 100, 100, 100]
-   },
-   "stagger": {
-    "hp": 320,
-    "recovery": 6,
-    "finisherAtk": 1,
-    "finisherSp": 50
-   },
-   "range": 6,
-   "weight": 1,
-   "res": {
-    "Physical": 0.8,
-    "Heat": 1,
-    "Electric": 0.8,
-    "Cryo": 0.8,
-    "Nature": 0.8,
-    "Æther": 1
-   },
-   "where": ["Originium Science Park"],
-   "drops": ["Siegeknuckles Gauntlets"],
-   "notes": ["Guards in a blocking stance that throws off reactive armor scales.", "Chains explosive punch combos, a rushing charge, and a pull into a ground slam."]
-  },
-  {
-   "slug": "rhodagn-the-bonekrushing-fist",
-   "name": "Rhodagn the Bonekrushing Fist",
-   "tier": "Boss",
-   "faction": "Landbreakers",
-   "sprite": "Rhodagn_the_Bonekrushing_Fist_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Rhodagn_the_Bonekrushing_Fist",
-   "id": "eny_0051_rodin",
-   "desc": "The right fist of Nefarith and the most feared Bonekrusher soldier of the clan.",
-   "stats": {
-    "levels": [1, 20, 40, 60, 80, 90],
-    "HP": [3461, 24839, 157171, 618759, 1488392, 2292909],
-    "ATK": [66, 310, 965, 2395, 3604, 4130],
-    "DEF": [100, 100, 100, 100, 100, 100]
-   },
-   "stagger": {
-    "hp": 280,
-    "recovery": 10,
-    "finisherAtk": 1.75,
-    "finisherSp": 100
-   },
-   "range": 12,
-   "weight": 2,
-   "res": {
-    "Physical": 1,
-    "Heat": 1,
-    "Electric": 1,
-    "Cryo": 1,
-    "Nature": 1,
-    "Æther": 1
-   },
-   "where": ["Valley Pass"],
-   "drops": [],
-   "notes": ["Drags operators toward him with ventilation pipes.", "Below about two-thirds HP he moves on to fire attacks and ground-slam combos."]
-  },
-  {
-   "slug": "nefarith-bonekrusher",
-   "name": "Nefarith, \"Bonekrusher\"",
-   "tier": "Boss",
-   "faction": "Landbreakers",
-   "sprite": "Nefarith,_\"Bonekrusher\"_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Nefarith,_%22Bonekrusher%22",
-   "id": "eny_0078_nefarp1",
-   "desc": "Thanks to Nefarith, the \"Bonekrushers\" became a byword for terror in the Civilization Band.",
-   "stats": {
-    "levels": [1, 20, 40, 60, 80, 90],
-    "HP": [2354, 16890, 106876, 420756, 1012106, 1559178],
-    "ATK": [46, 217, 675, 1677, 2523, 2891],
-    "DEF": [100, 100, 100, 100, 100, 100]
-   },
-   "stagger": {
-    "hp": 480,
-    "recovery": 11,
-    "finisherAtk": 1.75,
-    "finisherSp": 100
-   },
-   "range": 12,
-   "weight": 2,
-   "res": {
-    "Physical": 1,
-    "Heat": 1,
-    "Electric": 1,
-    "Cryo": 1,
-    "Nature": 1,
-    "Æther": 1
-   },
-   "where": ["Wuling City"],
-   "drops": [],
-   "notes": ["Her Æther energy waves can only be dodged with a Xiranite jump.", "A charged leap can be interrupted by a Xiranite jump into a dive attack."]
-  },
-  {
-   "slug": "nefarith-conqueror",
-   "name": "Nefarith, \"Conqueror\"",
-   "tier": "Boss",
-   "faction": "Landbreakers",
-   "sprite": "Nefarith,_\"Conqueror\"_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Nefarith,_%22Conqueror%22",
-   "id": "eny_0079_nefarp2",
-   "desc": "The Conqueror's inner perception of herself. She does not hide her desire to lay waste to Civilization.",
-   "stats": {
-    "levels": [1, 20, 40, 60, 80, 90],
-    "HP": [2631, 18878, 119450, 470257, 1131178, 1742611],
-    "ATK": [39, 186, 579, 1437, 2163, 2478],
-    "DEF": [100, 100, 100, 100, 100, 100]
-   },
-   "stagger": {
-    "hp": 480,
-    "recovery": 16,
-    "finisherAtk": 1.75,
-    "finisherSp": 100
-   },
-   "range": 12,
-   "weight": 2,
-   "res": {
-    "Physical": 1,
-    "Heat": 1,
-    "Electric": 1,
-    "Cryo": 1,
-    "Nature": 1,
-    "Æther": 1
-   },
-   "where": ["Wuling City"],
-   "drops": [],
-   "notes": ["An Æther barrier shields her; interrupt her charge-up to drop it for a short time.", "Interrupt the spacetime tear before it roots your operators.", "Operators caught in an Ankhor are freed by attacking it."]
-  },
   {
    "slug": "ram",
    "name": "Ram",
    "tier": "Common",
    "faction": "Aggeloi",
    "sprite": "Ram_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Ram"
-  },
-  {
-   "slug": "ram-alpha",
-   "name": "Ram α",
-   "tier": "Common",
-   "faction": "Aggeloi",
-   "sprite": "Ram_α_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Ram_%CE%B1"
+   "img": "/img/wiki/Ram_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Ram",
+   "id": "eny_0021_agmelee",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [138, 994, 6287, 24750, 59536, 91716],
+    "ATK": [33, 155, 482, 1198, 1802, 2065],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 60,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 2.1,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Aburrey Quarry", "Origin Lodespring", "Energy Alluvium: Origin Lodespring"],
+   "drops": [],
+   "notes": ["As one of the basic melee Aggeloi, Rams are more of a fodder enemy; Their only attack is a ram at front that deals Physical damage."]
   },
   {
    "slug": "sting",
@@ -296,7 +60,73 @@
    "tier": "Common",
    "faction": "Aggeloi",
    "sprite": "Sting_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Sting"
+   "img": "/img/wiki/Sting_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Sting",
+   "id": "eny_0025_agrange",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [138, 994, 6287, 24750, 59536, 91716],
+    "ATK": [26, 124, 386, 958, 1442, 1652],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 60,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 6,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Aburrey Quarry", "Origin Lodespring", "Energy Alluvium: Origin Lodespring"],
+   "drops": [],
+   "notes": ["As one of the basic ranged Aggeloi, Stings are more of a fodder enemy; Their only attack is a shot from their tail that deals Physical damage."]
+  },
+  {
+   "slug": "ram-alpha",
+   "name": "Ram α",
+   "tier": "Common",
+   "faction": "Aggeloi",
+   "sprite": "Ram_α_sprite.png",
+   "img": "/img/wiki/Ram___sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Ram_%CE%B1",
+   "id": "eny_0063_agmelee2",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [208, 1490, 9430, 37126, 89303, 137575],
+    "ATK": [46, 217, 675, 1677, 2523, 2891],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 90,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 2.1,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Aburrey Quarry", "Energy Alluvium: Origin Lodespring"],
+   "drops": [],
+   "notes": ["A unique variant of Ram, Rams α have similar appearance with their counterpart, but it doesn't make them more of the threat; Aside from a ram at front, which deals Physical damage, they can now perform a ground pound that deals Physical damage in an area."]
   },
   {
    "slug": "sting-alpha",
@@ -304,7 +134,36 @@
    "tier": "Common",
    "faction": "Aggeloi",
    "sprite": "Sting_α_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Sting_%CE%B1"
+   "img": "/img/wiki/Sting___sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Sting_%CE%B1",
+   "id": "eny_0064_agrange2",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [208, 1490, 9430, 37126, 89303, 137575],
+    "ATK": [36, 171, 531, 1317, 1982, 2271],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 90,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 6,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Aburrey Quarry", "Origin Lodespring", "Energy Alluvium: Origin Lodespring"],
+   "drops": [],
+   "notes": ["A unique variant of Sting, Stings α have similar appearance with their counterpart, but it doesn't make them more of the threat; Aside from a shot from their tail, which deals Physical damage, they can now perform a high shot that deals Physical damage in an area."]
   },
   {
    "slug": "falsewings",
@@ -312,7 +171,36 @@
    "tier": "Common",
    "faction": "Aggeloi",
    "sprite": "Falsewings_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Falsewings"
+   "img": "/img/wiki/Falsewings_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Falsewings",
+   "id": "eny_0076_agfly",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [111, 795, 5029, 19800, 47629, 73373],
+    "ATK": [26, 124, 386, 958, 1442, 1652],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 60,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 6,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Origin Lodespring", "Energy Alluvium: Origin Lodespring"],
+   "drops": [],
+   "notes": ["As one of the basic ranged Aggeloi, Falsewings are slightly more threatening than Stings, but it doesn't make them more of the threat; Aside from a shot, which deals Æther damage, they can now create a moving whirlwind that deals continuous Æther damage and slows Operators in it."]
   },
   {
    "slug": "falsewings-alpha",
@@ -320,7 +208,36 @@
    "tier": "Common",
    "faction": "Aggeloi",
    "sprite": "Falsewings_Alpha_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Falsewings_%CE%B1"
+   "img": "/img/wiki/Falsewings_Alpha_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Falsewings_%CE%B1",
+   "id": "eny_0101_agfly2",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [166, 1192, 7544, 29700, 71443, 110060],
+    "ATK": [30, 140, 434, 1078, 1622, 1858],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 60,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 6,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Energy Alluvium: Origin Lodespring"],
+   "drops": [],
+   "notes": ["A unique variant of Falsewings, Falsewings α have similar appearance with their counterpart, but it doesn't make them more of the threat; Aside from a shot, which deals Æther damage, they can create a moving whirlwind that deals continuous Æther damage and slows Operators in it."]
   },
   {
    "slug": "mudflow",
@@ -328,15 +245,36 @@
    "tier": "Common",
    "faction": "Aggeloi",
    "sprite": "Mudflow_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Mudflow"
-  },
-  {
-   "slug": "mudflow-delta",
-   "name": "Mudflow δ",
-   "tier": "Common",
-   "faction": "Aggeloi",
-   "sprite": "Mudflow_Delta_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Mudflow_%CE%B4"
+   "img": "/img/wiki/Mudflow_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Mudflow",
+   "id": "eny_0087_wgslime",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [180, 1292, 8173, 32175, 77396, 119231],
+    "ATK": [26, 124, 386, 958, 1442, 1652],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 60,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 2.1,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 0.8,
+    "Cryo": 0.8,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Jingyu Valley", "Wuling City", "Marker Stone", "Yinglung Pass", "Energy Alluvium: Wuling City"],
+   "drops": [],
+   "notes": ["As one of the basic melee Aggeloi, Mudflows are slightly more threatening to Rams, but it doesn't make them more of the threat; Besides capable of dashing and ram, which deals Cryo damage and Cryo Infliction, they can also flatten themselves, dealing Cryo damage and Cryo Infliction to Operators around."]
   },
   {
    "slug": "hedron",
@@ -344,15 +282,36 @@
    "tier": "Common",
    "faction": "Aggeloi",
    "sprite": "Hedron_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Hedron"
-  },
-  {
-   "slug": "hedron-delta",
-   "name": "Hedron δ",
-   "tier": "Common",
-   "faction": "Aggeloi",
-   "sprite": "Hedron_Delta_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Hedron_%CE%B4"
+   "img": "/img/wiki/Hedron_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Hedron",
+   "id": "eny_0088_wgthorns",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [152, 1093, 6916, 27225, 65489, 100888],
+    "ATK": [26, 124, 386, 958, 1442, 1652],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 60,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 2.1,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 0.8,
+    "Cryo": 0.8,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Jingyu Valley", "Wuling City", "Marker Stone", "Yinglung Pass", "Energy Alluvium: Wuling City", "Energy Alluvium: Marker Stone"],
+   "drops": [],
+   "notes": ["As one of the basic ranged Aggeloi, Hedrons are slightly more threatening than Stings, but it doesn't make them more of the threat; Their only attack is a shot which deals Cryo damage and Cryo Infliction in an area."]
   },
   {
    "slug": "prism",
@@ -360,7 +319,110 @@
    "tier": "Common",
    "faction": "Aggeloi",
    "sprite": "Prism_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Prism"
+   "img": "/img/wiki/Prism_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Prism",
+   "id": "eny_0089_wgreflec",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [111, 795, 5029, 19800, 47629, 73373],
+    "ATK": [26, 124, 386, 958, 1442, 1652],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 60,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 2.1,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 0.8,
+    "Cryo": 0.8,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Jingyu Valley", "Wuling City", "Marker Stone", "Yinglung Pass", "Energy Alluvium: Wuling City", "Energy Alluvium: Marker Stone"],
+   "drops": [],
+   "notes": ["An abnormal variant of Hedron, Prisms lost their ranged attacking abilities, but gain the ability to reduce the damage taken by up to two enemies by 90%. If no other enemy to protect is nearby, they will attack by pounding, dealing Physical damage in a small area. A Prism cannot buff another Prism."]
+  },
+  {
+   "slug": "mudflow-delta",
+   "name": "Mudflow δ",
+   "tier": "Common",
+   "faction": "Aggeloi",
+   "sprite": "Mudflow_Delta_sprite.png",
+   "img": "/img/wiki/Mudflow_Delta_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Mudflow_%CE%B4",
+   "id": "eny_0105_wgslime2",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [291, 2086, 13202, 51976, 125025, 192604],
+    "ATK": [30, 140, 434, 1078, 1622, 1858],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 90,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 2.1,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 0.8,
+    "Cryo": 0.8,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Wuling City", "Marker Stone", "Energy Alluvium: Wuling City", "Energy Alluvium: Marker Stone"],
+   "drops": [],
+   "notes": ["A unique variant of Mudflow, Mudflows δ have similar appearance with their counterpart, but it doesn't make them more of the threat; Besides capable of dashing and ram, which deals Cryo damage and Cryo Infliction, they can flatten themselves, dealing Cryo damage and Cryo Infliction to Operators around."]
+  },
+  {
+   "slug": "hedron-delta",
+   "name": "Hedron δ",
+   "tier": "Common",
+   "faction": "Aggeloi",
+   "sprite": "Hedron_Delta_sprite.png",
+   "img": "/img/wiki/Hedron_Delta_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Hedron_%CE%B4",
+   "id": "eny_0106_wgthorns2",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [208, 1490, 9430, 37126, 89303, 137575],
+    "ATK": [30, 140, 434, 1078, 1622, 1858],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 90,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 6,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 0.8,
+    "Cryo": 0.8,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Wuling City", "Marker Stone", "Energy Alluvium: Wuling City", "Energy Alluvium: Marker Stone"],
+   "drops": [],
+   "notes": ["A unique variant of Hedron, Hedrons δ have similar appearance with their counterpart, but it doesn't make them more of the threat; Aside from a shot, which deals Cryo damage and Cryo Infliction in an area, they can dash to Operators, which deals Cryo damage."]
   },
   {
    "slug": "heavy-ram",
@@ -368,15 +430,36 @@
    "tier": "Advanced",
    "faction": "Aggeloi",
    "sprite": "Heavy_Ram_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Heavy_Ram"
-  },
-  {
-   "slug": "heavy-ram-alpha",
-   "name": "Heavy Ram α",
-   "tier": "Advanced",
-   "faction": "Aggeloi",
-   "sprite": "Heavy_Ram_α_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Heavy_Ram_%CE%B1"
+   "img": "/img/wiki/Heavy_Ram_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Heavy_Ram",
+   "id": "eny_0023_aghornb",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [831, 5961, 37721, 148502, 357214, 550298],
+    "ATK": [66, 310, 965, 2395, 3604, 4130],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 160,
+    "recovery": 7,
+    "finisherAtk": 1.25,
+    "finisherSp": 35
+   },
+   "range": 3.2,
+   "weight": 1.5,
+   "res": {
+    "Physical": 0.8,
+    "Heat": 0.8,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 0.8,
+    "Æther": 1
+   },
+   "where": ["Aburrey Quarry", "Origin Lodespring"],
+   "drops": [],
+   "notes": ["Being a larger version of Rams, Heavy Rams have similar appearance with its counterpart, notably being larger, and has additional attacks:", "Rams at front, dealing Physical damage.", "Leaps after a short wind up, and followed by a ground pound, dealing Physical damage to Operators around.", "Charges ahead, dealing Physical damage and knock Operators back.", "A stronger ram after a charge up, dealing Physical damage. This ability can be interrupted by skills."]
   },
   {
    "slug": "heavy-sting",
@@ -384,7 +467,73 @@
    "tier": "Advanced",
    "faction": "Aggeloi",
    "sprite": "Heavy_Sting_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Heavy_Sting"
+   "img": "/img/wiki/Heavy_Sting_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Heavy_Sting",
+   "id": "eny_0027_agscorp",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [734, 5266, 33320, 131177, 315539, 486097],
+    "ATK": [49, 233, 723, 1796, 2703, 3097],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 140,
+    "recovery": 7,
+    "finisherAtk": 1.25,
+    "finisherSp": 35
+   },
+   "range": 7,
+   "weight": 1.5,
+   "res": {
+    "Physical": 0.8,
+    "Heat": 0.8,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 0.8,
+    "Æther": 1
+   },
+   "where": ["Aburrey Quarry", "Origin Lodespring"],
+   "drops": [],
+   "notes": ["Being a larger version of Stings, Heavy Stings have similar appearance with its counterpart, notably being larger, and has additional attacks:", "Fires one shot from their tail, dealing Physical damage.", "Fires three consecutive shots from their tail, dealing Physical damage.", "Thrusts their tail into the ground, and erupts three areas around, dealing Physical damage and knock Operators back.", "Thrusts their tail into the ground, and erupts the ground below an Operator for three times, dealing Physical damage and knock them back. This ability can be interrupted by skills."]
+  },
+  {
+   "slug": "heavy-ram-alpha",
+   "name": "Heavy Ram α",
+   "tier": "Advanced",
+   "faction": "Aggeloi",
+   "sprite": "Heavy_Ram_α_sprite.png",
+   "img": "/img/wiki/Heavy_Ram___sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Heavy_Ram_%CE%B1",
+   "id": "eny_0069_aghornb2",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [1246, 8942, 56582, 222753, 535821, 825447],
+    "ATK": [72, 341, 1061, 2635, 3965, 4543],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 200,
+    "recovery": 7.5,
+    "finisherAtk": 1.25,
+    "finisherSp": 35
+   },
+   "range": 3.2,
+   "weight": 1.5,
+   "res": {
+    "Physical": 0.8,
+    "Heat": 0.8,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 0.8,
+    "Æther": 1
+   },
+   "where": ["Energy Alluvium: Origin Lodespring"],
+   "drops": [],
+   "notes": ["A unique variant of Heavy Ram, Heavy Rams α have similar appearance with their counterpart, but it doesn't make them less of the threat with most abilities remained:", "Rams at front, dealing Physical damage.", "Leaps after a short wind up, and followed by a ground pound, dealing Physical damage to Operators around.", "Charges ahead, dealing Physical damage and knock Operators back.", "A stronger ram after a charge up, dealing Physical damage. This ability can be interrupted by skills."]
   },
   {
    "slug": "heavy-sting-alpha",
@@ -392,39 +541,36 @@
    "tier": "Advanced",
    "faction": "Aggeloi",
    "sprite": "Heavy_Sting_α_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Heavy_Sting_%CE%B1"
-  },
-  {
-   "slug": "effigy",
-   "name": "Effigy",
-   "tier": "Elite",
-   "faction": "Aggeloi",
-   "sprite": "Effigy_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Effigy"
-  },
-  {
-   "slug": "sentinel",
-   "name": "Sentinel",
-   "tier": "Elite",
-   "faction": "Aggeloi",
-   "sprite": "Sentinel_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Sentinel"
-  },
-  {
-   "slug": "tidewalker",
-   "name": "Tidewalker",
-   "tier": "Elite",
-   "faction": "Aggeloi",
-   "sprite": "Tidewalker_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Tidewalker"
-  },
-  {
-   "slug": "tidewalker-delta",
-   "name": "Tidewalker δ",
-   "tier": "Elite",
-   "faction": "Aggeloi",
-   "sprite": "Tidewalker_Delta_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Tidewalker_%CE%B4"
+   "img": "/img/wiki/Heavy_Sting___sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Heavy_Sting_%CE%B1",
+   "id": "eny_0070_agscorp2",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [1094, 7849, 49666, 195528, 470332, 724559],
+    "ATK": [59, 279, 868, 2156, 3244, 3717],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 180,
+    "recovery": 7.5,
+    "finisherAtk": 1.25,
+    "finisherSp": 35
+   },
+   "range": 7,
+   "weight": 1.5,
+   "res": {
+    "Physical": 0.8,
+    "Heat": 0.8,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 0.8,
+    "Æther": 1
+   },
+   "where": ["Aburrey Quarry", "Energy Alluvium: Origin Lodespring"],
+   "drops": [],
+   "notes": ["A unique variant of Heavy Sting, Heavy Stings α have similar appearance with their counterpart, but it doesn't make them less of the threat with most abilities remained:", "Fires one shot from their tail, dealing Physical damage.", "Fires three consecutive shots from their tail, dealing Physical damage.", "Thrusts their tail into the ground, and erupts three areas around, dealing Physical damage and knock Operators back.", "Thrusts their tail into the ground, and erupts the ground below an Operator for three times, dealing Physical damage and knock them back. This ability can be interrupted by skills."]
   },
   {
    "slug": "walking-chrysopolis",
@@ -432,9 +578,12 @@
    "tier": "Alpha",
    "faction": "Aggeloi",
    "sprite": "Walking_Chrysopolis_sprite.png",
+   "img": "/img/wiki/Walking_Chrysopolis_sprite.png",
    "wiki": "https://endfield.wiki.gg/wiki/Walking_Chrysopolis",
    "id": "eny_0077_agshield",
    "desc": "The \"Thureoron\" (archive ID: ACL156) is a pattern furnished with a shield-like structure that protects its halo.",
+   "attackPattern": "None",
+   "position": "Ground",
    "stats": {
     "levels": [1, 20, 40, 60, 80, 90],
     "HP": [1385, 9936, 62869, 247504, 595357, 917164],
@@ -459,7 +608,7 @@
    },
    "where": [],
    "drops": ["Natural Chrysopolis Ingot"],
-   "notes": ["In its Normal state it pulls nearby operators in.", "In Bastion state the front shield reflects attacks; hit the exposed back instead."]
+   "notes": ["Being one of the larger Aggeloi, the Walking Chrysopolis is a massive foe to be tackled, as it has several abilities revolving around its large size.", "The Walking Chrysopolis starts with Normal State with the following abilities:", "Bash the front with its front shield, dealing Physical damage and knock Operators back. This ability will only be used when the controlled Operator is at its front.", "Leaps high in the air and slams, dealing Physical damage. This ability can be interrupted by skills.", "Roars and deals continuous Physical damage to Operators around.", "Pulls in Operators at the front to itself, dealing Physical damage. This ability can be interrupted by skills.", "Start stepping at a larger force, dealing Physical damage to Operators on the spots.", "The Walking Chrysopolis can enter Bastion State, where it will conduct a leaping slam (see above) that cannot be interrupted, and lands with its shields covering its front, and has the following abilities:"]
   },
   {
    "slug": "tidalklast",
@@ -467,9 +616,12 @@
    "tier": "Alpha",
    "faction": "Aggeloi",
    "sprite": "Tidalklast_sprite.png",
+   "img": "/img/wiki/Tidalklast_sprite.png",
    "wiki": "https://endfield.wiki.gg/wiki/Tidalklast",
    "id": "eny_0090_wgabyss",
    "desc": "The \"Anavatklydan\" (archive ID: AGM32L) is a non-model variant of AGM321.",
+   "attackPattern": "None",
+   "position": "Ground",
    "stats": {
     "levels": [1, 20, 40, 60, 80, 90],
     "HP": [1385, 9936, 62869, 247504, 595357, 917164],
@@ -494,7 +646,155 @@
    },
    "where": ["Energy Alluvium: Marker Stone"],
    "drops": ["Instant Vintage"],
-   "notes": ["Alternates between tentacle strikes up close and a ranged state.", "In the ranged state it encases itself in ice and fires Cryo lasers, barrages and ground shockwaves."]
+   "notes": ["One of the larger Aggeloi, the Tidalklast is a true nightmare, due to its versatile abilities that can break through most formations if not being careful.", "The Tidalklast initially starts in Melee State with the following abilities:", "Swings at front with both tentacles, dealing Physical damage in an arc. This ability will only be used if the controlled Operator is close to the Tidalklast.", "Thrusts to the ground with both tentacles, dealing Physical damage. This is followed by a 360-degree swipe, dealing Physical damage and knock Operators back. This ability will only be used if the controlled Operator is close to the Tidalklast.", "Spins vertically and dash forward, dealing Physical damage and knock Operators back. This ability will only be used if the controlled Operator is far away from the Tidalklast.", "The Tidalklast can also enter Ranged State, where it encases itself in ice, gaining DMG reduction to all but Heat DMG, which it is now more vulnerable to it, and gain the following abilities:", "Flies away and fires a barrage of 6 shots, dealing Cryo damage and Cryo Infliction. After the first use, subsequent uses now have it swings both of its tentacles after the barrage, each creating grounded shockwaves, identical to those of the Tidewalker, that deal Cryo damage and Cryo Infliction on top of another barrage, both of which was repeated two extra times.", "Fires several lasers at a fixed pattern and leave marks on the ground, which is followed by detonation of the marks that deals Cryo damage and Cryo Infliction. After that, the Tidalklast starts charging up, and then fires a laser at front, dealing continuous Cryo damage and periodically deal Cryo Infliction to those caught inside. This laser can be interrupted by skills."]
+  },
+  {
+   "slug": "sentinel",
+   "name": "Sentinel",
+   "tier": "Elite",
+   "faction": "Aggeloi",
+   "sprite": "Sentinel_sprite.png",
+   "img": "/img/wiki/Sentinel_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Sentinel",
+   "id": "eny_0039_agcanno",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [415, 2981, 18861, 74251, 178607, 275149],
+    "ATK": [49, 233, 723, 1796, 2703, 3097],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 200,
+    "recovery": 9,
+    "finisherAtk": 1.5,
+    "finisherSp": 50
+   },
+   "range": 7,
+   "weight": 2,
+   "res": {
+    "Physical": 0.8,
+    "Heat": 0.8,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 0.8,
+    "Æther": 1
+   },
+   "where": ["Special Protocol Spaces"],
+   "drops": [],
+   "notes": ["An Aggelos that shaped like an artillery, the Sentinel is notably immobile, however it has extremely large attack range, allowing them to bombard Operators from far distance.", "Its only attack is fires at an area after a long wind up, dealing Physical damage."]
+  },
+  {
+   "slug": "effigy",
+   "name": "Effigy",
+   "tier": "Elite",
+   "faction": "Aggeloi",
+   "sprite": "Effigy_sprite.png",
+   "img": "/img/wiki/Effigy_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Effigy",
+   "id": "eny_0058_agdisk",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [1246, 8942, 56582, 222753, 535821, 825447],
+    "ATK": [66, 310, 965, 2395, 3604, 4130],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 340,
+    "recovery": 9,
+    "finisherAtk": 1.5,
+    "finisherSp": 50
+   },
+   "range": 12,
+   "weight": 2,
+   "res": {
+    "Physical": 0.8,
+    "Heat": 0.8,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 0.8,
+    "Æther": 1
+   },
+   "where": [],
+   "drops": [],
+   "notes": ["An Aggelos with humanoid shape, the Effigy is flexible in movement while packing a punch in offensive, making it a threat if uncautious, especially with its abilities:", "Two swings that deals Physical damage to Operators at front.", "A ground slam with its arm that deals heavy Physical damage and knocks Operators back after a long wind-up.", "A ground slam after a leap that deals heavy Physical damage and knocks Operators back.", "Several swings and thrusts that deals Physical damage, followed by an upward swing that deals Physical damage to Operators at front.", "Morphs into a cannon shape, and fires laser after a short charge up, dealing continuous Æther damage. This ability can be interrupted.", "Attempt to capture an Operator, and if success, continuously deal Physical damage. After a charge up, deals heavy Physical damage and knock the Operator back. This ability can be interrupted.", "Fires three energy spheres, dealing Æther damage. Two Rams and one Sting will be summoned after hitting the ground, which also make it affected by Blight for a short period, dealing continuous Æther damage to Operators on it."]
+  },
+  {
+   "slug": "tidewalker",
+   "name": "Tidewalker",
+   "tier": "Elite",
+   "faction": "Aggeloi",
+   "sprite": "Tidewalker_sprite.png",
+   "img": "/img/wiki/Tidewalker_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Tidewalker",
+   "id": "eny_0091_wgshoal",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [1246, 8942, 56582, 222753, 535821, 825447],
+    "ATK": [66, 310, 965, 2395, 3604, 4130],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 320,
+    "recovery": 9,
+    "finisherAtk": 1.5,
+    "finisherSp": 50
+   },
+   "range": 2.8,
+   "weight": 1.2,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 0.8,
+    "Cryo": 0.8,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Marker Stone", "Energy Alluvium: Wuling City"],
+   "drops": [],
+   "notes": ["As a large hovering Aggelos, the Tidewalker is a formidable foe, due to its abilities that can cover melee or ranged, and can apply Cryo Infliction to further complicate the battle:", "Swings with one of its tentacles, followed by a thrust into the ground and lastly a swing, dealing Physical damage.", "Swings with both of its tentacles, dealing Physical damage and knock Operators back.", "Thrusts both of its tentacles into the ground, dealing Physical damage. This is followed by pulling them up, dealing Physical damage to a short distance at front.", "Swings both of its tentacles three times, with each swing creates grounded shockwaves, dealing Cryo damage and Cryo Infliction.", "Fires lasers three times, each dealing Cryo damage, Cryo Infliction, knock Operators back, and leaving marks on the ground. The marks detonate after a short period, dealing Cryo damage and Cryo Infliction.", "Thrusts both of its tentacles into the ground, dealing Physical damage, then extends them into nine areas, dealing Cryo damage and Cryo Infliction. This ability can be interrupted by skills."]
+  },
+  {
+   "slug": "tidewalker-delta",
+   "name": "Tidewalker δ",
+   "tier": "Elite",
+   "faction": "Aggeloi",
+   "sprite": "Tidewalker_Delta_sprite.png",
+   "img": "/img/wiki/Tidewalker_Delta_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Tidewalker_%CE%B4",
+   "id": "eny_0107_wgshoal2",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [1869, 13413, 84872, 334130, 803731, 1238171],
+    "ATK": [72, 341, 1061, 2635, 3965, 4543],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 320,
+    "recovery": 9,
+    "finisherAtk": 1.5,
+    "finisherSp": 50
+   },
+   "range": 2.8,
+   "weight": 1.2,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 0.8,
+    "Cryo": 0.8,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Jingyu Valley", "Wuling City", "Marker Stone", "Yinglung Pass", "Energy Alluvium: Marker Stone"],
+   "drops": [],
+   "notes": ["A unique variant of Tidewalker, the Tidewalker δ has similar appearance with its counterpart, but it doesn't make them less of the threat with most abilities remained:", "Swings with one of its tentacles, followed by a thrust into the ground and lastly a swing, dealing Physical damage.", "Swings with both of its tentacles, dealing Physical damage and knock Operators back.", "Thrusts both of its tentacles into the ground, dealing Physical damage. This is followed by pulling them up, dealing Physical damage to a short distance at front.", "Swings both of its tentacles three times, with each swing creates grounded shockwaves, dealing Cryo damage and Cryo Infliction.", "Fires lasers three times, each dealing Cryo damage, Cryo Infliction, knock Operators back, and leaving marks on the ground. The marks detonate after a short period, dealing Cryo damage and Cryo Infliction.", "Thrusts both of its tentacles into the ground, dealing Physical damage, then extends them into nine areas, dealing Cryo damage and Cryo Infliction. This ability can be interrupted by skills."]
   },
   {
    "slug": "triaggelos",
@@ -502,9 +802,12 @@
    "tier": "Boss",
    "faction": "Aggeloi",
    "sprite": "Triaggelos_sprite.png",
+   "img": "/img/wiki/Triaggelos_sprite.png",
    "wiki": "https://endfield.wiki.gg/wiki/Triaggelos",
    "id": "eny_0045_agtrinit",
    "desc": "NO PREVIOUS RECORDS. This has been classified as an Aggelos due to the nature of its formation.",
+   "attackPattern": "None",
+   "position": "Ground",
    "stats": {
     "levels": [1, 20, 40, 60, 80, 90],
     "HP": [1385, 9936, 62869, 247504, 595357, 917164],
@@ -529,7 +832,7 @@
    },
    "where": ["Origin Lodespring"],
    "drops": [],
-   "notes": ["Three phases: Assault Form fights up close.", "Search Form calls in Aggeloi and sends out shockwaves.", "Trickery Form turns stealthy and attacks with projectiles and lasers."]
+   "notes": ["A remnant of the horrifying Astarron, utilizing powers like that of an Ankhor, the Triaggelos is a significant threat, having three phases in total.", "The Triaggelos begins the fight in Assault Form, having the following abilities:", "Flies upward, bceomes invulnerable, and fires a meteor towards the ground, dealing Physical damage in a wide range at the impact site. This attack will always be the first one used during the fight. After the first use, subsequent uses of this ability will instead fire three meteors.", "A downward thrust attack using one of the Triaggelos' parts, dealing Physical damage to Operators at its front. This is followed by a swiping attack with another part, dealing Physical damage in a wide arc.", "Two consecutive diagonal thrusts using two of the Triaggelos' parts, dealing Physical damage to Operators at its front. This ability can be interrupted by using skills.", "A dash attack where it shapes itself as a rocket and thrust forward, dealing Physical damage to Operators and knocking them back. This ability can be interrupted by using skills, but if it completes without interruption, the Triaggelos will attack twice during subsequent uses of this ability.", "A 360° swipe attack with two of its parts, dealing heavy Physical damage to Operators around and knocking them back. This ability can be interrupted by using skills, but if it completes without interruption, the Triaggelos will attack twice during subsequent uses of this ability.", "When the Triaggelos' health is depleted for the first time, it will regenerate and enter Search Form, having the following abilities:"]
   },
   {
    "slug": "marble-aggelomoirai-palecore",
@@ -537,7 +840,36 @@
    "tier": "Boss",
    "faction": "Aggeloi",
    "sprite": "Marble_Aggelomoirai_palecore_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Marble_Aggelomoirai"
+   "img": "/img/wiki/Marble_Aggelomoirai_palecore_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Marble_Aggelomoirai_(palecore)",
+   "id": "eny_0061_palecore",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [2077, 14903, 94303, 371256, 893035, 1375745],
+    "ATK": [33, 155, 482, 1198, 1802, 2065],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 200,
+    "recovery": 24,
+    "finisherAtk": 1.75,
+    "finisherSp": 100
+   },
+   "range": 12,
+   "weight": 2,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Power Plateau"],
+   "drops": [],
+   "notes": ["A creation of Blight, made by Nefarith, Marble Aggelomoirai begins fights in the Palecore phase, during which it is invulnerable, immobile, and does not directly attack, instead relying on Marble Appendages to deal damage. However, it will take 50 Stagger every time a Marble Appendage is defeated, and once it becomes Staggered, its core will be exposed, rendering it vulnerable.", "Reducing its HP to 0 will trigger a cutscene where Marble Aggelomoirai enters the Palesent phase.", "For unknown reasons, the Palecore phase is immune to Corrosion."]
   },
   {
    "slug": "marble-appendage",
@@ -545,7 +877,36 @@
    "tier": "Boss",
    "faction": "Aggeloi",
    "sprite": "Marble_Appendage_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Marble_Appendage"
+   "img": "/img/wiki/Marble_Appendage_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Marble_Appendage",
+   "id": "eny_0062_paletent",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [235, 1689, 10688, 42076, 101211, 155918],
+    "ATK": [59, 279, 868, 2156, 3244, 3717],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 0,
+    "recovery": 6,
+    "finisherAtk": 1.25,
+    "finisherSp": 100
+   },
+   "range": 12,
+   "weight": 2,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Power Plateau"],
+   "drops": [],
+   "notes": ["Attachments of Marble Aggelomoirai, Marble Appendages are immobile and immune to Stagger, but has the following abilities:", "A downwards swing attack that deals Physical damage in an arc.", "A 360-degree swing attack that deals Physical damage around it. This ability can be interrupted by skills.", "Randomly pounds the ground around it five times, with the last one aiming at the controlled Operator, dealing Physical damage.", "Fires three consecutive shots, dealing Æther damage.", "Creates ground affected by Blight, where Operators on it take continuous Æther damage.", "Thrust into the ground, dealing Physical damage to a small area. This is followed by an upward swing, dealing Physical damage to the same area.", "Defeating all Marble Appendages are required to reveal the core of Marble Aggolomoirai for attacking."]
   },
   {
    "slug": "marble-aggelomoirai-palesent",
@@ -553,7 +914,743 @@
    "tier": "Boss",
    "faction": "Aggeloi",
    "sprite": "Marble_Aggelomoirai_palesent_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Marble_Aggelomoirai"
+   "img": "/img/wiki/Marble_Aggelomoirai_palesent_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Marble_Aggelomoirai_(palesent)",
+   "id": "eny_0052_palesent",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [4430, 31794, 201179, 792012, 1905141, 2934923],
+    "ATK": [78, 369, 1148, 2850, 4289, 4914],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 320,
+    "recovery": 11,
+    "finisherAtk": 1.75,
+    "finisherSp": 100
+   },
+   "range": 12,
+   "weight": 2,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Power Plateau"],
+   "drops": [],
+   "notes": ["A creation of Blight, made by Nefarith, Marble Aggelomoirai enters its Palesent phase once its core is defeated, which grants it high mobility and several abilities that can quickly overwhelm Operators:", "Forms a knife on its right hand, which is then followed by a horizontal swing, an upward swing, and a downward slam, dealing Physical damage. The downward slam can be interrupted by skills.", "Enlarges and combines its left hands with Blight, and performs a downward slam, dealing Physical damage. This is followed by a 360-degree swing, dealing Physical damage and knocking hit Operators back. The swing can be interrupted by skills.", "Enlarges and combines its left hands with Blight, and performs two slams, dealing Physical damage.", "Leaps upwards and throws a spear, dealing Physical damage.", "Forms a knife on its right hand, which is then followed by a horizontal swing, an upward swing, and then swings and thrusts with a spear, dealing Physical damage.", "Forms a spear on its right hand, which is then followed by a thrust, a horizontal swing, and an upward swing, dealing Physical damage.", "Forms wings on its back and flies up shortly, followed by two consecutive barrages of 5 shots, dealing Æther damage."]
+  },
+  {
+   "slug": "bonekrusher-raider",
+   "name": "Bonekrusher Raider",
+   "tier": "Common",
+   "faction": "Landbreakers",
+   "sprite": "Bonekrusher_Raider_sprite.png",
+   "img": "/img/wiki/Bonekrusher_Raider_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Bonekrusher_Raider",
+   "id": "eny_0029_lbmob",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [194, 1391, 8802, 34651, 83350, 128403],
+    "ATK": [36, 171, 531, 1317, 1982, 2271],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 80,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 2.3,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["The Hub", "Valley Pass", "Originium Science Park", "Origin Lodespring", "Energy Alluvium: Originium Science Park"],
+   "drops": [],
+   "notes": ["One of the basic melee Bonekrushers, Bonekrusher Raiders are more of a fodder enemy; Their only attack is an upward swing or a downward swing with their sword, which deals Physical damage."]
+  },
+  {
+   "slug": "bonekrusher-ambusher",
+   "name": "Bonekrusher Ambusher",
+   "tier": "Common",
+   "faction": "Landbreakers",
+   "sprite": "Bonekrusher_Ambusher_sprite.png",
+   "img": "/img/wiki/Bonekrusher_Ambusher_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Bonekrusher_Ambusher",
+   "id": "eny_0033_lbhunt",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [180, 1292, 8173, 32175, 77396, 119231],
+    "ATK": [28, 132, 410, 1018, 1532, 1755],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 80,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 7,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["The Hub", "Valley Pass", "Originium Science Park", "Origin Lodespring", "Power Plateau", "Energy Alluvium: Originium Science Park"],
+   "drops": [],
+   "notes": ["One of the basic ranged Bonekrushers, Bonekrusher Ambushers are more of a fodder enemy; Aside from a shot from their crossbow, which deals Physical damage, they can also throw a grenade, dealing Physical damage in an area."]
+  },
+  {
+   "slug": "bonekrusher-infiltrator",
+   "name": "Bonekrusher Infiltrator",
+   "tier": "Common",
+   "faction": "Landbreakers",
+   "sprite": "Bonekrusher_Infiltrator_sprite.png",
+   "img": "/img/wiki/Bonekrusher_Infiltrator_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Bonekrusher_Infiltrator",
+   "id": "eny_0049_rogue",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [166, 1192, 7544, 29700, 71443, 110060],
+    "ATK": [33, 155, 482, 1198, 1802, 2065],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 80,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 2.3,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Power Plateau", "Energy Alluvium: Power Plateau"],
+   "drops": [],
+   "notes": ["An extremely agile variant of melee Bonekrushers, Bonekrusher Infiltrators are considered one of the most annoying common enemies, mainly due to their defensive ability; When they're not attacking, they can dodge all attacks directed to them, making them basically invulnerable.", "They attack with a dagger throw or four consecutive cuts, both dealing Physical damage, but also render them vulnerable as they cannot attack and dodge at the same time."]
+  },
+  {
+   "slug": "hazefyre-claw",
+   "name": "Hazefyre Claw",
+   "tier": "Common",
+   "faction": "Landbreakers",
+   "sprite": "Hazefyre_Claw_sprite.png",
+   "img": "/img/wiki/Hazefyre_Claw_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Hazefyre_Claw",
+   "id": "eny_0060_lbmad",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [249, 1788, 11316, 44551, 107164, 165089],
+    "ATK": [36, 171, 531, 1317, 1982, 2271],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 100,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 2.3,
+   "weight": 1,
+   "res": {
+    "Physical": 0.8,
+    "Heat": 0.8,
+    "Electric": 0.8,
+    "Cryo": 0.8,
+    "Nature": 0.8,
+    "Æther": 1
+   },
+   "where": ["Valley Pass", "Originium Science Park", "Energy Alluvium: Originium Science Park"],
+   "drops": [],
+   "notes": ["Bonekrusher Raiders that got completely corrupted by hazefyre, Hazefyre Claws are slightly more threatening than their counterpart; They either attempt to claw three consecutive times, dealing Æther damage, or fires a shot from their hands. dealing Æther damage."]
+  },
+  {
+   "slug": "bonekrusher-ripptusk",
+   "name": "Bonekrusher Ripptusk",
+   "tier": "Common",
+   "faction": "Landbreakers",
+   "sprite": "Bonekrusher_Ripptusk_sprite.png",
+   "img": "/img/wiki/Bonekrusher_Ripptusk_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Bonekrusher_Ripptusk",
+   "id": "eny_0050_hound",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [152, 1093, 6916, 27225, 65489, 100888],
+    "ATK": [30, 140, 434, 1078, 1622, 1858],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 60,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 2.1,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["The Hub", "Valley Pass", "Originium Science Park", "Origin Lodespring", "Power Plateau", "Energy Alluvium: Originium Science Park", "Energy Alluvium: Power Plateau"],
+   "drops": [],
+   "notes": ["Wild Tuskbeast tamed by Bonekrushers, Bonekrusher Ripptusks have similar appearance to the untamed variant, and notably possess offensive abilities; They attack with a bite or a leaping bite, dealing Physical damage."]
+  },
+  {
+   "slug": "hazefyre-tuskbeast",
+   "name": "Hazefyre Tuskbeast",
+   "tier": "Common",
+   "faction": "Landbreakers",
+   "sprite": "Hazefyre_Tuskbeast_sprite.png",
+   "img": "/img/wiki/Hazefyre_Tuskbeast_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Hazefyre_Tuskbeast",
+   "id": "eny_0059_erhound",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [194, 1391, 8802, 34651, 83350, 128403],
+    "ATK": [33, 155, 482, 1198, 1802, 2065],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 80,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 2.1,
+   "weight": 1,
+   "res": {
+    "Physical": 0.8,
+    "Heat": 0.8,
+    "Electric": 0.8,
+    "Cryo": 0.8,
+    "Nature": 0.8,
+    "Æther": 1
+   },
+   "where": ["Originium Science Park", "Energy Alluvium: Originium Science Park", "Energy Alluvium: Power Plateau"],
+   "drops": [],
+   "notes": ["Wild Tuskbeasts that got completely corrupted by hazefyre, Hazefyre Tuskbeasts are slightly more threatening than their counterpart; They still attack with a bite or a leaping bite however, dealing Physical damage."]
+  },
+  {
+   "slug": "elite-raider",
+   "name": "Elite Raider",
+   "tier": "Common",
+   "faction": "Landbreakers",
+   "sprite": "Elite_Raider_sprite.png",
+   "img": "/img/wiki/Elite_Raider_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Elite_Raider",
+   "id": "eny_0065_lbmob2",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [291, 2086, 13202, 51976, 125025, 192604],
+    "ATK": [49, 233, 723, 1796, 2703, 3097],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 110,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 2.3,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["The Hub", "Valley Pass", "Originium Science Park", "Power Plateau", "Energy Alluvium: Power Plateau"],
+   "drops": [],
+   "notes": ["Bonekrusher Raiders enhanced by hazefyre, Elite Raiders have similar appearance with their counterpart, but it doesn't make them more of a threat; Their only attack is an upward swing or a downward swing with their sword, which deals Physical damage."]
+  },
+  {
+   "slug": "elite-ambusher",
+   "name": "Elite Ambusher",
+   "tier": "Common",
+   "faction": "Landbreakers",
+   "sprite": "Elite_Ambusher_sprite.png",
+   "img": "/img/wiki/Elite_Ambusher_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Elite_Ambusher",
+   "id": "eny_0066_lbhunt2",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [263, 1888, 11945, 47026, 113118, 174261],
+    "ATK": [38, 178, 555, 1377, 2073, 2375],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 110,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 7,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["The Hub", "Originium Science Park", "Power Plateau", "Energy Alluvium: Power Plateau"],
+   "drops": [],
+   "notes": ["Bonekrusher Ambushers enhanced by hazefyre, Elite Ambushers have similar appearance to their counterpart, but it doesn't make them more of a threat; Aside from a shot from their crossbow, which deals Physical damage, they can throw a grenade, dealing Physical damage in an area."]
+  },
+  {
+   "slug": "elite-ripptusk",
+   "name": "Elite Ripptusk",
+   "tier": "Common",
+   "faction": "Landbreakers",
+   "sprite": "Elite_Ripptusk_sprite.png",
+   "img": "/img/wiki/Elite_Ripptusk_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Elite_Ripptusk",
+   "id": "eny_0067_hound2",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [228, 1639, 10373, 40838, 98234, 151332],
+    "ATK": [39, 186, 579, 1437, 2163, 2478],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 90,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 2.1,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["The Hub", "Originium Science Park", "Power Plateau", "Sword Vault Dale", "Energy Alluvium: Originium Science Park"],
+   "drops": [],
+   "notes": ["Bonekrusher Ripptusks enhanced by hazefyre, Elite Ripptusks have similar appearance to their counterpart, but it doesn't make them more of a threat; They still attack with a bite or a leaping bite, which deals Physical damage."]
+  },
+  {
+   "slug": "bonekrusher-vanguard",
+   "name": "Bonekrusher Vanguard",
+   "tier": "Common",
+   "faction": "Landbreakers",
+   "sprite": "Bonekrusher_Vanguard_sprite.png",
+   "img": "/img/wiki/Bonekrusher_Vanguard_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Bonekrusher_Vanguard",
+   "id": "eny_0074_lbshield",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [166, 1192, 7544, 29700, 71443, 110060],
+    "ATK": [26, 124, 386, 958, 1442, 1652],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 80,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 6,
+   "weight": 1,
+   "res": {
+    "Physical": 0.8,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Originium Science Park", "Energy Alluvium: Power Plateau"],
+   "drops": [],
+   "notes": ["A Bonekrusher wielding spear and shield: Unless they are attacking, they will block all incoming attack directed at them, which greatly reduces the damage they take, indicated by a shield icon next to the floating damage number, making them a though nut to crack. If the Bonekrusher Vanguard becomes Staggered, their shield will shatter, taking away their option of blocking attacks. Making them unable to move through actions like Lift, Knock Down, Crush or Solidification also temporarily stops them from blocking attacks.", "When not attacked, they instead attack with a spear thrust, or a spear swing and slam dealing Physical damage."]
+  },
+  {
+   "slug": "bonekrusher-pyromancer",
+   "name": "Bonekrusher Pyromancer",
+   "tier": "Advanced",
+   "faction": "Landbreakers",
+   "sprite": "Bonekrusher_Pyromancer_sprite.png",
+   "img": "/img/wiki/Bonekrusher_Pyromancer_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Bonekrusher_Pyromancer",
+   "id": "eny_0046_lbshamman",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [761, 5465, 34578, 136127, 327446, 504440],
+    "ATK": [49, 233, 723, 1796, 2703, 3097],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 160,
+    "recovery": 7,
+    "finisherAtk": 1.25,
+    "finisherSp": 35
+   },
+   "range": 7,
+   "weight": 1.5,
+   "res": {
+    "Physical": 1,
+    "Heat": 0.5,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["The Hub", "Valley Pass", "Originium Science Park", "Origin Lodespring", "Power Plateau", "Energy Alluvium: Originium Science Park"],
+   "drops": [],
+   "notes": ["As Bonekrushers trained with Originium Arts, contrary to what was used as enhancement of the Bonekrushers, Bonekrusher Pyromancers are known from their long range fire attacks, allowing them to burn the defense from a distance:", "Fires one fireball, dealing Heat damage and Heat Infliction. This is followed by another, and lastly three fireballs at once, dealing Heat damage and Heat Infliction.", "Erupts three areas near Operators, dealing Heat damage and Heat Infliction.", "Thrusts their staff forward, followed by a slam, dealing Heat damage and Heat Infliction.", "After a charge up, thrusts their staff into the ground and erupts the ground around, dealing Heat damage, Heat Infliction and knock Operators back. This ability can be interrupted by skills.", "Bonekrusher Pyromancers may also teleport away randomly if engaged in melee."]
+  },
+  {
+   "slug": "bonekrusher-arsonist",
+   "name": "Bonekrusher Arsonist",
+   "tier": "Advanced",
+   "faction": "Landbreakers",
+   "sprite": "Bonekrusher_Arsonist_sprite.png",
+   "img": "/img/wiki/Bonekrusher_Arsonist_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Bonekrusher_Arsonist",
+   "id": "eny_0047_firebat",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [831, 5961, 37721, 148502, 357214, 550298],
+    "ATK": [49, 233, 723, 1796, 2703, 3097],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 170,
+    "recovery": 7,
+    "finisherAtk": 1.25,
+    "finisherSp": 35
+   },
+   "range": 7,
+   "weight": 1.5,
+   "res": {
+    "Physical": 1,
+    "Heat": 0.5,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Originium Science Park", "Power Plateau", "Energy Alluvium: Originium Science Park"],
+   "drops": [],
+   "notes": ["As Bonekrushers with a flamethrower, Bonekrusher Arsonists are known for their abilities to cause mayhem with their flamethrowers:", "Jets fire at front, dealing continuous Heat damage and Heat Infliction.", "Jets fire at front continuously, dealing continuous Heat damage and Heat Infliction.", "Kicks at front, dealing Physical damage and knock Operators back.", "Jets fire in an arc, dealing Heat damage and Heat Infliction, and leaving the ground burning, which deals continuous Heat damage and Heat Infliction to Operators on it."]
+  },
+  {
+   "slug": "bonekrusher-executioner",
+   "name": "Bonekrusher Executioner",
+   "tier": "Elite",
+   "faction": "Landbreakers",
+   "sprite": "Bonekrusher_Executioner_sprite.png",
+   "img": "/img/wiki/Bonekrusher_Executioner_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Bonekrusher_Executioner",
+   "id": "eny_0018_lbtough",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [1108, 7948, 50295, 198003, 476285, 733731],
+    "ATK": [66, 310, 965, 2395, 3604, 4130],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 320,
+    "recovery": 9,
+    "finisherAtk": 1.5,
+    "finisherSp": 50
+   },
+   "range": 2.8,
+   "weight": 1.5,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["The Hub", "Valley Pass", "Origin Lodespring", "Energy Alluvium: Power Plateau"],
+   "drops": [],
+   "notes": ["An axe-wielding Bonekrusher, the Bonekrusher Executioner is a strong opponent to tackle, due to their strong attacks that can overwhelm weak defenses:", "Swings with their axe, dealing Physical damage.", "Conduct an upwards swing, digging rocks out of the ground, landing at five spots which deals Physical damage.", "Attack with a headbutt, dealing Physical damage and knock Operators back.", "Slams with their axe after a leap, dealing Physical damage but makes them immobile due to the axe stuck at the ground. This is followed by pulling it out which also deals Physical damage.", "Attempts to grab an Operator nearby; If success, deals continuous Physical damage. After a charge up, throws the Operator and deals heavy Physical damage. This ability can be interrupted by skills.", "After a short charge up, swings their axe twice, dealing Physical damage and knock Operators back. This ability can be interrupted by skills."]
+  },
+  {
+   "slug": "bonekrusher-ballista",
+   "name": "Bonekrusher Ballista",
+   "tier": "Elite",
+   "faction": "Landbreakers",
+   "sprite": "Bonekrusher_Ballista_sprite.png",
+   "img": "/img/wiki/Bonekrusher_Ballista_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Bonekrusher_Ballista",
+   "id": "eny_0048_hvybow",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [1246, 8942, 56582, 222753, 535821, 825447],
+    "ATK": [72, 341, 1061, 2635, 3965, 4543],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 320,
+    "recovery": 9,
+    "finisherAtk": 1.5,
+    "finisherSp": 50
+   },
+   "range": 12,
+   "weight": 1.5,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Energy Alluvium: Power Plateau"],
+   "drops": [],
+   "notes": ["A Bonekrusher that wields a Ballista, the Bonekrusher Ballista is a strong foe to tackle, due to their abilities that allow them to pummel Operators easily, close or afar:", "Swings their ballista, dealing Physical damage.", "Swings their ballista twice, dealing Physical damage.", "Attacks with a shoulder charge, knocking Operators back.", "Fires one explosive shot, dealing Physical damage, followed by the explosion that deals Physical damage.", "Fires three consecutive shots, dealing Physical damage.", "Fires two arrow rains, dealing Heat damage in an area. This ability can be interrupted by skills.", "Arrows stay on the area for a short period, dealing continuous Heat damage to Operators on them."]
+  },
+  {
+   "slug": "elite-executioner",
+   "name": "Elite Executioner",
+   "tier": "Elite",
+   "faction": "Landbreakers",
+   "sprite": "Elite_Executioner_sprite.png",
+   "img": "/img/wiki/Elite_Executioner_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Elite_Executioner",
+   "id": "eny_0068_lbtough2",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [1661, 11923, 75442, 297005, 714428, 1100596],
+    "ATK": [105, 496, 1543, 3832, 5767, 6607],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 340,
+    "recovery": 9,
+    "finisherAtk": 1.5,
+    "finisherSp": 50
+   },
+   "range": 2.8,
+   "weight": 1.5,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Originium Science Park"],
+   "drops": [],
+   "notes": ["A Bonekrusher Executioner that got enhanced by hazefyre, the Elite Executioner has similar appearance with its counterpart, but it doesn't make them less of the threat with most abilities remained with additions:", "Swings with their axe, dealing Physical damage.", "Conduct an upwards swing, digging rocks out of the ground, landing at five spots which deals Physical damage.", "Attack with a headbutt, dealing Physical damage and knock Operators back.", "Slams with their axe after a leap, dealing Physical damage but makes them immobile due to the axe stuck at the ground. This is followed by pulling it out which also deals Physical damage.", "Attempts to grab an Operator nearby; If success, deals continuous Physical damage. After a charge up, throws the Operator and deals heavy Physical damage. This ability can be interrupted by skills.", "After a short charge up, swings their axe twice, dealing Physical damage and knock Operators back. This is followed by another swing, dealing Physical damage and knock Operators back. This ability can be interrupted by skills."]
+  },
+  {
+   "slug": "bonekrusher-siegeknuckles",
+   "name": "Bonekrusher Siegeknuckles",
+   "tier": "Elite",
+   "faction": "Landbreakers",
+   "sprite": "Bonekrusher_Siegeknuckles_sprite.png",
+   "img": "/img/wiki/Bonekrusher_Siegeknuckles_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Bonekrusher_Siegeknuckles",
+   "id": "eny_0075_lbroshan",
+   "desc": "A Landbreaker combatant equipped with heavy explosive gauntlets.",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [1246, 8942, 56582, 222753, 535821, 825447],
+    "ATK": [26, 124, 386, 958, 1442, 1652],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 320,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 50
+   },
+   "range": 6,
+   "weight": 1,
+   "res": {
+    "Physical": 0.8,
+    "Heat": 1,
+    "Electric": 0.8,
+    "Cryo": 0.8,
+    "Nature": 0.8,
+    "Æther": 1
+   },
+   "where": ["Originium Science Park"],
+   "drops": ["Siegeknuckles Gauntlets"],
+   "notes": ["One of the elite Bonekrushers, Bonekrusher Siegeknuckles are very mobile in attacks, and has several abilities that can really break the knuckles off:", "Enters a blocking state, during which attacks will cause the Siegeknuckles to gain ATK and scatter a piece of reactive armor scale around, up to 5 times.", "The armor scales explode after a short period if an Operator comes near it, which deal Physical damage.", "If a battle skill hit the Siegeknuckles when all attempts are used up, he will immediately throws a swiping punch followed by a straight punch, dealing Physical damage and scatter 4 armor scales around, which is then followed by an explosion on the fist, dealing Physical damage and scatter 8 armor scales around.", "Throws two swiping punches, followed by another punch, dealing Physical damage.", "Rush towards the target before delivering a straight punch, followed by an explosion, dealing Physical damage and scatter 4 armor scales around. This ability can be interrupted by skills.", "Throws one swiping punch, followed by an upward swiping punch, lastly followed by an explosion and scatter 4 armor scales around, dealing Physical damage. This ability can be interrupted by skills.", "Throws two swiping punches, followed by a 360-degree swing, then lastly a straight punch followed by an explosion and scatter 4 armor scales around, dealing Physical damage, This ability can be interrupted by skills before the explosion."]
+  },
+  {
+   "slug": "rhodagn-the-bonekrushing-fist",
+   "name": "Rhodagn the Bonekrushing Fist",
+   "tier": "Boss",
+   "faction": "Landbreakers",
+   "sprite": "Rhodagn_the_Bonekrushing_Fist_sprite.png",
+   "img": "/img/wiki/Rhodagn_the_Bonekrushing_Fist_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Rhodagn_the_Bonekrushing_Fist",
+   "id": "eny_0051_rodin",
+   "desc": "The right fist of Nefarith and the most feared Bonekrusher soldier of the clan.",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [3461, 24839, 157171, 618759, 1488392, 2292909],
+    "ATK": [66, 310, 965, 2395, 3604, 4130],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 280,
+    "recovery": 10,
+    "finisherAtk": 1.75,
+    "finisherSp": 100
+   },
+   "range": 12,
+   "weight": 2,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Valley Pass"],
+   "drops": [],
+   "notes": ["As one of the most powerful members of the Bonekrushers, Rhodagn is a formidable foe in battle. Although his movement is on the slow side, he can still prove to be challenging to new players, with several of his abilities revolving around his physique and nearby Denstacks.", "Rhodagn initially has the following abilities:", "A high leap followed by a ground slam with his two fists, dealing Physical damage in a wide range. He will use this ability at the start of the battle, or directly after he uses his ventilation ability (see below).", "Two swiping attacks with his fists, dealing Physical damage to the Operator at his front. This will be used if the controlled Operator is near Rhodagn.", "A shoulder charge identical to that of the Bonekrusher Ballista, dealing Physical damage and knocking Operators back. This is followed by a downward punch, dealing Physical damage to a small range at his front. This will be used if the controlled Operator is far from Rhodagn.", "Rhodagn uses his ventilation pipes to drag Operators towards him, followed by a burst of gas, dealing damage in a wide range.", "When Rhodagn has lost one-third of his HP, a cutscene will be triggered. Rhodagn connects his ventilation pipes to his armor, allowing him to use the Denstacks' power, and replacing his existing abilities with new ones:", "Rhodagn starts charging, and four remnants fall nearby, dealing Heat damage to hit Operators. Once fully charged, Rhodagn will create a shockwave, knocking Operators back and dealing Heat damage, followed by an explosion from his ventilation pipes, destroying the fallen remnants, and dealing heavy Heat damage to all Operators not standing behind a remnant."]
+  },
+  {
+   "slug": "nefarith-bonekrusher",
+   "name": "Nefarith, \"Bonekrusher\"",
+   "tier": "Boss",
+   "faction": "Landbreakers",
+   "sprite": "Nefarith,_\"Bonekrusher\"_sprite.png",
+   "img": "/img/wiki/Nefarith___Bonekrusher__sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Nefarith,_%22Bonekrusher%22",
+   "id": "eny_0078_nefarp1",
+   "desc": "Thanks to Nefarith, the \"Bonekrushers\" became a byword for terror in the Civilization Band.",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [2354, 16890, 106876, 420756, 1012106, 1559178],
+    "ATK": [46, 217, 675, 1677, 2523, 2891],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 480,
+    "recovery": 11,
+    "finisherAtk": 1.75,
+    "finisherSp": 100
+   },
+   "range": 12,
+   "weight": 2,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Wuling City"],
+   "drops": [],
+   "notes": ["This section is a stub. You can help Endfield Talos Wiki by expanding it."]
+  },
+  {
+   "slug": "nefarith-conqueror",
+   "name": "Nefarith, \"Conqueror\"",
+   "tier": "Boss",
+   "faction": "Landbreakers",
+   "sprite": "Nefarith,_\"Conqueror\"_sprite.png",
+   "img": "/img/wiki/Nefarith___Conqueror__sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Nefarith,_%22Conqueror%22",
+   "id": "eny_0079_nefarp2",
+   "desc": "The Conqueror's inner perception of herself. She does not hide her desire to lay waste to Civilization.",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [2631, 18878, 119450, 470257, 1131178, 1742611],
+    "ATK": [39, 186, 579, 1437, 2163, 2478],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 480,
+    "recovery": 16,
+    "finisherAtk": 1.75,
+    "finisherSp": 100
+   },
+   "range": 12,
+   "weight": 2,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Wuling City"],
+   "drops": [],
+   "notes": ["This section is a stub. You can help Endfield Talos Wiki by expanding it."]
   },
   {
    "slug": "road-plunderer",
@@ -561,15 +1658,36 @@
    "tier": "Common",
    "faction": "Cangzei Pirates",
    "sprite": "Road_Plunderer_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Road_Plunderer"
-  },
-  {
-   "slug": "highway-reaver",
-   "name": "Highway Reaver",
-   "tier": "Common",
-   "faction": "Cangzei Pirates",
-   "sprite": "Highway_Reaver_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Highway_Reaver"
+   "img": "/img/wiki/Road_Plunderer_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Road_Plunderer",
+   "id": "eny_0053_hsmob",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [194, 1391, 8802, 34651, 83350, 128403],
+    "ATK": [33, 155, 482, 1198, 1802, 2065],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 80,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 2.3,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Wuling City", "Qingbo Stockade", "Sword Vault Dale", "Energy Alluvium: Qingbo Stockade", "Energy Alluvium: Sword Vault Dale"],
+   "drops": [],
+   "notes": ["One of the basic melee Cangzei Pirates, Road Plunderers are similar to Bonekrusher Raiders in terms of being a fodder enemy; They attack with either an upward swing or a slam, dealing Physical damage."]
   },
   {
    "slug": "grove-archer",
@@ -577,7 +1695,73 @@
    "tier": "Common",
    "faction": "Cangzei Pirates",
    "sprite": "Grove_Archer_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Grove_Archer"
+   "img": "/img/wiki/Grove_Archer_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Grove_Archer",
+   "id": "eny_0084_hshunt",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [180, 1292, 8173, 32175, 77396, 119231],
+    "ATK": [28, 132, 410, 1018, 1532, 1755],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 80,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 7,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Wuling City", "Qingbo Stockade", "Sword Vault Dale", "Energy Alluvium: Qingbo Stockade", "Energy Alluvium: Sword Vault Dale"],
+   "drops": [],
+   "notes": ["One of the basic ranged Cangzei Pirates, Grove Archers are similar to Bonekrusher Ambushers in terms of being a fodder enemy; They attack by either using three consecutive shots, dealing Physical damage, or throwing three bombs, dealing Physical damage in an area."]
+  },
+  {
+   "slug": "highway-reaver",
+   "name": "Highway Reaver",
+   "tier": "Common",
+   "faction": "Cangzei Pirates",
+   "sprite": "Highway_Reaver_sprite.png",
+   "img": "/img/wiki/Highway_Reaver_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Highway_Reaver",
+   "id": "eny_0096_hsmob2",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [291, 2086, 13202, 51976, 125025, 192604],
+    "ATK": [43, 202, 627, 1557, 2343, 2684],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 80,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 2.3,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Qingbo Stockade", "Energy Alluvium: Qingbo Stockade"],
+   "drops": [],
+   "notes": []
   },
   {
    "slug": "sweeping-wind",
@@ -585,7 +1769,36 @@
    "tier": "Common",
    "faction": "Cangzei Pirates",
    "sprite": "Sweeping_Wind_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Sweeping_Wind"
+   "img": "/img/wiki/Sweeping_Wind_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Sweeping_Wind",
+   "id": "eny_0103_hshunt2",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [166, 1192, 7544, 29700, 71443, 110060],
+    "ATK": [33, 155, 482, 1198, 1802, 2065],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 110,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 7,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Sword Vault Dale", "Energy Alluvium: Qingbo Stockade"],
+   "drops": [],
+   "notes": []
   },
   {
    "slug": "cloud-stalker",
@@ -593,7 +1806,36 @@
    "tier": "Advanced",
    "faction": "Cangzei Pirates",
    "sprite": "Cloud_Stalker_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Cloud_Stalker"
+   "img": "/img/wiki/Cloud_Stalker_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Cloud_Stalker",
+   "id": "eny_0055_hscrane",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [761, 5465, 34578, 136127, 327446, 504440],
+    "ATK": [49, 233, 723, 1796, 2703, 3097],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 110,
+    "recovery": 7,
+    "finisherAtk": 1.25,
+    "finisherSp": 35
+   },
+   "range": 2.3,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 0.8,
+    "Electric": 0.8,
+    "Cryo": 0.8,
+    "Nature": 0.8,
+    "Æther": 1
+   },
+   "where": ["Qingbo Stockade", "Energy Alluvium: Qingbo Stockade", "Energy Alluvium: Sword Vault Dale"],
+   "drops": [],
+   "notes": ["This section is a stub. You can help Endfield Talos Wiki by expanding it."]
   },
   {
    "slug": "nimbus-razor",
@@ -601,7 +1843,36 @@
    "tier": "Advanced",
    "faction": "Cangzei Pirates",
    "sprite": "Nimbus_Razor_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Nimbus_Razor"
+   "img": "/img/wiki/Nimbus_Razor_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Nimbus_Razor",
+   "id": "eny_0085_hsrogue",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [761, 5465, 34578, 136127, 327446, 504440],
+    "ATK": [49, 233, 723, 1796, 2703, 3097],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 110,
+    "recovery": 7,
+    "finisherAtk": 1.25,
+    "finisherSp": 35
+   },
+   "range": 2.3,
+   "weight": 1,
+   "res": {
+    "Physical": 0.6,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 0.8,
+    "Nature": 0.8,
+    "Æther": 1
+   },
+   "where": ["Qingbo Stockade", "Energy Alluvium: Qingbo Stockade", "Energy Alluvium: Sword Vault Dale"],
+   "drops": [],
+   "notes": ["This section is a stub. You can help Endfield Talos Wiki by expanding it."]
   },
   {
    "slug": "hill-smasher",
@@ -609,7 +1880,36 @@
    "tier": "Elite",
    "faction": "Cangzei Pirates",
    "sprite": "Hill_Smasher_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Hill_Smasher"
+   "img": "/img/wiki/Hill_Smasher_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Hill_Smasher",
+   "id": "eny_0054_hsmino",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [1108, 7948, 50295, 198003, 476285, 733731],
+    "ATK": [59, 279, 868, 2156, 3244, 3717],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 320,
+    "recovery": 9,
+    "finisherAtk": 1.5,
+    "finisherSp": 50
+   },
+   "range": 2.8,
+   "weight": 1.5,
+   "res": {
+    "Physical": 1,
+    "Heat": 0.8,
+    "Electric": 0.8,
+    "Cryo": 0.8,
+    "Nature": 0.8,
+    "Æther": 1
+   },
+   "where": ["Qingbo Stockade", "Sword Vault Dale", "Energy Alluvium: Qingbo Stockade"],
+   "drops": [],
+   "notes": []
   },
   {
    "slug": "cloud-obliterator",
@@ -617,7 +1917,36 @@
    "tier": "Elite",
    "faction": "Cangzei Pirates",
    "sprite": "Cloud_Obliterator_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Cloud_Obliterator"
+   "img": "/img/wiki/Cloud_Obliterator_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Cloud_Obliterator",
+   "id": "eny_0097_hsmino2",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [1661, 11923, 75442, 297005, 714428, 1100596],
+    "ATK": [66, 310, 965, 2395, 3604, 4130],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 320,
+    "recovery": 9,
+    "finisherAtk": 1.5,
+    "finisherSp": 50
+   },
+   "range": 2.8,
+   "weight": 1.5,
+   "res": {
+    "Physical": 1,
+    "Heat": 0.8,
+    "Electric": 0.8,
+    "Cryo": 0.8,
+    "Nature": 0.8,
+    "Æther": 1
+   },
+   "where": ["Qingbo Stockade", "Sword Vault Dale"],
+   "drops": [],
+   "notes": []
   },
   {
    "slug": "breaking-gust",
@@ -625,7 +1954,36 @@
    "tier": "Elite",
    "faction": "Cangzei Pirates",
    "sprite": "Breaking_Gust_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Breaking_Gust"
+   "img": "/img/wiki/Breaking_Gust_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Breaking_Gust",
+   "id": "eny_0104_hsrogue2",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [1108, 7948, 50295, 198003, 476285, 733731],
+    "ATK": [56, 264, 820, 2036, 3064, 3510],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 110,
+    "recovery": 7,
+    "finisherAtk": 1.25,
+    "finisherSp": 35
+   },
+   "range": 2.3,
+   "weight": 1,
+   "res": {
+    "Physical": 0.4,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 0.8,
+    "Nature": 0.8,
+    "Æther": 1
+   },
+   "where": ["Qingbo Stockade"],
+   "drops": [],
+   "notes": ["This section is a stub. You can help Endfield Talos Wiki by expanding it."]
   },
   {
    "slug": "ruan-yi",
@@ -633,9 +1991,12 @@
    "tier": "Boss",
    "faction": "Cangzei Pirates",
    "sprite": "Ruan_Yi_sprite.png",
+   "img": "/img/wiki/Ruan_Yi_sprite.png",
    "wiki": "https://endfield.wiki.gg/wiki/Ruan_Yi",
    "id": "eny_0081_ruanyi",
    "desc": "Ruan Yi had kept his anger in check for years.",
+   "attackPattern": "None",
+   "position": "Ground",
    "stats": {
     "levels": [1, 20, 40, 60, 80, 90],
     "HP": [3323, 23845, 150884, 594009, 1428856, 2201192],
@@ -663,12 +2024,41 @@
    "notes": ["Blocks attacks until Xiranite breaks his guard.", "At low HP he enrages and raises explosive roots.", "Activating the Xiranite Energy he leaves behind suppresses him."]
   },
   {
-   "slug": "aethillu",
-   "name": "Æthillu",
+   "slug": "indigenous-pincerbeast",
+   "name": "Indigenous Pincerbeast",
    "tier": "Common",
    "faction": "Wildlife",
-   "sprite": "Æthillu_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/%C3%86thillu"
+   "sprite": "Indigenous_Pincerbeast_sprite.png",
+   "img": "/img/wiki/Indigenous_Pincerbeast_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Indigenous_Pincerbeast",
+   "id": "eny_0072_slimeml",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [166, 1192, 7544, 29700, 71443, 110060],
+    "ATK": [26, 124, 386, 958, 1442, 1652],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 60,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 6,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["The Hub", "Originium Science Park", "Origin Lodespring", "Power Plateau", "Snowy Forest", "Energy Alluvium: The Hub"],
+   "drops": [],
+   "notes": ["Wildlife creatures that are infected by Originium, Indigenous Pincerbeasts often appear in groups though are also overwhelmed by basic attacks; They have two attack moves, either a frontal cross cut or a leap followed by a claw attack, dealing Physical damage. While preparing an attack, the Originium clusters on their back begin to glow. Sometimes during battle and especially after succesfully landing a hit they will taunt the player by screaming and spitting."]
   },
   {
    "slug": "acid-originium-slug",
@@ -676,15 +2066,36 @@
    "tier": "Common",
    "faction": "Wildlife",
    "sprite": "Acid_Originium_Slug_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Acid_Originium_Slug"
-  },
-  {
-   "slug": "acid-originium-slug-alpha",
-   "name": "Acid Originium Slug α",
-   "tier": "Common",
-   "faction": "Wildlife",
-   "sprite": "Acid_Originium_Slug_Alpha_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Acid_Originium_Slug_%CE%B1"
+   "img": "/img/wiki/Acid_Originium_Slug_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Acid_Originium_Slug",
+   "id": "eny_0073_slimerg",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [152, 1093, 6916, 27225, 65489, 100888],
+    "ATK": [26, 124, 386, 958, 1442, 1652],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 60,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 6,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["The Hub", "Originium Science Park", "Origin Lodespring", "Power Plateau", "Snowy Forest", "Energy Alluvium: The Hub", "Energy Alluvium: Snowy Forest"],
+   "drops": [],
+   "notes": ["Wildlife creatures that got infected by Originium, Acid Originium Slugs are less docile than their uninfected kins; They can shoot out acid that deals Nature damage, or rams and deals Physical damage. They can also get into their shell, which greatly reduce the damage taken, while spewing acid and deals Nature damage at ten spots."]
   },
   {
    "slug": "firemist-originium-slug",
@@ -692,31 +2103,36 @@
    "tier": "Common",
    "faction": "Wildlife",
    "sprite": "Firemist_Originium_Slug_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Firemist_Originium_Slug"
-  },
-  {
-   "slug": "blazemist-originium-slug",
-   "name": "Blazemist Originium Slug",
-   "tier": "Common",
-   "faction": "Wildlife",
-   "sprite": "Blazemist_Originium_Slug_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Blazemist_Originium_Slug"
-  },
-  {
-   "slug": "indigenous-pincerbeast",
-   "name": "Indigenous Pincerbeast",
-   "tier": "Common",
-   "faction": "Wildlife",
-   "sprite": "Indigenous_Pincerbeast_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Indigenous_Pincerbeast"
-  },
-  {
-   "slug": "brutal-pincerbeast",
-   "name": "Brutal Pincerbeast",
-   "tier": "Common",
-   "faction": "Wildlife",
-   "sprite": "Brutal_Pincerbeast_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Brutal_Pincerbeast"
+   "img": "/img/wiki/Firemist_Originium_Slug_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Firemist_Originium_Slug",
+   "id": "eny_0092_slbomb",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [180, 1292, 8173, 32175, 77396, 119231],
+    "ATK": [26, 124, 386, 958, 1442, 1652],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 80,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 6,
+   "weight": 1,
+   "res": {
+    "Physical": 0.8,
+    "Heat": 0.8,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 0.8,
+    "Æther": 1
+   },
+   "where": ["Jingyu Valley", "Wuling City", "Test Area", "Energy Alluvium: Test Area"],
+   "drops": [],
+   "notes": ["An unstable variant of Acid Originium Slug, Firemist Originium Slugs are similar to their stable counterpart in term of attacking; They either attack with a ram, which deal Physical damage, or spew out acid and deal Nature damage at five spots.", "What is setting them apart, however, is that Firemist Originium Slugs will self detonate when their HP is below 50%, which kills them in the process, but also deals Physical damage and knock Operators back. Operators that got affected will be attached with an unstable material, which explode and deal Physical damage when receiving damage from other sources. This material wears off after a short period."]
   },
   {
    "slug": "waterlamp",
@@ -724,7 +2140,184 @@
    "tier": "Common",
    "faction": "Wildlife",
    "sprite": "Waterlamp_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Waterlamp"
+   "img": "/img/wiki/Waterlamp_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Waterlamp",
+   "id": "eny_0094_hsfly",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [111, 795, 5029, 19800, 47629, 73373],
+    "ATK": [26, 124, 386, 958, 1442, 1652],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 80,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 6,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 0.8,
+    "Cryo": 1,
+    "Nature": 0.8,
+    "Æther": 1
+   },
+   "where": ["Jingyu Valley", "Wuling City", "Test Area", "Energy Alluvium: Test Area"],
+   "drops": [],
+   "notes": ["Wildlife creatures that resemble a lamp, Waterlamps are not much of a dangerous foe, but they often appear in groups, helping other enemies by decreasing the defense of Operators.", "Attacks with a bubble barrage, each one dealing Nature damage and appling one stack of DEF reduction.", "Swipes and deals Physical damage.", "Spew acid after a wind up, dealing Nature damage and appling five stacks of DEF reduction in an area.", "Each stack reduces an Operator's Defense by 10%."]
+  },
+  {
+   "slug": "brutal-pincerbeast",
+   "name": "Brutal Pincerbeast",
+   "tier": "Common",
+   "faction": "Wildlife",
+   "sprite": "Brutal_Pincerbeast_sprite.png",
+   "img": "/img/wiki/Brutal_Pincerbeast_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Brutal_Pincerbeast",
+   "id": "eny_0099_slimeml2",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [277, 1987, 12574, 49501, 119071, 183433],
+    "ATK": [30, 140, 434, 1078, 1622, 1858],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 60,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 6,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["The Hub", "Originium Science Park", "Power Plateau", "Energy Alluvium: The Hub"],
+   "drops": [],
+   "notes": ["A unique variant of Indigenous Pincerbeast, but that doesn't make them more of a threat. Brutal Pincerbeasts have similar behavior to their counterpart, they still attack with a cross cut or a leap attack, dealing Physical damage. While preparing an attack, the Originium clusters on their back begin to glow. Sometimes during battle and especially after succesfully landing a hit they will taunt the player by screaming and spitting."]
+  },
+  {
+   "slug": "acid-originium-slug-alpha",
+   "name": "Acid Originium Slug α",
+   "tier": "Common",
+   "faction": "Wildlife",
+   "sprite": "Acid_Originium_Slug_Alpha_sprite.png",
+   "img": "/img/wiki/Acid_Originium_Slug_Alpha_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Acid_Originium_Slug_%CE%B1",
+   "id": "eny_0100_slimerg2",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [249, 1788, 11316, 44551, 107164, 165089],
+    "ATK": [30, 140, 434, 1078, 1622, 1858],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 60,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 6,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Originium Science Park", "Energy Alluvium: The Hub", "Energy Alluvium: Snowy Forest"],
+   "drops": [],
+   "notes": ["A unique variant of Acid Originium Slug, Acid Originium Slugs α have similar appearance to their counterpart, but it doesn't make them more of a threat; They can still shoot out acid that deals Nature damage, or rams and deals Physical damage. They can also get into their shell, which greatly reduce the damage taken, while spewing acid and deals Nature damage at ten spots."]
+  },
+  {
+   "slug": "blazemist-originium-slug",
+   "name": "Blazemist Originium Slug",
+   "tier": "Common",
+   "faction": "Wildlife",
+   "sprite": "Blazemist_Originium_Slug_sprite.png",
+   "img": "/img/wiki/Blazemist_Originium_Slug_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Blazemist_Originium_Slug",
+   "id": "eny_0108_slbomb2",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [270, 1937, 12259, 48263, 116095, 178847],
+    "ATK": [30, 140, 434, 1078, 1622, 1858],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 60,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 6,
+   "weight": 1,
+   "res": {
+    "Physical": 0.8,
+    "Heat": 0.8,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 0.8,
+    "Æther": 1
+   },
+   "where": ["Jingyu Valley", "Wuling City", "Energy Alluvium: Test Area"],
+   "drops": [],
+   "notes": ["A unique variant of Firemist Originium Slug, Blazemist Originium Slugs have similar appearance with their counterpart, but it doesn't make them more of a threat; They still attack with either a ram, which deal Physical damage, or spew out acid and deal Nature damage at five spots.", "Blazemist Originium Slugs can still self detonate when their HP is below 50%, which kills them in the process, but also deals Physical damage and knock Operators back. Operators that got affected will be attached with an unstable material, which explode and deal Physical damage when receiving damage from other sources. This material wears off after a short period."]
+  },
+  {
+   "slug": "aethillu",
+   "name": "Æthillu",
+   "tier": "Common",
+   "faction": "Wildlife",
+   "sprite": "Æthillu_sprite.png",
+   "img": "/img/wiki/_thillu_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/%C3%86thillu",
+   "id": "eny_0095_ethillu",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [111, 795, 5029, 19800, 47629, 73373],
+    "ATK": [49, 233, 723, 1796, 2703, 3097],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 80,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 7,
+   "weight": 1,
+   "res": {
+    "Physical": 0.8,
+    "Heat": 0.8,
+    "Electric": 0.8,
+    "Cryo": 0.8,
+    "Nature": 0.8,
+    "Æther": 1
+   },
+   "where": ["Marker Stone", "Energy Alluvium: Marker Stone"],
+   "drops": [],
+   "notes": ["Æthillu initially use a melee attack to strike its opponent, with no extra ability. After being defeated once, revives after a short delay, during which it is not attackable.", "The revived Æthillu (indicated by being glowed up) has extra abilities:", "Attack more frequent, being more aggressive, attacks has longer range.", "Take Fixed DMG equals to 4% of Max HP per tick.", "When defeated, trigger an explosion at the location, dealing large AOE Aether DMG."]
   },
   {
    "slug": "rockhowler",
@@ -732,23 +2325,36 @@
    "tier": "Common",
    "faction": "Wildlife",
    "sprite": "Rockhowler_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Rockhowler"
-  },
-  {
-   "slug": "quillbeast",
-   "name": "Quillbeast",
-   "tier": "Advanced",
-   "faction": "Wildlife",
-   "sprite": "Quillbeast_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Quillbeast"
-  },
-  {
-   "slug": "imbued-quillbeast",
-   "name": "Imbued Quillbeast",
-   "tier": "Advanced",
-   "faction": "Wildlife",
-   "sprite": "Imbued_Quillbeast_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Imbued_Quillbeast"
+   "img": "/img/wiki/Rockhowler_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Rockhowler",
+   "id": "eny_0112_jzmonk",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [138, 994, 6287, 24750, 59536, 91716],
+    "ATK": [13, 62, 193, 479, 721, 826],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 60,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 6,
+   "weight": 1,
+   "res": {
+    "Physical": 0.8,
+    "Heat": 0.8,
+    "Electric": 0.8,
+    "Cryo": 0.8,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Sword Vault Dale", "Si's Painting", "Energy Alluvium: Sword Vault Dale"],
+   "drops": [],
+   "notes": []
   },
   {
    "slug": "tunneling-nidwyrm",
@@ -756,47 +2362,110 @@
    "tier": "Advanced",
    "faction": "Wildlife",
    "sprite": "Tunneling_Nidwyrm_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Tunneling_Nidwyrm"
+   "img": "/img/wiki/Tunneling_Nidwyrm_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Tunneling_Nidwyrm",
+   "id": "eny_0007_mimicw",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [692, 4968, 31434, 123752, 297678, 458582],
+    "ATK": [56, 264, 820, 2036, 3064, 3510],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 160,
+    "recovery": 7,
+    "finisherAtk": 1.25,
+    "finisherSp": 35
+   },
+   "range": 12,
+   "weight": 2,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 0.7,
+    "Æther": 1
+   },
+   "where": ["The Hub", "Valley Pass", "Aburrey Quarry", "Originium Science Park", "Origin Lodespring", "Wuling City", "Snowy Forest", "Energy Alluvium: The Hub", "Energy Alluvium: Snowy Forest"],
+   "drops": [],
+   "notes": ["As wildlife creatures that comes from underground, Tunneling Nidwyrms are known for their immobility yet having attacks that serve them for close or far range combat:", "Swings their head around, dealing Physical damage and knock Operators back.", "Thrusts their head onto the ground, dealing Physical damage and knock Operators back in an area.", "Spits and deals Nature damage.", "Spits three times in a row. The spits upon landing create poisonous zones that deal Nature damage to Operators on them. This ability can be interrupted by skills."]
   },
   {
-   "slug": "axe-armorbeast",
-   "name": "Axe Armorbeast",
-   "tier": "Elite",
+   "slug": "quillbeast",
+   "name": "Quillbeast",
+   "tier": "Advanced",
    "faction": "Wildlife",
-   "sprite": "Axe_Armorbeast_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Axe_Armorbeast"
+   "sprite": "Quillbeast_sprite.png",
+   "img": "/img/wiki/Quillbeast_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Quillbeast",
+   "id": "eny_0093_hshog",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [831, 5961, 37721, 148502, 357214, 550298],
+    "ATK": [39, 186, 579, 1437, 2163, 2478],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 200,
+    "recovery": 7,
+    "finisherAtk": 1.25,
+    "finisherSp": 35
+   },
+   "range": 6,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 0.8,
+    "Electric": 0.8,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Jingyu Valley", "Wuling City", "Energy Alluvium: Test Area"],
+   "drops": [],
+   "notes": ["As wildlife creatures with quills grown on them. Quillbeasts are known for their clumsy yet damaging abilities that makes them a decent threat:", "Claws twice in a row, dealing Physical damage.", "Swings their tail around, dealing Physical damage and knock Operators back. This is followed with a tail slam, dealing Physical damage and knock Operators back at front.", "Bounce around three times, dealing Physical damage and knock Operators back. This ability can be interrupted by skills.", "Enters Enraged state and rush forward before ending with a fall, dealing Physical damage and knock Operators back. This ability can be interrupted by skills."]
   },
   {
-   "slug": "hazefyre-axe-armorbeast",
-   "name": "Hazefyre Axe Armorbeast",
-   "tier": "Elite",
+   "slug": "imbued-quillbeast",
+   "name": "Imbued Quillbeast",
+   "tier": "Advanced",
    "faction": "Wildlife",
-   "sprite": "Hazefyre_Axe_Armorbeast_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Hazefyre_Axe_Armorbeast"
-  },
-  {
-   "slug": "spotted-rakerbeast",
-   "name": "Spotted Rakerbeast",
-   "tier": "Elite",
-   "faction": "Wildlife",
-   "sprite": "Spotted_Rakerbeast_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Spotted_Rakerbeast"
-  },
-  {
-   "slug": "glaring-rakerbeast",
-   "name": "Glaring Rakerbeast",
-   "tier": "Elite",
-   "faction": "Wildlife",
-   "sprite": "Glaring_Rakerbeast_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Glaring_Rakerbeast"
-  },
-  {
-   "slug": "armored-manglerbeast",
-   "name": "Armored Manglerbeast",
-   "tier": "Elite",
-   "faction": "Wildlife",
-   "sprite": "Armored_Manglerbeast_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Armored_Manglerbeast"
+   "sprite": "Imbued_Quillbeast_sprite.png",
+   "img": "/img/wiki/Imbued_Quillbeast_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Imbued_Quillbeast",
+   "id": "eny_0109_hshog2",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [1246, 8942, 56582, 222753, 535821, 825447],
+    "ATK": [44, 209, 651, 1617, 2433, 2788],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 200,
+    "recovery": 7,
+    "finisherAtk": 1.25,
+    "finisherSp": 35
+   },
+   "range": 6,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 0.8,
+    "Electric": 0.8,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Energy Alluvium: Test Area"],
+   "drops": [],
+   "notes": ["Imbued Quillbeasts are Quillbeasts that have been infected by Originium. While they retain most of the abilities of their normal relatives, they also have unique abilities as well:", "Claws twice in a row, dealing Physical damage.", "Rolls to either left or right, dealing Physical damage, but makes it immobile for a short period.", "Swings their tail around, dealing Physical damage and knock Operators back. This is followed with a tail slam, dealing Physical damage and knock Operators back at front.", "Bounce around three times, dealing Physical damage and knock Operators back in a larger area. This ability can be interrupted by skills.", "Enters Enraged state and rush forward before ending with a fall, dealing Physical damage and knock Operators back, with the fall having a larger area. This ability can be interrupted by skills."]
   },
   {
    "slug": "skydrummer",
@@ -804,9 +2473,12 @@
    "tier": "Alpha",
    "faction": "Wildlife",
    "sprite": "Skydrummer_sprite.png",
+   "img": "/img/wiki/Skydrummer_sprite.png",
    "wiki": "https://endfield.wiki.gg/wiki/Skydrummer",
    "id": "eny_0082_hsbear",
    "desc": "A howlerbeast that grew up in the wilderness. This beast is indigenous to Talos-II.",
+   "attackPattern": "None",
+   "position": "Ground",
    "stats": {
     "levels": [1, 20, 40, 60, 80, 90],
     "HP": [1661, 11923, 75442, 297005, 714428, 1100596],
@@ -839,9 +2511,12 @@
    "tier": "Alpha",
    "faction": "Wildlife",
    "sprite": "Craghowler_sprite.png",
+   "img": "/img/wiki/Craghowler_sprite.png",
    "wiki": "https://endfield.wiki.gg/wiki/Craghowler",
    "id": "eny_0114_jzmking",
    "desc": "Craghowlers are the dominant members of rockhowler communities.",
+   "attackPattern": "None",
+   "position": "Ground",
    "stats": {
     "levels": [1, 20, 40, 60, 80, 90],
     "HP": [2008, 14407, 91159, 358880, 863267, 1329887],
@@ -866,7 +2541,192 @@
    },
    "where": ["Sword Vault Dale"],
    "drops": [],
-   "notes": ["When enraged it smashes ruins to drop rocks on the field.", "Uses pillars to extend its reach and fakes a retreat before throwing huge rocks."]
+   "notes": ["This section is a stub. You can help Endfield Talos Wiki by expanding it."]
+  },
+  {
+   "slug": "axe-armorbeast",
+   "name": "Axe Armorbeast",
+   "tier": "Elite",
+   "faction": "Wildlife",
+   "sprite": "Axe_Armorbeast_sprite.png",
+   "img": "/img/wiki/Axe_Armorbeast_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Axe_Armorbeast",
+   "id": "eny_0071_sandb",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [1385, 9936, 62869, 247504, 595357, 917164],
+    "ATK": [66, 310, 965, 2395, 3604, 4130],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 280,
+    "recovery": 9,
+    "finisherAtk": 1.5,
+    "finisherSp": 50
+   },
+   "range": 7,
+   "weight": 2,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["The Hub", "Energy Alluvium: The Hub"],
+   "drops": [],
+   "notes": ["A wildlife creature with a giant horn, the Axe Armorbeast is no easy deal, due to its abilities that can interrupt the offensive flow without much difficulty:", "Thrusts its horn upwards after a short step, dealing Physical damage.", "Lifts up its limbs before a heavy landing, dealing Physical damage and knock Operators back.", "After a short delay, charges ahead, dealing Physical damage and knock Operators back. After repeating this two more times, thrusts its horn upwards and deals Physical damage.", "After a charge up, roars and deals continuous Physical damage. This ability can be interrupted by skills.", "Lifts up its limbs before a heavy landing, dealing Physical damage. After that, the Hazefyre Axe Armorbeast will charge up, then deals Physical damage to a wide area ahead, and knock Operators back. This ability can be interrupted by skills."]
+  },
+  {
+   "slug": "spotted-rakerbeast",
+   "name": "Spotted Rakerbeast",
+   "tier": "Elite",
+   "faction": "Wildlife",
+   "sprite": "Spotted_Rakerbeast_sprite.png",
+   "img": "/img/wiki/Spotted_Rakerbeast_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Spotted_Rakerbeast",
+   "id": "eny_0083_hstiger",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [1108, 7948, 50295, 198003, 476285, 733731],
+    "ATK": [66, 310, 965, 2395, 3604, 4130],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 320,
+    "recovery": 9,
+    "finisherAtk": 1.5,
+    "finisherSp": 50
+   },
+   "range": 7,
+   "weight": 2,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 0.8,
+    "Nature": 0.8,
+    "Æther": 1
+   },
+   "where": ["Wuling City", "Qingbo Stockade", "Test Area", "Energy Alluvium: Test Area"],
+   "drops": [],
+   "notes": ["An extremely agile wildlife creature, the Spotted Rakerbeast is a significant foe due to its extremely high mobility in attacks, making it difficult to damage it:", "Claws once at front, followed by a tail swing that launch spines around, dealing Physical damage.", "Leaps twice, dealing Physical damage on the landing spot, before launching a downwards claw followed by a tail swing around, dealing Physical damage.", "Leaps forward before launching two claws at once, dealing Physical damage.", "Claws twice in quick succession, followed by an upwards claw after a short charge up, dealing Physical damage. This ability can be interrupted by skills.", "Roars and deals continuous Physical damage before entering Enraged State, which gives it ATK and following ability:", "Leaps forward and deals Physical damage to Operators at front, before lifting its limbs and deals Physical damage ahead after charging up. This ability can be interrupted by skills.", "In Area Defense, it gains an extra ability:"]
+  },
+  {
+   "slug": "hazefyre-axe-armorbeast",
+   "name": "Hazefyre Axe Armorbeast",
+   "tier": "Elite",
+   "faction": "Wildlife",
+   "sprite": "Hazefyre_Axe_Armorbeast_sprite.png",
+   "img": "/img/wiki/Hazefyre_Axe_Armorbeast_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Hazefyre_Axe_Armorbeast",
+   "id": "eny_0098_sandb2",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [1800, 12916, 81729, 321755, 773964, 1192313],
+    "ATK": [72, 341, 1061, 2635, 3965, 4543],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 320,
+    "recovery": 9,
+    "finisherAtk": 1.5,
+    "finisherSp": 50
+   },
+   "range": 7,
+   "weight": 2,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["The Hub", "Power Plateau"],
+   "drops": [],
+   "notes": ["An Axe Armorbeast that has been corrupted by hazefyre, the Hazefyre Axe Armorbeast has similar appearance with its counterpart. While they retain most of the abilities of their normal relatives, they also have unique abilities as well:", "Thrusts its horn upwards after a short step, dealing Physical damage.", "Rolls to either left or right, dealing Physical damage, but makes it immobile for a short period.", "Lifts up its limbs before a heavy landing, dealing Physical damage and knock Operators back.", "After a short delay, charges ahead, dealing Physical damage and knock Operators back. After repeating this two more times, thrusts its horn upwards and deals Physical damage.", "Lifts up its limbs before a heavy landing, dealing Physical damage. After that, the Hazefyre Axe Armorbeast will charge up, then deals Physical damage to a wide area ahead, and knock Operators back. This ability can be interrupted by skills."]
+  },
+  {
+   "slug": "glaring-rakerbeast",
+   "name": "Glaring Rakerbeast",
+   "tier": "Elite",
+   "faction": "Wildlife",
+   "sprite": "Glaring_Rakerbeast_sprite.png",
+   "img": "/img/wiki/Glaring_Rakerbeast_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Glaring_Rakerbeast",
+   "id": "eny_0102_hstiger2",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [1869, 13413, 84872, 334130, 803731, 1238171],
+    "ATK": [72, 341, 1061, 2635, 3965, 4543],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 320,
+    "recovery": 9,
+    "finisherAtk": 1.5,
+    "finisherSp": 50
+   },
+   "range": 7,
+   "weight": 2,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 0.8,
+    "Nature": 0.8,
+    "Æther": 1
+   },
+   "where": ["Wuling City"],
+   "drops": [],
+   "notes": ["A unique variant of Spotted Rakerbeast, the Glaring Rakerbeast has similar appearance with its counterpart, but it doesn't make them less of the threat with most abilities remained with additions:", "Claws twice at front, dealing Physical damage.", "Claws once at front, followed by a tail swing that launch spines around, dealing Physical damage.", "Leaps twice, dealing Physical damage on the landing spot, before launching a downwards claw followed by a tail swing around, dealing Physical damage.", "Leaps forward before launching two claws at once, dealing Physical damage.", "Claws twice in quick succession, followed by an upwards claw after a short charge up, dealing Physical damage. This ability can be interrupted by skills.", "Roars and deals continuous Physical damage before entering Enraged State, which gives it ATK and following abilities:", "Leaps forward and deals Physical damage to Operators at front, before lifting its limbs and deals Physical damage ahead after charging up. This ability can be interrupted by skills."]
+  },
+  {
+   "slug": "armored-manglerbeast",
+   "name": "Armored Manglerbeast",
+   "tier": "Elite",
+   "faction": "Wildlife",
+   "sprite": "Armored_Manglerbeast_sprite.png",
+   "img": "/img/wiki/Armored_Manglerbeast_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Armored_Manglerbeast",
+   "id": "eny_0113_jzogre",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [1177, 8445, 53438, 210378, 506053, 779589],
+    "ATK": [33, 155, 482, 1198, 1802, 2065],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 280,
+    "recovery": 8,
+    "finisherAtk": 1.5,
+    "finisherSp": 50
+   },
+   "range": 7,
+   "weight": 1.5,
+   "res": {
+    "Physical": 0.8,
+    "Heat": 0.8,
+    "Electric": 0.8,
+    "Cryo": 0.8,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Sword Vault Dale", "Energy Alluvium: Sword Vault Dale"],
+   "drops": [],
+   "notes": ["The Armored Manglerbeast uses the following attacks.", "Stomps in place several times as the Rockhowler on its back throws a banana peel.", "Stands still as the Rockhowler on its back throws several rocks.", "Roars in place, then charges towards the target before slashing. If it steps on a banana peel while charging, it will slip and fall for a few seconds. While downed, the Rockhowler on its back becomes a weak point and takes much more damage.", "Leaps towards the target three times, each slam creating an increasingly large AoE.", "After a delay, leaps backwards and creates an explosion on landing.", "Pulls a pillar out of the ground and spins it around itself 9 times, before getting dizzy for a period after.", "Curls up and enters a defensive stance that deflects all attacks, creating a large explosion after a charging period. Its hands become a weak point while charging, with doing enough damage to them breaking the stance and causing it to reel for a few moments."]
   },
   {
    "slug": "tuskbeast-blightshade",
@@ -874,7 +2734,36 @@
    "tier": "Common",
    "faction": "Blightshades",
    "sprite": "Tuskbeast_Blightshade_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Tuskbeast_Blightshade"
+   "img": "/img/wiki/Tuskbeast_Blightshade_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Tuskbeast_Blightshade",
+   "id": "eny_0117_klhound",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [125, 894, 5658, 22275, 53582, 82545],
+    "ATK": [30, 140, 434, 1078, 1622, 1858],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 60,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 2.1,
+   "weight": 1,
+   "res": {
+    "Physical": 0.8,
+    "Heat": 1,
+    "Electric": 0.65,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Yinglung Pass", "North Wuling Exclusion Zone", "Energy Alluvium: Yinglung Pass", "Energy Alluvium: North Wuling EZ"],
+   "drops": [],
+   "notes": ["This section is a stub. You can help Endfield Talos Wiki by expanding it."]
   },
   {
    "slug": "ystf-vanguard-blightshade",
@@ -882,7 +2771,36 @@
    "tier": "Common",
    "faction": "Blightshades",
    "sprite": "YSTF_Vanguard_Blightshade_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/YSTF_Vanguard_Blightshade"
+   "img": "/img/wiki/YSTF_Vanguard_Blightshade_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/YSTF_Vanguard_Blightshade",
+   "id": "eny_0121_klbud",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [152, 1093, 6916, 27225, 65489, 100888],
+    "ATK": [30, 140, 434, 1078, 1622, 1858],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 80,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 7,
+   "weight": 1,
+   "res": {
+    "Physical": 0.8,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Yinglung Pass", "North Wuling Exclusion Zone", "Energy Alluvium: Yinglung Pass", "Energy Alluvium: North Wuling EZ"],
+   "drops": [],
+   "notes": ["This section is a stub. You can help Endfield Talos Wiki by expanding it."]
   },
   {
    "slug": "ystf-elite-blightshade",
@@ -890,7 +2808,36 @@
    "tier": "Common",
    "faction": "Blightshades",
    "sprite": "YSTF_Elite_Blightshade_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/YSTF_Elite_Blightshade"
+   "img": "/img/wiki/YSTF_Elite_Blightshade_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/YSTF_Elite_Blightshade",
+   "id": "eny_0122_kltdbud",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [138, 994, 6287, 24750, 59536, 91716],
+    "ATK": [36, 171, 531, 1317, 1982, 2271],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 80,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 7,
+   "weight": 1,
+   "res": {
+    "Physical": 0.8,
+    "Heat": 1,
+    "Electric": 0.65,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["North Wuling Exclusion Zone", "Energy Alluvium: Yinglung Pass", "Energy Alluvium: North Wuling EZ"],
+   "drops": [],
+   "notes": ["This section is a stub. You can help Endfield Talos Wiki by expanding it."]
   },
   {
    "slug": "quillbeast-blightshade",
@@ -898,31 +2845,36 @@
    "tier": "Advanced",
    "faction": "Blightshades",
    "sprite": "Quillbeast_Blightshade_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Quillbeast_Blightshade"
-  },
-  {
-   "slug": "rakerbeast-blightshade",
-   "name": "Rakerbeast Blightshade",
-   "tier": "Elite",
-   "faction": "Blightshades",
-   "sprite": "Rakerbeast_Blightshade_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Rakerbeast_Blightshade"
-  },
-  {
-   "slug": "ystf-glaiver-blightshade",
-   "name": "YSTF Glaiver Blightshade",
-   "tier": "Elite",
-   "faction": "Blightshades",
-   "sprite": "YSTF_Glaiver_Blightshade_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/YSTF_Glaiver_Blightshade"
-  },
-  {
-   "slug": "ystf-captain-blightshade",
-   "name": "YSTF Captain Blightshade",
-   "tier": "Elite",
-   "faction": "Blightshades",
-   "sprite": "YSTF_Captain_Blightshade_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/YSTF_Captain_Blightshade"
+   "img": "/img/wiki/Quillbeast_Blightshade_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Quillbeast_Blightshade",
+   "id": "eny_0118_klhog",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [969, 6955, 44008, 173253, 416750, 642014],
+    "ATK": [43, 202, 627, 1557, 2343, 2684],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 200,
+    "recovery": 7,
+    "finisherAtk": 1.25,
+    "finisherSp": 35
+   },
+   "range": 6,
+   "weight": 1,
+   "res": {
+    "Physical": 0.8,
+    "Heat": 1,
+    "Electric": 0.65,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["North Wuling Exclusion Zone", "Energy Alluvium: Yinglung Pass"],
+   "drops": [],
+   "notes": ["This section is a stub. You can help Endfield Talos Wiki by expanding it."]
   },
   {
    "slug": "blitzcrash-blightshade",
@@ -930,7 +2882,147 @@
    "tier": "Alpha",
    "faction": "Blightshades",
    "sprite": "Blitzcrash_Blightshade_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Blitzcrash_Blightshade"
+   "img": "/img/wiki/Blitzcrash_Blightshade_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Blitzcrash_Blightshade",
+   "id": "eny_0120_klbear",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [1523, 10929, 69155, 272254, 654892, 1008880],
+    "ATK": [66, 310, 965, 2395, 3604, 4130],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 320,
+    "recovery": 9,
+    "finisherAtk": 1.5,
+    "finisherSp": 50
+   },
+   "range": 7,
+   "weight": 2,
+   "res": {
+    "Physical": 0.8,
+    "Heat": 1,
+    "Electric": 0.65,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["North Wuling Exclusion Zone"],
+   "drops": [],
+   "notes": ["This section is a stub. You can help Endfield Talos Wiki by expanding it."]
+  },
+  {
+   "slug": "rakerbeast-blightshade",
+   "name": "Rakerbeast Blightshade",
+   "tier": "Elite",
+   "faction": "Blightshades",
+   "sprite": "Rakerbeast_Blightshade_sprite.png",
+   "img": "/img/wiki/Rakerbeast_Blightshade_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Rakerbeast_Blightshade",
+   "id": "eny_0119_kltiger",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [1246, 8942, 56582, 222753, 535821, 825447],
+    "ATK": [66, 310, 965, 2395, 3604, 4130],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 320,
+    "recovery": 9,
+    "finisherAtk": 1.5,
+    "finisherSp": 50
+   },
+   "range": 7,
+   "weight": 2,
+   "res": {
+    "Physical": 0.8,
+    "Heat": 1,
+    "Electric": 0.65,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["North Wuling Exclusion Zone", "Energy Alluvium: Yinglung Pass"],
+   "drops": [],
+   "notes": ["This section is a stub. You can help Endfield Talos Wiki by expanding it."]
+  },
+  {
+   "slug": "ystf-glaiver-blightshade",
+   "name": "YSTF Glaiver Blightshade",
+   "tier": "Elite",
+   "faction": "Blightshades",
+   "sprite": "YSTF_Glaiver_Blightshade_sprite.png",
+   "img": "/img/wiki/YSTF_Glaiver_Blightshade_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/YSTF_Glaiver_Blightshade",
+   "id": "eny_0123_klcap",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [1246, 8942, 56582, 222753, 535821, 825447],
+    "ATK": [66, 310, 965, 2395, 3604, 4130],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 320,
+    "recovery": 9,
+    "finisherAtk": 1.5,
+    "finisherSp": 50
+   },
+   "range": 7,
+   "weight": 2,
+   "res": {
+    "Physical": 0.8,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Yinglung Pass", "North Wuling Exclusion Zone", "Energy Alluvium: North Wuling EZ"],
+   "drops": [],
+   "notes": ["This section is a stub. You can help Endfield Talos Wiki by expanding it."]
+  },
+  {
+   "slug": "ystf-captain-blightshade",
+   "name": "YSTF Captain Blightshade",
+   "tier": "Elite",
+   "faction": "Blightshades",
+   "sprite": "YSTF_Captain_Blightshade_sprite.png",
+   "img": "/img/wiki/YSTF_Captain_Blightshade_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/YSTF_Captain_Blightshade",
+   "id": "eny_0124_kltdcap",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [1246, 8942, 56582, 222753, 535821, 825447],
+    "ATK": [66, 310, 965, 2395, 3604, 4130],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 320,
+    "recovery": 9,
+    "finisherAtk": 1.5,
+    "finisherSp": 50
+   },
+   "range": 7,
+   "weight": 2,
+   "res": {
+    "Physical": 0.8,
+    "Heat": 1,
+    "Electric": 0.65,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["North Wuling Exclusion Zone", "Energy Alluvium: North Wuling EZ"],
+   "drops": [],
+   "notes": ["This section is a stub. You can help Endfield Talos Wiki by expanding it."]
   },
   {
    "slug": "alleikhreos-chiliarch",
@@ -938,9 +3030,12 @@
    "tier": "Boss",
    "faction": "Foundite",
    "sprite": "Alleikhreos,_Chiliarch_sprite.png",
+   "img": "/img/wiki/Alleikhreos__Chiliarch_sprite.png",
    "wiki": "https://endfield.wiki.gg/wiki/Alleikhreos,_Chiliarch",
    "id": "eny_0125_fdcentur",
    "desc": "A creation of the Foundation and a veteran of countless battles.",
+   "attackPattern": "None",
+   "position": "Ground",
    "stats": {
     "levels": [1, 20, 40, 60, 80, 90],
     "HP": [3738, 26826, 169745, 668260, 1607463, 2476341],
@@ -965,7 +3060,7 @@
    },
    "where": ["North Wuling Exclusion Zone"],
    "drops": [],
-   "notes": ["Filling his Stagger meter to a node makes him drop a Foundite Weapon you can pick up and turn on him.", "When he is losing, he summons copies of himself from a rift."]
+   "notes": ["Alleikhreos initially uses attacks using his sword.", "Stabs forward with a sword, then slashes upwards. The first stab can be interrupted.", "Stabs forward with a sword, then slashes twice consecutively. The first slash can be interrupted, causing Alleikhreos to stumble and then retaliate with three slashes. The retaliation can also be interrupted.", "When Alleikhreos reaches a Stagger Node, he will stumble and drop a Foundite Weapon on the ground, which can be picked up by walking over it, adding it to the player's list of extra actions. Using the Foundite Weapon will summon a blade from above, interrupting any of Alleikhreos's attacks and causing him to topple briefly.", "When a Foundite Weapon has been dropped, Alleikhreos creates a large shield and slams the ground to create an explosion, then charges up a massive shockwave that deals tremendous damage in a wide area. During the attack, Alleikhreos causes most attacks to bounce off of him, and the final shockwave cannot be dodged. The player must avoid it by either moving out of its range or interrupting it with the Foundite Weapon.", "After enough time has passed, Alleikhreos teleports into the air, creates a large lance, and stabs it into the ground, creating a shockwave that can be jumped over. He then switches to a lance-and-shield moveset.", "Swings his lance in a wide arc four times in a row. The last swing can be interrupted, causing Alleikhreos to stumble and then retaliate with another stab. The retaliation can also be interrupted.", "Vaults above the target, slams down to create a fissure that erupts after a delay, and lunges at the target with a lance. The slam can be interrupted."]
   },
   {
    "slug": "woodcraft-slug",
@@ -973,15 +3068,73 @@
    "tier": "Common",
    "faction": "Witchcraft Creation",
    "sprite": "Woodcraft_Slug_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Woodcraft_Slug"
+   "img": "/img/wiki/Woodcraft_Slug_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Woodcraft_Slug",
+   "id": "eny_0129_slwood",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [166, 1192, 7544, 29700, 71443, 110060],
+    "ATK": [26, 124, 386, 958, 1442, 1652],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 60,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 6,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Snowy Forest", "Energy Alluvium: Snowy Forest"],
+   "drops": [],
+   "notes": ["INNATE: Woodcraft Slugs have 1 Shield Stack."]
   },
   {
    "slug": "woodcraft-wanderer",
    "name": "Woodcraft Wanderer",
-   "tier": "Elite",
+   "tier": "Advanced",
    "faction": "Witchcraft Creation",
    "sprite": "Woodcraft_Wanderer_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Woodcraft_Wanderer"
+   "img": "/img/wiki/Woodcraft_Wanderer_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Woodcraft_Wanderer",
+   "id": "eny_0128_babyents",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [831, 5961, 37721, 148502, 357214, 550298],
+    "ATK": [49, 233, 723, 1796, 2703, 3097],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 170,
+    "recovery": 7,
+    "finisherAtk": 1.25,
+    "finisherSp": 35
+   },
+   "range": 7,
+   "weight": 1.5,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 0.8,
+    "Cryo": 0.8,
+    "Nature": 0.8,
+    "Æther": 1
+   },
+   "where": ["Snowy Forest", "Energy Alluvium: Snowy Forest"],
+   "drops": [],
+   "notes": ["INNATE: Woodcraft Wanderers have 2 Shield Stacks.", "When the Woodcraft Wanderer has no shield stacks, it will attempt to trap at the currently-controlled operator's position, temporarily preventing movement.", "If the currently-controlled operator is successfully trapped, it will then charge for a short time to deal damage to the operator and recover 2 Shield Stacks. During the charge, casting any skill interrupts the charge. Interrupting the charge prevents the enemy from recovering Shield Stacks and dispels the currently-controlled operator's trapped state."]
   },
   {
    "slug": "gloomwald-s-rage",
@@ -989,17 +3142,260 @@
    "tier": "Alpha",
    "faction": "Witchcraft Creation",
    "sprite": "Gloomwald's_Rage_sprite.png",
-   "wiki": "https://endfield.wiki.gg/wiki/Gloomwald's_Rage"
+   "img": "/img/wiki/Gloomwald_s_Rage_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Gloomwald%27s_Rage",
+   "id": "eny_0127_bigents",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [3210, 15897, 100590, 396006, 952571, 1467462],
+    "ATK": [66, 310, 965, 2395, 3604, 4130],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 400,
+    "recovery": 8,
+    "finisherAtk": 1.5,
+    "finisherSp": 50
+   },
+   "range": 2.8,
+   "weight": 1.5,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 0.8,
+    "Cryo": 0.8,
+    "Nature": 0.8,
+    "Æther": 1
+   },
+   "where": ["Snowy Forest"],
+   "drops": [],
+   "notes": ["INNATE: Gloomwald's Rage has 5 Shield Stacks.", "After some time of having no Shield Stacks, recovers all 5 Shield Stacks."]
+  },
+  {
+   "slug": "fortune-s-stash",
+   "name": "Fortune's Stash",
+   "tier": "Common",
+   "faction": "Apparition",
+   "sprite": "Fortune's_Stash_sprite.png",
+   "img": "/img/wiki/Fortune_s_Stash_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Fortune%27s_Stash",
+   "id": "eny_0130_inkbiter",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [152, 1093, 6916, 27225, 65489, 100888],
+    "ATK": [30, 140, 434, 1078, 1622, 1858],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 60,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 2.1,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 0.8,
+    "Electric": 1,
+    "Cryo": 0.8,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Si's Painting", "Energy Alluvium: Si's Painting"],
+   "drops": [],
+   "notes": []
+  },
+  {
+   "slug": "scroll-of-tactics",
+   "name": "Scroll of Tactics",
+   "tier": "Common",
+   "faction": "Apparition",
+   "sprite": "Scroll_of_Tactics_sprite.png",
+   "img": "/img/wiki/Scroll_of_Tactics_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Scroll_of_Tactics",
+   "id": "eny_0131_inkscroll",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [166, 1192, 7544, 29700, 71443, 110060],
+    "ATK": [26, 124, 386, 958, 1442, 1652],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 60,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 6,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 0.8,
+    "Cryo": 0.8,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Si's Painting", "Energy Alluvium: Si's Painting"],
+   "drops": [],
+   "notes": []
+  },
+  {
+   "slug": "simmer-s-purge",
+   "name": "Simmer's Purge",
+   "tier": "Advanced",
+   "faction": "Apparition",
+   "sprite": "Simmer's_Purge_sprite.png",
+   "img": "/img/wiki/Simmer_s_Purge_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Simmer%27s_Purge",
+   "id": "eny_0132_inkkirin",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [969, 6955, 44008, 173253, 416750, 642014],
+    "ATK": [43, 202, 627, 1557, 2343, 2684],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 200,
+    "recovery": 7,
+    "finisherAtk": 1.25,
+    "finisherSp": 35
+   },
+   "range": 6,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 0.8,
+    "Electric": 0.8,
+    "Cryo": 0.8,
+    "Nature": 0.8,
+    "Æther": 1
+   },
+   "where": ["Si's Painting", "Energy Alluvium: Si's Painting"],
+   "drops": [],
+   "notes": []
+  },
+  {
+   "slug": "maned-measure",
+   "name": "Maned Measure",
+   "tier": "Elite",
+   "faction": "Apparition",
+   "sprite": "Maned_Measure_sprite.png",
+   "img": "/img/wiki/Maned_Measure_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Maned_Measure",
+   "id": "eny_0133_inklion",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [1246, 8942, 56582, 222753, 535821, 825447],
+    "ATK": [66, 310, 965, 2395, 3604, 4130],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 320,
+    "recovery": 9,
+    "finisherAtk": 1.5,
+    "finisherSp": 50
+   },
+   "range": 2.8,
+   "weight": 1.5,
+   "res": {
+    "Physical": 0.8,
+    "Heat": 0.8,
+    "Electric": 1,
+    "Cryo": 0.8,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Si's Painting", "Energy Alluvium: Si's Painting"],
+   "drops": [],
+   "notes": []
+  },
+  {
+   "slug": "si",
+   "name": "Si",
+   "tier": "Boss",
+   "faction": "Hongshan Academy of Sciences (HAS)",
+   "sprite": "Si_sprite.png",
+   "img": "/img/wiki/Si_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Si/Enemy",
+   "desc": "Hmph. Only think of me when trouble shows up?",
+   "stats": {
+    "levels": [17, 38, 60, 83, 105, 117],
+    "HP": [500, 1566, 2689, 3811, 4934, 5495],
+    "ATK": [30, 90, 152, 215, 277, 309],
+    "DEF": [null, null, null, null, null, null]
+   },
+   "stagger": {
+    "hp": null,
+    "recovery": null,
+    "finisherAtk": 400,
+    "finisherSp": null
+   },
+   "range": 10,
+   "where": [],
+   "drops": [],
+   "notes": []
+  },
+  {
+   "slug": "wild-tuskbeast",
+   "name": "Wild Tuskbeast",
+   "tier": "Common",
+   "faction": "Wildlife",
+   "sprite": "Wild_Tuskbeast_sprite.png",
+   "img": "/img/wiki/Wild_Tuskbeast_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Wild_Tuskbeast",
+   "id": "eny_0057_dog",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [1, 1, 1, 1, 1, 1],
+    "ATK": [16, 78, 241, 599, 901, 1032],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 60,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 2.1,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["The Hub", "Valley Pass", "Power Plateau"],
+   "drops": [],
+   "notes": ["As the only docile wildlife creature, Wild Tuskbeasts serve no purposes in combat, as they either run or howl.", "They are, however, a main source of Fillet, which make hunting them a task when crafting Tacticals."]
   },
   {
    "slug": "ereignis",
    "name": "Ereignis",
    "tier": "Boss",
-   "faction": "Unclassified",
+   "faction": "Overview[edit]",
    "sprite": "Ereignis_sprite.png",
+   "img": "/img/wiki/Ereignis_sprite.png",
    "wiki": "https://endfield.wiki.gg/wiki/Ereignis",
    "id": "eny_0080_reaper",
    "desc": "What is the meaning of progress? What constitutes meaning? What is the nature of life?",
+   "attackPattern": "None",
+   "position": "Ground",
    "stats": {
     "levels": [1, 20, 40, 60, 80, 90],
     "HP": [886, 6359, 40236, 158402, 381028, 586985],
@@ -1024,7 +3420,192 @@
    },
    "where": [],
    "drops": [],
+   "notes": ["This section is a stub. You can help Endfield Talos Wiki by expanding it.", "Ereignis, controlled by the Mysterious Girl, serves as the final boss for Process: Cold Start, in which a team composing of Endministrator, Perlica, Laevatain and Gilberta are given control. All units in this fight are at Lv.50.", "He has several skills as follows:", "The only ways to damage him is by attacking his fist when he slam his fist to the battlefield, and when he is Staggered and expose his core close to the ground. The fight ends immediately followed by a cutscene when he is reduced to approx. 25% (~ 24784) HP.", "Since an unknown update, the fight can be skipped at the player's discretion."]
+  },
+  {
+   "slug": "shroomkrusher-sporeknuckles",
+   "name": "Shroomkrusher Sporeknuckles",
+   "tier": "Elite",
+   "faction": "Landbreakers",
+   "sprite": "Shroomkrusher_Sporeknuckles_sprite.png",
+   "img": "/img/wiki/Shroomkrusher_Sporeknuckles_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Shroomkrusher_Sporeknuckles",
+   "id": "eny_0160_mushro",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [1246, 8942, 56582, 222753, 535821, 825447],
+    "ATK": [26, 124, 386, 958, 1442, 1652],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 320,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 50
+   },
+   "range": 6,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 1.2,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 0.65,
+    "Æther": 1
+   },
+   "where": ["Old Dam", "Energy Alluvium: Old Dam"],
+   "drops": [],
    "notes": []
+  },
+  {
+   "slug": "shroomkrusher-sporeguard",
+   "name": "Shroomkrusher Sporeguard",
+   "tier": "Common",
+   "faction": "Landbreakers",
+   "sprite": "Shroomkrusher_Sporeguard_sprite.png",
+   "img": "/img/wiki/Shroomkrusher_Sporeguard_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Shroomkrusher_Sporeguard",
+   "id": "eny_0161_mushshd",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [166, 1192, 7544, 29700, 71443, 110060],
+    "ATK": [26, 124, 386, 958, 1442, 1652],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 80,
+    "recovery": 6,
+    "finisherAtk": 1,
+    "finisherSp": 25
+   },
+   "range": 6,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 1.2,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 0.8,
+    "Æther": 1
+   },
+   "where": ["Old Dam", "Energy Alluvium: Old Dam"],
+   "drops": [],
+   "notes": []
+  },
+  {
+   "slug": "bolete-prince",
+   "name": "Bolete Prince",
+   "tier": "Elite",
+   "faction": "Wildlife",
+   "sprite": "Bolete_Prince_sprite.png",
+   "img": "/img/wiki/Bolete_Prince_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Bolete_Prince",
+   "id": "eny_0159_mushman",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [1038, 7452, 47151, 185628, 446517, 687873],
+    "ATK": [33, 155, 482, 1198, 1802, 2065],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 280,
+    "recovery": 8,
+    "finisherAtk": 1.5,
+    "finisherSp": 50
+   },
+   "range": 7,
+   "weight": 1.5,
+   "res": {
+    "Physical": 1,
+    "Heat": 1.2,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 0.65,
+    "Æther": 1
+   },
+   "where": ["Old Dam", "Energy Alluvium: Old Dam"],
+   "drops": [],
+   "notes": []
+  },
+  {
+   "slug": "shroomkrusher-nidwyrm",
+   "name": "Shroomkrusher Nidwyrm",
+   "tier": "Advanced",
+   "faction": "Wildlife",
+   "sprite": "Shroomkrusher_Nidwyrm_sprite.png",
+   "img": "/img/wiki/Shroomkrusher_Nidwyrm_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Shroomkrusher_Nidwyrm",
+   "id": "eny_0158_mushbug",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [831, 5961, 37721, 148502, 357214, 550298],
+    "ATK": [56, 264, 820, 2036, 3064, 3510],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 110,
+    "recovery": 7,
+    "finisherAtk": 1.25,
+    "finisherSp": 35
+   },
+   "range": 2.3,
+   "weight": 1,
+   "res": {
+    "Physical": 1,
+    "Heat": 1.2,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 0.8,
+    "Æther": 1
+   },
+   "where": ["Old Dam", "Energy Alluvium: Old Dam"],
+   "drops": [],
+   "notes": []
+  },
+  {
+   "slug": "si-enemy",
+   "name": "Si/Enemy",
+   "tier": "Boss",
+   "faction": "Others",
+   "sprite": "Si_sprite.png",
+   "img": "/img/wiki/Si_sprite.png",
+   "wiki": "https://endfield.wiki.gg/wiki/Si/Enemy",
+   "id": "eny_0134_jsspsi",
+   "attackPattern": "None",
+   "position": "Ground",
+   "stats": {
+    "levels": [1, 20, 40, 60, 80, 90],
+    "HP": [4430, 31794, 201179, 792012, 1905141, 2934923],
+    "ATK": [92, 434, 1350, 3353, 5046, 5782],
+    "DEF": [100, 100, 100, 100, 100, 100]
+   },
+   "stagger": {
+    "hp": 400,
+    "recovery": 10,
+    "finisherAtk": 1.75,
+    "finisherSp": 100
+   },
+   "range": 12,
+   "weight": 2,
+   "res": {
+    "Physical": 1,
+    "Heat": 1,
+    "Electric": 1,
+    "Cryo": 1,
+    "Nature": 1,
+    "Æther": 1
+   },
+   "where": ["Si's Painting"],
+   "drops": [],
+   "notes": ["Si has several mechanics that are present throughout her fight:", "Immediately at the start of the fight and at any point throughout when taking enough basic attacks while idling (indicated by golden spark effects when hitting her), Si can use one of two taunts. These can be interrupted with skills, but the controlled Operator hitting her with a basic attack at close range during the interruptible stage will cause her to parry the attack and retaliate. If she is hit by a basic attack from range, she will instead end the taunt early and close the distance.", "Teleports to the center of the arena in a burst of energy and leaps into the air with another burst, then lounges on her sword for a period of time. While lounging, she can be interrupted with skills, but taking a basic attack causes her to release a counter, dashing forward while leaving behind a trail of delayed exploding slashes. She can be interrupted immediately after the dash.", "Backflips away and observes the player before becoming interruptable. If hit with basic attacks, she retaliates with the same counter from before.", "Some of Si's attacks leave behind temporary lingering ink pools, which when stepped on will flash and explode after a delay.", "In Phase 1, Si chooses random attacks out of an existing pool of moves. Most of her Sword attacks deal Physical DMG, while ink based attacks deal Cryo DMG.", "Two delayed slashes, followed by either a horizontal slash or a vertical slash creating an ink pool.", "Three slashes, followed by a fast double slash and a wide horizontal slash. After the first 3 slashes, the attack becomes interruptable."]
   }
  ]
 }
